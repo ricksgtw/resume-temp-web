@@ -262,6 +262,12 @@
     --gold:#e8b06a; --gold-soft:#f0c084;
     --shadow:0 10px 30px rgba(100,45,65,.08);
   }
+  /* Simplified Chinese: SC fonts first (TC-first stack rendered SC glyphs in TC forms / fallback) */
+  html[lang="zh-CN"]{
+    --sans:"Outfit","Noto Sans SC","Noto Sans TC",system-ui,sans-serif;
+    --serif:"Noto Serif SC","Noto Serif TC","Songti SC",serif;
+    --display:"Marcellus","Noto Serif SC","Noto Serif TC",serif;
+  }
   ::selection{background:var(--gold);color:#3d1826}
   :focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:.35rem}
 
