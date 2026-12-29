@@ -1081,8 +1081,29 @@
 .facts-comp span{font-family:var(--display);letter-spacing:.22em;font-size:.74rem;color:var(--amber);text-transform:uppercase}
 .overview-sub{margin:1.8rem 0 .6rem;font-size:1.15rem}
 .overview-sub:first-child{margin-top:0}
-#flow-bose .flow5{grid-template-columns:1fr;gap:.8rem}
-#flow-bose .flow5 .step{display:grid;grid-template-columns:3.2rem 1fr;column-gap:1.2rem;align-items:start}
+/* NPL five-stage flowchart (2026-12-29): one continuous path.
+   Desktop: five equal-height cards in a row, arrows centred in the gaps
+   on the same baseline as the stage numbers. Narrow screens: the same
+   cards stack vertically with down arrows. minmax(0,1fr) + overflow-wrap
+   keep long EN headings and the A+ font size inside the cards. */
+#flow-bose .flow5{grid-template-columns:repeat(5,minmax(0,1fr));gap:1.8rem;align-items:stretch}
+#flow-bose .flow5 .step{position:relative;display:flex;flex-direction:column;min-width:0;
+  padding:1.35rem .95rem 1.45rem;border-top:3px solid var(--gold)}
+#flow-bose .flow5 .step .no{line-height:1.2}
+#flow-bose .flow5 .step h3{font-size:1rem;line-height:1.45;margin:.5rem 0 .45rem;
+  overflow-wrap:break-word;hyphens:auto}
+#flow-bose .flow5 .step p{font-size:.9rem;line-height:1.78;overflow-wrap:break-word}
+#flow-bose .flow5 .step:not(:last-child)::after{content:"→";position:absolute;z-index:1;
+  right:-1.48rem;top:1.42rem;width:1.15rem;text-align:center;
+  font-family:var(--display);font-weight:800;font-size:1.05rem;line-height:1;color:var(--amber)}
+@media (max-width:70rem){
+  #flow-bose .flow5{grid-template-columns:minmax(0,1fr);gap:2.15rem}
+  #flow-bose .flow5 .step{padding:1.3rem 1.35rem 1.4rem}
+  #flow-bose .flow5 .step h3{font-size:1.12rem}
+  #flow-bose .flow5 .step p{font-size:.95rem}
+  #flow-bose .flow5 .step:not(:last-child)::after{content:"↓";right:auto;top:auto;
+    left:50%;bottom:-1.72rem;transform:translateX(-50%)}
+}
 #advantages-bose .adv-grid{grid-template-columns:repeat(2,1fr)}
 @media (max-width:62rem){.bose-layout{grid-template-columns:minmax(0,1fr)}.facts-strip dl{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:38rem){#advantages-bose .adv-grid{grid-template-columns:1fr}.facts-strip{padding:1.15rem 1.2rem}}
