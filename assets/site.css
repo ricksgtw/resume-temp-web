@@ -1561,3 +1561,6 @@
  .resume-studio .rsp-prompt{font-size:.88rem;padding:.85rem;max-height:16rem}
 }
 @media(max-width:420px){.resume-studio .rsp-cards{grid-template-columns:1fr}.resume-studio .rsp-bento .rsp-cards>div:first-child{grid-row:auto}}
+
+/* Simulator description: first element inside the dark panel, below the section title */
+.sim-intro{color:var(--hero-muted);max-width:46rem;margin:0 0 1.4rem;line-height:1.88}

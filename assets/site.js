@@ -1340,8 +1340,7 @@ function renderFossil(p){
       'style="border:0;color:inherit;width:100%;cursor:pointer"><b>➤ ' + ixEsc(genLoc(data.map.dist)) +
       "</b><span>" + ixEsc(genLoc(data.map.dir)) + " · " + ixEsc(genLoc(data.map.dest)) + "</span></button></div>";
   }
-  html += '<div class="ix-sub"><h4>' + ixEsc(genLoc(sim.title)) + '</h4><p class="ix-desc">' +
-    ixEsc(genLoc(sim.description)) + '</p><div class="watch-wrap"><div class="watch" role="img" ' +
+  html += '<div class="ix-sub"><h4>' + ixEsc(genLoc(sim.title)) + '</h4><div class="watch-wrap"><div class="watch" role="img" ' +
     'aria-label="Wear OS watch simulator">' + screen + '</div><div>' +
     sim.options.map(function(o){
       return '<button type="button" class="ix-option" data-ix="fossil:button" data-value="' + o.value +
@@ -1463,8 +1462,7 @@ function renderGalaxy(p){
         ixEsc(genLoc(c.name)) + "</h5><p>" + ixEsc(genLoc(c.desc)) + "</p></div>";
     }).join("") + '</div><p class="quote" style="font-family:var(--serif);color:var(--gold-soft)">' +
     ixEsc(genLoc(cat.scenario)) + "</p></div></div>";
-  html += '<div class="ix-sub"><h4>' + ixEsc(genLoc(sim.title)) + '</h4><p class="ix-desc">' +
-    ixEsc(genLoc(sim.intro)) + '</p><div class="ix-canvas-tools">' +
+  html += '<div class="ix-sub"><h4>' + ixEsc(genLoc(sim.title)) + '</h4><div class="ix-canvas-tools">' +
     colors.map(function(c){
       return '<button type="button" class="ix-swatch' + (st.tool === "pen" && st.color === c[0] ? " on" : "") +
         '" style="background:' + c[0] + '" data-ix="galaxy:color" data-value="' + c[0] +
@@ -1995,9 +1993,10 @@ function renderGeneric(p){
   simK.style.display = ""; simH.style.display = "";
   if(p.id === "sss_master_trainer" || p.id === "pgp_retail" || p.id === "apac_leadership" || p.id === "fossil_q" || p.id === "foundation" || p.id === "gcp_learner" || p.id === "resume_creation"){
     var simCard = document.getElementById("gen-sim-body").closest(".gen-sim");
-    document.getElementById("gen-sim-intro").insertAdjacentHTML("beforebegin", '<div class="sec-head" id="gen-sss-sim-head"><span class="k">04 · Interactive Simulator</span><h2>'+genEsc(genLoc(sim.title))+'</h2></div>');
+    simCard.insertAdjacentHTML("beforebegin", '<div class="sec-head" id="gen-sss-sim-head"><span class="k">04 · Interactive Simulator</span><h2>'+genEsc(genLoc(sim.title))+'</h2></div>');
     simK.style.display = "none"; simH.style.display = "none";
   }
+  moveSimIntro("gen-simulator");
   document.getElementById("gen-sim-body").innerHTML = renderProjectInteractive(p);
   if(p.id === "learn_with_galaxy") initGalaxyCanvas();
   var railEl = document.getElementById("gen-rail");
@@ -2688,6 +2687,17 @@ renderBose();
 
 /* Restore shared state before first project render: language and font
    scale survive refresh and page-to-page navigation. */
+function moveSimIntro(secId){
+  var sec = document.getElementById(secId); if(!sec) return;
+  var intro = sec.querySelector(".sec-intro"), panel = sec.querySelector(".sim, .gen-sim");
+  if(intro && panel && intro.parentNode !== panel){
+    intro.classList.add("sim-intro");
+    panel.insertBefore(intro, panel.firstChild);
+  }
+}
+moveSimIntro("simulator-triumph");
+moveSimIntro("simulator-bose");
+moveSimIntro("gen-simulator");
 setLang(savedLang());
 setFont(savedFont());
 document.body.setAttribute("data-view", "home");
