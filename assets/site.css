@@ -1406,3 +1406,20 @@
 #project-view-learn_with_galaxy .stats-grid,#project-view-learn_with_galaxy .adv-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 #project-view-learn_with_galaxy .facts-strip{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(max-width:70rem){#project-view-learn_with_galaxy .stats-grid,#project-view-learn_with_galaxy .adv-grid{grid-template-columns:1fr}#project-view-learn_with_galaxy .facts-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+/* APAC leadership development process beautify 2026-12-29: burgundy-to-gold track, 05 cycle badge clear of number */
+.apac-flow{list-style:none;margin:1.6rem 0 0;padding:1.2rem 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1rem;position:relative}
+.apac-flow::before{content:"";position:absolute;left:10%;right:10%;top:2.35rem;height:3px;border-radius:999px;background:linear-gradient(90deg,#7a1f2b,#a63a3a 55%,#d9a441)}
+.apac-flow-step{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0;padding:0 .25rem}
+.apac-flow-node{position:relative;z-index:1;width:3.4rem;height:3.4rem;border-radius:50%;display:grid;place-items:center;background:#7a1f2b;color:#fff6f0;border:2px solid rgba(217,164,65,.75);box-shadow:0 0 0 6px var(--bg,#171013);flex:0 0 auto}
+.apac-flow-num{font-weight:800;letter-spacing:.04em;line-height:1}
+.apac-flow-step.is-last .apac-flow-node{background:#d9a441;color:#3a141b;border-color:#f2cf8b}
+.apac-flow-cycle{position:absolute;right:-.95rem;bottom:-.55rem;width:1.35rem;height:1.35rem;border-radius:50%;display:grid;place-items:center;background:#fff6f0;color:#7a1f2b;font-size:.95rem;font-weight:800;line-height:1;border:1px solid rgba(122,31,43,.35)}
+.apac-flow-text{margin-top:1rem;line-height:1.75;overflow-wrap:break-word}
+@media(max-width:70rem){
+  .apac-flow{grid-template-columns:1fr;gap:1.35rem;padding-top:.4rem}
+  .apac-flow::before{left:1.65rem;right:auto;top:1rem;bottom:1rem;width:3px;height:auto;background:linear-gradient(180deg,#7a1f2b,#a63a3a 55%,#d9a441)}
+  .apac-flow-step{flex-direction:row;align-items:flex-start;text-align:left;padding:0}
+  .apac-flow-text{margin:0 0 0 1.1rem;padding-top:.65rem}
+}
