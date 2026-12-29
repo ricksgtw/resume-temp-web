@@ -55,7 +55,7 @@ var I18N = {
   j8b2:`建置首個零售 LMS 平台，超過 <b>1,500 名</b>前線人員完成訓練；建立亞洲首個產品認證制度。`,
   j8b3:`以訓練支援市佔成長，協助市佔率由 17% 提升至 <b>47%</b>。`,
   port_h:`精選專案與作品`, f_all:`全部`, detail_btn:`查看詳情`,
-  pr1cap:`間門市`, pr1t:`Triumph 192 間門市組織與激勵重塑`, pr1d:`建立「職級 × 能力 × 薪資」連動模型，培訓連結門市 KPI，推動 NPS 躍升至亞太區第一。`,
+  pr1cap:`間門市`, pr1t:`Triumph｜零售組織與人才制度重塑`, pr1d:`設計七級職級、能力標準與薪酬連動，5 間門市完成試評，支援 192 間門市及櫃點與 400+ 學員。`,
   pr2t:`Bose 大中華區培訓戰略`, pr2d:`統籌大中華區 NPL 與培訓戰略：跨市場協作、人才培育與上市治理，支援年度業績目標達成 103%。`,
   pr3t:`Samsung Master Trainer 制度與零售 LMS`, pr3d:`從零建立全台通路產品認證及三星首個零售 E-learning，每次新品規劃 1,500 人以上培訓。`,
   pr4t:`Fossil PGP 潛力人才與接班計畫`, pr4d:`建立 Potential Group Program，透過人才評鑑與培育，為店長及副店長建立接班標準。`,
@@ -87,12 +87,12 @@ var I18N = {
   pnd2:`照片沿用舊站版本，是否換新照片？`,
   pnd3:`履歷下載沿用舊站 Google Drive 連結，是否換最新版檔案？`,
   pnd4:`12 個專案已全部整合進這一頁（主頁＋12 專案頁，點哪個跳哪個）；底部快速導覽含 LinkedIn 圖示。內容細節請卡卡後續更新。`,
-  n15:`專案頁樣本完成一頁：Triumph 192 間門市組織與激勵重塑，套主頁同模板（同頂部 nav＋回首頁、較矮的酒紅 Hero＋數據條、總覽、主體模型互動、相關專案、Let's Connect 深酒紅頁尾）；主頁與專案頁底部都有同主題快速導覽，連到主頁各區塊，點「專案」展開 12 個專案清單，全部可點進各自的專案頁。`,
+  n15:`專案頁樣本完成一頁：Triumph｜零售組織與人才制度重塑，套主頁同模板（同頂部 nav＋回首頁、較矮的酒紅 Hero＋數據條、總覽、主體模型互動、相關專案、Let's Connect 深酒紅頁尾）；主頁與專案頁底部都有同主題快速導覽，連到主頁各區塊，點「專案」展開 12 個專案清單，全部可點進各自的專案頁。`,
   back_home:`回首頁`, sample_btn:`查看專案頁樣本`,
   qn_home:`首頁`, qn_projects:`專案`,
   qp_title:`全部專案`, qp_note:`11 個專案 · 全部已整合，點哪個跳哪個`,
   qp_sample_tag:`專案頁 · 點我進入`, qp_pending:`專案頁 · 點我進入`,
-  qp_org:`Triumph 192 間門市組織與激勵重塑`, qp_apac:`APAC 領導力發展`, qp_npl:`Bose 大中華區培訓戰略`,
+  qp_org:`Triumph｜零售組織與人才制度重塑`, qp_apac:`APAC 領導力發展`, qp_npl:`Bose 大中華區培訓戰略`,
   qp_sss:`Samsung Master Trainer 制度`, qp_fossil:`Fossil 多品牌訓練`, qp_pgp:`Fossil PGP 潛力人才計畫`,
    qp_ems:`零售能源管理 EMS`, qp_gcp:`GCP 學習工具`,
   qp_galaxy:`Learn with Galaxy 學習計畫`, qp_foundation:`Fossil 基金會`, qp_resume:`Vibe Coding 作品集教學`,
@@ -219,7 +219,7 @@ var I18N = {
   j8b2:`Built the first retail LMS platform, training over <b>1,500</b> frontline staff; established Asia's first product certification system.`,
   j8b3:`Supported market-share growth from 17% to <b>47%</b> through training.`,
   port_h:`Featured Portfolio`, f_all:`All`, detail_btn:`View Details`,
-  pr1cap:`stores`, pr1t:`Triumph: Organization & Incentive Redesign for 192 Stores`, pr1d:`Built a "Grade × Competency × Salary" model and linked training to store KPIs, driving NPS to #1 in APAC.`,
+  pr1cap:`stores`, pr1t:`Triumph | Retail Organization & Talent System Redesign`, pr1d:`Designed seven competency grades and pay alignment, piloted in 5 stores, supporting 192 stores and counters and 400+ learners.`,
   pr2t:`Bose Greater China Training Strategy`, pr2d:`Led Greater China NPL and training strategy: cross-market collaboration, talent development and launch governance supporting 103% annual sales target attainment.`,
   pr3t:`Samsung Master Trainer System & Retail LMS`, pr3d:`Built nationwide product certification and Samsung’s first retail e-learning system, planning training for 1,500+ people per launch.`,
   pr4t:`Fossil PGP Leadership Succession`, pr4d:`Built the Potential Group Program to establish competency-based assessment and succession development for store leaders.`,
@@ -256,7 +256,7 @@ var I18N = {
   qn_home:`Home`, qn_projects:`Projects`,
   qp_title:`All Projects`, qp_note:`11 projects · all integrated, tap any to open`,
   qp_sample_tag:`Project page · tap to enter`, qp_pending:`Project page · tap to enter`,
-  qp_org:`Triumph: Organization & Incentive Redesign for 192 Stores`, qp_apac:`APAC Leadership Development`, qp_npl:`Bose Greater China Training Strategy`,
+  qp_org:`Triumph | Retail Organization & Talent System Redesign`, qp_apac:`APAC Leadership Development`, qp_npl:`Bose Greater China Training Strategy`,
   qp_sss:`Samsung Master Trainer System`, qp_fossil:`Fossil Multi-Brand Training`, qp_pgp:`Fossil PGP Potential Group Program`,
    qp_ems:`Retail Energy Management (EMS)`, qp_gcp:`GCP Learning Tools`,
   qp_galaxy:`Learn with Galaxy`, qp_foundation:`Fossil Foundation`, qp_resume:`Vibe Coding Portfolio Workshop`,
@@ -383,7 +383,7 @@ var I18N = {
   j8b2:`建置首个零售 LMS 平台，超过 <b>1,500 名</b>前线人员完成训练；建立亚洲首个产品认证制度。`,
   j8b3:`以训练支持市占成长，协助市占率由 17% 提升至 <b>47%</b>。`,
   port_h:`精选项目与作品`, f_all:`全部`, detail_btn:`查看详情`,
-  pr1cap:`间门市`, pr1t:`Triumph 192 间门市组织与激励重塑`, pr1d:`建立「职级 × 能力 × 薪资」连动模型，培训连结门市 KPI，推动 NPS 跃升至亚太区第一。`,
+  pr1cap:`间门市`, pr1t:`Triumph｜零售组织与人才制度重塑`, pr1d:`设计七级职级、能力标准与薪酬连动，5 家门店完成试评，支持 192 家门店及柜点与 400+ 学员。`,
   pr2t:`Bose 大中华区培训战略`, pr2d:`统筹大中华区 NPL 与培训战略：跨市场协作、人才培育与上市治理，支持年度业绩目标达成 103%。`,
   pr3t:`Samsung Master Trainer 制度与零售 LMS`, pr3d:`从零建立全台渠道产品认证及三星首个零售 E-learning，每次新品规划 1,500 人以上培训。`,
   pr4t:`Fossil PGP 潜力人才与接班计划`, pr4d:`建立 Potential Group Program，通过人才评估与培养，为店长及副店长建立接班标准。`,
@@ -415,12 +415,12 @@ var I18N = {
   pnd2:`照片沿用旧站版本，是否换新照片？`,
   pnd3:`简历下载沿用旧站 Google Drive 链接，是否换最新版档案？`,
   pnd4:`项目页模板（Triumph 样本＋Bose 页）与底部快速导航是否定版？定版后套其余 10 个项目页。`,
-  n15:`项目页样本完成一页：Triumph 192 间门市组织与激励重塑，套主页同模板（同顶部 nav＋回首页、较矮的酒红 Hero＋数据条、总览、主体模型互动、相关项目、Let's Connect 深酒红页尾）；主页与项目页底部都有同主题快速导航，连到主页各区块，点「项目」展开 12 个项目清单（样本可进，其余 10 页也已整合；PGP 已补进清单）。定版后依此模板套其余 11 页。`,
+  n15:`项目页样本完成一页：Triumph｜零售组织与人才制度重塑，套主页同模板（同顶部 nav＋回首页、较矮的酒红 Hero＋数据条、总览、主体模型互动、相关项目、Let's Connect 深酒红页尾）；主页与项目页底部都有同主题快速导航，连到主页各区块，点「项目」展开 12 个项目清单（样本可进，其余 10 页也已整合；PGP 已补进清单）。定版后依此模板套其余 11 页。`,
   back_home:`回首页`, sample_btn:`查看项目页样本`,
   qn_home:`首页`, qn_projects:`项目`,
   qp_title:`全部项目`, qp_note:`11 个项目 · 全部已整合，点哪个跳哪个`,
   qp_sample_tag:`项目页 · 点我进入`, qp_pending:`專案頁 · 點我進入`,
-  qp_org:`Triumph 192 间门市组织与激励重塑`, qp_apac:`APAC 领导力发展`, qp_npl:`Bose 大中华区培训战略`,
+  qp_org:`Triumph｜零售组织与人才制度重塑`, qp_apac:`APAC 领导力发展`, qp_npl:`Bose 大中华区培训战略`,
   qp_sss:`Samsung Master Trainer 制度`, qp_fossil:`Fossil 多品牌训练`, qp_pgp:`Fossil PGP 潜力人才计划`,
    qp_ems:`零售能源管理 EMS`, qp_gcp:`GCP 学习工具`,
   qp_galaxy:`Learn with Galaxy 学习计划`, qp_foundation:`Fossil 基金会`, qp_resume:`Vibe Coding 作品集教学`,
@@ -498,9 +498,9 @@ var I18N = {
 
 var PROJECTS = {
   pr1:{tag:"Org Transformation",
-    "zh-TW":[`面對 192 間門市的組織僵化與留才壓力，我以零售營運與人才發展的雙重視角，主導組織與激勵制度調整，設計「職級 × 能力 × 薪資」連動模型，把留才策略轉化為具體誘因。`,`同時把培訓連結到門市 KPI，讓能力管理取代單次課程；三個月內 NPS 躍升至亞太區第一。帶領 7 人團隊支援全台門市培訓與營運，並管理 2 人客服團隊涵蓋電話、線上、社群與客訴渠道。`],
-    "en":[`Facing organizational rigidity and retention pressure across 192 stores, I led an organization and incentive redesign built on a "Grade × Competency × Salary" model, turning retention strategy into concrete incentives.`,`Training was linked directly to store KPIs, shifting from one-off courses to competency management; NPS rose to #1 in APAC within three months. I led a 7-person team supporting store training and operations, plus a 2-person service team across phone, online, social and complaint channels.`],
-    "zh-CN":[`面对 192 间门市的组织僵化与留才压力，我以零售营运与人才发展的双重视角，主导组织与激励制度调整，设计「职级 × 能力 × 薪资」连动模型，把留才策略转化为具体诱因。`,`同时把培训连结到门市 KPI，让能力管理取代单次课程；三个月内 NPS 跃升至亚太区第一。带领 7 人团队支持全台门市培训与营运，并管理 2 人客服团队涵盖电话、线上、社群与客诉渠道。`]},
+    "zh-TW":[`門市銷售能力、店務規劃及帶人能力並不相同，年資與業績也不等於管理能力。我擔任組織改造專案負責人，設計職級架構、能力標準及評分方式，與主管及 HR 討論職級與薪酬，並與區域經理共同試評。`,`完成七級職級與能力標準及薪酬連動規劃，選定五間門市試評，透過分批實體及數位學習支援 400 多位學員，支援 192 間門市及櫃點。職級制度仍在試評階段，未全台正式導入。`],
+    "en":[`Strong sales performance, store operations and people leadership are different capabilities. I led the organization redesign project, designed the grading structure, competency standards and assessment criteria, discussed grades and compensation with leadership and HR, and conducted pilot evaluations with regional managers.`,`Seven competency grades and compensation alignment were designed, five pilot stores were assessed, and over 400 learners were supported through classroom and digital learning across 192 stores and counters. The grading system remained at pilot stage; it was not rolled out nationwide.`],
+    "zh-CN":[`门店销售能力、店务规划及带人能力并不相同，年资与业绩也不等于管理能力。我担任组织改造项目负责人，设计职级架构、能力标准及评分方式，与主管及 HR 讨论职级与薪酬，并与区域经理共同试评。`,`完成七级职级与能力标准及薪酬连动规划，选定五家门店试评，透过分批实体及数字学习支持 400 多位学员，支持 192 家门店及柜点。职级制度仍在试评阶段，未全台正式导入。`]},
   pr2:{"tag":"GC Strategy","zh-TW":["把跨市場培訓整合為可複製的銷售賦能體系：共用教材、在地化執行、培養通路自主訓練能力，加快新品上市準備。","大中華區團隊共完成 132 堂課、4,467 人次培訓。 新品教材與影片交付週期由約 7 週降至 3 週，時間縮短約 57%；各市場仍可因文化差異調整。"],"en":["Built a scalable sales enablement system across Greater China through shared content, local adaptation and distributor training capabilities, accelerating launch readiness.","The Greater China team delivered 132 courses and 4,467 participant instances. Launch materials and videos moved from about seven weeks to three, a roughly 57% shorter delivery cycle, while maintaining local adaptation."],"zh-CN":["将跨市场培训整合为可复制的销售赋能体系：共用教材、本地化执行、培养渠道自主培训能力，加快新品上市准备。","大中华区团队共完成 132 堂课、4,467 人次培训。 新品教材与影片交付周期由约 7 周降至 3 周，时间缩短约 57%；各市场仍可因文化差异调整。"]},
   pr3:{tag:"Training System",
     "zh-TW":[`取得 Country Master Trainer 認證，創立全台 Master Trainer 訓練與認證制度，並建置首個零售 LMS 平台，超過 1,500 名前線人員完成訓練。`,`建立亞洲首個產品認證制度，覆蓋智慧型手機與平板上市；以訓練支援市佔成長，協助市佔率由 17% 提升至 47%。`],
@@ -924,7 +924,8 @@ function renderPgp(p){
     ixChips(sim.chart.series.map(function(s){ return genLoc(s.name) + " · " + s.match; }), st.series, "pgp:series") +
     radarBlock(labels, [{ name: genLoc(series.name), values: keys.map(function(k){ return series.data[k]; }),
       color: st.series ? "#e8b06a" : "#c9a3ad", fill: st.series ? "rgba(232,176,106,.28)" : "rgba(201,163,173,.22)" }]) + "</div>";
-  html += '<div class="ix-sub"><div class="ix-nums">' +
+  html += '<div class="ix-sub"><h4>' + ixEsc(genLoc(sim.title)) + '</h4><p class="ix-desc">' +
+    ixEsc(genLoc(sim.description)) + '</p><div class="ix-nums">' +
     sim.scenarios.map(function(_, i){
       return '<button type="button" class="' + (i === st.step ? "on" : (st.picked[i] != null ? "done" : "")) +
         '" data-ix="pgp:step" data-value="' + i + '" aria-label="' + (i + 1) + '">' + (i + 1) + "</button>";
@@ -998,7 +999,8 @@ function renderApac(p){
           "Diagnostic not completed yet. Finish the 6 questions below to see your leadership profile and alignment index.",
           "尚未完成自测。先完成下方 6 题诊断，这里会显示你的领导力画像与对齐指数。") :
       (APAC_ROLE_DESCS[genLang()] || APAC_ROLE_DESCS.zh)[st.role]) + "</p></div></div>";
-  html += '<div class="ix-sub">';
+  html += '<div class="ix-sub"><h4>' + ixEsc(genLoc(sim.title)) + '</h4><p class="ix-desc">' +
+    ixEsc(genLoc(sim.description)) + "</p>";
   if(!st.started && !st.done){
     html += '<button type="button" class="ix-chip on" data-ix="apac:start">' +
       ixL("開始自測", "Start Diagnostic", "开始自测") + "</button>";
@@ -1580,7 +1582,8 @@ function renderSss(p){
       return '<div class="ix-card ix-course"><p style="color:#fff6f0;font-weight:700">' + ixEsc(c.name) +
         '</p><div class="ix-tags"><span>' + ixEsc(c.type) + "</span><span>" + ixEsc(c.tag) + "</span></div></div>";
     }).join("") + "</div></div></div>";
-  html += '<div class="ix-sub">';
+  html += '<div class="ix-sub"><h4>' + ixEsc(genLoc(sim.title)) + '</h4><p class="ix-desc">' +
+    ixEsc(genLoc(sim.description)) + "</p>";
   if(st.game === "intro"){
     html += '<button type="button" class="ix-chip on" data-ix="sss:start">' +
       ixL("開始挑戰", "Start Challenge", "开始挑战") + "</button>";
@@ -1952,7 +1955,7 @@ function renderGeneric(p){
     document.getElementById("gen-sections").innerHTML =
       '<section class="block gen-strategy" id="gen-sss-strategy"><div class="sec-head"><span class="k">02 · Strategy &amp; Execution</span><h2>'+ixEsc(ixL("戰略與執行","Strategy & Execution","战略与执行"))+'</h2></div>'+
       story.strategy.map(function(sec,i){ return '<div class="gen-sec" id="gen-sec-'+i+'"><div class="gen-sec-head"><span class="k">0'+(i+1)+'</span><h3>'+genEsc(genLoc(sec.heading))+'</h3></div><p>'+genEsc(genLoc(sec.body))+'</p></div>'; }).join("")+
-      '</section><section class="block" id="gen-sss-flow"><div class="sec-head"><span class="k">03 · '+ixEsc(story.flowTitle ? story.flowTitle.en : "Certification Process")+'</span><h2>'+ixEsc(story.flowTitle ? genLoc(story.flowTitle) : ixL("認證流程","Certification Process","认证流程"))+'</h2></div>'+(function(){ var f = parseArrowFlow(genLoc(story.flow)); return f ? uflowHTML(f.steps, p.id === "apac_leadership" || p.id === "foundation") + (f.note ? '<p class="uflow-note">' + genEsc(f.note) + "</p>" : "") : '<p class="gen-overview">' + genEsc(genLoc(story.flow)) + "</p>"; })()+'</section>';
+      '</section><section class="block" id="gen-sss-flow"><div class="sec-head"><span class="k">03 · '+ixEsc(story.flowTitle ? story.flowTitle.en : "Certification Process")+'</span><h2>'+ixEsc(story.flowTitle ? genLoc(story.flowTitle) : ixL("認證流程","Certification Process","认证流程"))+'</h2></div>'+(function(){ var f = parseArrowFlow(genLoc(story.flow)); return f ? uflowHTML(f.steps, p.id === "apac_leadership") + (f.note ? '<p class="uflow-note">' + genEsc(f.note) + "</p>" : "") : '<p class="gen-overview">' + genEsc(genLoc(story.flow)) + "</p>"; })()+'</section>';
     document.getElementById("gen-simulator").insertAdjacentHTML("afterend", '<section class="block" id="gen-sss-outcomes"><div class="sec-head"><span class="k">05 · Outcomes</span><h2>'+ixEsc(ixL("成果","Outcomes","成果"))+'</h2></div><div class="outcomes gen-outcomes" style="--n:' + story.outcomes.length + '">'+
       story.outcomes.map(function(o){return '<div class="outcome"><h3>'+genEsc(genLoc(o.heading))+'</h3><span>'+genEsc(genLoc(o.body))+'</span></div>';}).join("")+'</div></section>');
     simNo = 4;
@@ -1973,7 +1976,7 @@ function renderGeneric(p){
       return "<div><dt>" + ixEsc(r[0]) + "</dt><dd>" + ixEsc(r[1]) + "</dd></div>";
     }).join("") + "</dl>" +
     (sb.brandDesc ? '<p class="facts-comp"><span>' + ixEsc(sb.brand || ixL("核心能力", "Key Competencies", "核心能力")) +
-      "</span>" + ((p.id === "sss_master_trainer" || p.id === "pgp_retail" || p.id === "apac_leadership" || p.id === "fossil_q" || p.id === "foundation" || p.id === "gcp_learner" || p.id === "resume_creation") && sb.coreTags ? '<b style="display:flex;flex-wrap:wrap;column-gap:.85rem;row-gap:.35rem;font-weight:700">' + sb.coreTags.map(function(t){return '<span style="font-family:inherit;letter-spacing:normal;font-size:inherit;color:var(--gold);text-transform:none">#'+ixEsc(t)+'</span>';}).join("") + '</b>' : "<b>" + ixEsc(sb.brandDesc) + "</b>") + "</p>" : "");
+      "</span>" + ((p.id === "sss_master_trainer" || p.id === "pgp_retail" || p.id === "apac_leadership" || p.id === "fossil_q" || p.id === "foundation" || p.id === "gcp_learner" || p.id === "resume_creation") && sb.coreTags ? '<b style="display:flex;flex-wrap:wrap;column-gap:.85rem;row-gap:.35rem;font-weight:700">' + sb.coreTags.map(function(t){return '<span style="font-family:inherit;letter-spacing:normal;font-size:inherit;color:var(--gold);text-transform:none;white-space:nowrap">#'+ixEsc(t)+'</span>';}).join("") + '</b>' : "<b>" + ixEsc(sb.brandDesc) + "</b>") + "</p>" : "");
   var sim = p.interactive || {};
   if(p.id === "ems_retail"){
     var emsT = EMS_LABELS[genLang()] || EMS_LABELS.zh;
@@ -1988,7 +1991,11 @@ function renderGeneric(p){
   if(oldSimHead) oldSimHead.remove();
   var simK = document.getElementById("gen-sim-k"), simH = document.getElementById("gen-sim-title");
   simK.style.display = ""; simH.style.display = "";
-  /* reuse original sec-head */
+  if(p.id === "sss_master_trainer" || p.id === "pgp_retail" || p.id === "apac_leadership" || p.id === "fossil_q" || p.id === "foundation" || p.id === "gcp_learner" || p.id === "resume_creation"){
+    var simCard = document.getElementById("gen-sim-body").closest(".gen-sim");
+    simCard.insertAdjacentHTML("beforebegin", '<div class="sec-head" id="gen-sss-sim-head"><span class="k">04 · Interactive Simulator</span><h2>'+genEsc(genLoc(sim.title))+'</h2></div>');
+    simK.style.display = "none"; simH.style.display = "none";
+  }
   moveSimIntro("gen-simulator");
   document.getElementById("gen-sim-body").innerHTML = renderProjectInteractive(p);
   if(p.id === "learn_with_galaxy") initGalaxyCanvas();
@@ -1997,7 +2004,7 @@ function renderGeneric(p){
   renderRail(p.id);
   var rel = document.getElementById("gen-related");
   rel.innerHTML = "";
-  var all = [{id:"triumph", title:{zh:"Triumph 192 間門市組織與激勵重塑",en:"Triumph: Organization & Incentive Redesign for 192 Stores",cn:"Triumph 192 间门市组织与激励重塑"}, badge:"Org Transformation"},
+  var all = [{id:"triumph", title:{zh:"Triumph｜零售組織與人才制度重塑",en:"Triumph | Retail Organization & Talent System Redesign",cn:"Triumph｜零售组织与人才制度重塑"}, badge:"Org Transformation"},
              {id:"bose", title:{zh:"Bose 大中華區培訓戰略",en:"Bose Greater China Training Strategy",cn:"Bose 大中华区培训战略"}, badge:"GC Strategy"}]
     .concat(PROJECT_DATA);
   all.filter(function(x){ return x.id !== p.id; }).slice(0, 3).forEach(function(x){
@@ -2683,9 +2690,9 @@ renderBose();
 function moveSimIntro(secId){
   var sec = document.getElementById(secId); if(!sec) return;
   var intro = sec.querySelector(".sec-intro"), panel = sec.querySelector(".sim, .gen-sim");
-  if(intro && panel){
-    intro.classList.remove("sim-intro");
-    panel.parentNode.insertBefore(intro, panel);
+  if(intro && panel && intro.parentNode !== panel){
+    intro.classList.add("sim-intro");
+    panel.insertBefore(intro, panel.firstChild);
   }
 }
 moveSimIntro("simulator-triumph");
