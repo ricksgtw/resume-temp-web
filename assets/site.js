@@ -32,7 +32,7 @@ var I18N = {
   j2b2:`主導門市組織與激勵制度調整，設計「職級 × 能力 × 薪資」連動模型；培訓連結門市 KPI，三個月內 NPS 躍升至<b>亞太區第一</b>。`,
   j2b3:`從零建立電話行銷團隊與 SOP，開闢新銷售渠道，每月創造約 <b>NT$100 萬</b>營收。`,
   j3th:`大中華區培訓戰略與治理`,
-  j3b1:`統籌大中華區培訓戰略，對齊商業目標，支援營收達成 <b>103%–112%</b>；以前線市場洞察影響全球產品路徑圖。`,
+  j3b1:`統籌大中華區培訓戰略，對齊商業目標，支援年度業績目標達成 <b>103%</b>；以前線市場洞察影響全球產品路徑圖。`,
   j3b2:`重整 Content Team 與 LMS 生態，優化學習體驗（LX）與跨市場協作，建構區域領導力體系。`,
   j3b3:`建立標準化 GTM 檢核機制，以訓練準備度作為上市風控指標，確保導入精準度與速度。`,
   j4co:`獨立顧問`, j4th:`零售營運與訓練顧問`,
@@ -56,7 +56,7 @@ var I18N = {
   j8b3:`以訓練支援市佔成長，協助市佔率由 17% 提升至 <b>47%</b>。`,
   port_h:`精選專案與作品`, f_all:`全部`, detail_btn:`查看詳情`,
   pr1cap:`間門市`, pr1t:`Triumph 192 間門市組織與激勵重塑`, pr1d:`建立「職級 × 能力 × 薪資」連動模型，培訓連結門市 KPI，推動 NPS 躍升至亞太區第一。`,
-  pr2t:`Bose 大中華區培訓戰略`, pr2d:`統籌大中華區 NPL 與培訓戰略，將前線洞察轉化為全球產品路徑圖，支援營收達成 103%–112%。`,
+  pr2t:`Bose 大中華區培訓戰略`, pr2d:`統籌大中華區 NPL 與培訓戰略：跨市場協作、人才培育與上市治理，支援年度業績目標達成 103%。`,
   pr3t:`Samsung Master Trainer 制度與零售 LMS`, pr3d:`創立全台 Master Trainer 認證體系與零售 LMS 平台，培訓超過 1,500 名前線人員。`,
   pr4t:`Fossil 多品牌領導力與 PGP 計畫`, pr4d:`跨四品牌訓練體系與 Potential Group Program，讓前線主管從「執行者」轉型為「領導者」。`,
   pr5cap:`店導入進行中`, pr5t:`鼎洰 AIoT 能源專案`, pr5d:`12 店專案完成現場勘查與數據蒐集，安裝與上線預計 2027 年 1 月；同步推進三項 AI 輔助產品。`,
@@ -86,7 +86,7 @@ var I18N = {
   notes_pending:`待你確認`,
   pnd2:`照片沿用舊站版本，是否換新照片？`,
   pnd3:`履歷下載沿用舊站 Google Drive 連結，是否換最新版檔案？`,
-  pnd4:`12 個專案已全部整合進這一頁（主頁＋12 專案頁，點哪個跳哪個）；底部已加 LinkedIn 圖示並移除 Threads、Vocus。內容細節請卡卡後續更新。`,
+  pnd4:`12 個專案已全部整合進這一頁（主頁＋12 專案頁，點哪個跳哪個）；底部快速導覽含 LinkedIn 圖示。內容細節請卡卡後續更新。`,
   n15:`專案頁樣本完成一頁：Triumph 192 間門市組織與激勵重塑，套主頁同模板（同頂部 nav＋回首頁、較矮的酒紅 Hero＋數據條、總覽、主體模型互動、相關專案、Let's Connect 深酒紅頁尾）；主頁與專案頁底部都有同主題快速導覽，連到主頁各區塊，點「專案」展開 12 個專案清單，全部可點進各自的專案頁。`,
   back_home:`回首頁`, sample_btn:`查看專案頁樣本`,
   qn_home:`首頁`, qn_projects:`專案`,
@@ -113,7 +113,9 @@ var I18N = {
   pj_s2t:`培訓連結門市 KPI`, pj_s2d:`以能力管理取代單次課程：培訓目標對齊門市 KPI，主管輔導有依據，學習成效能在現場被驗證。`,
   pj_s3t:`營運與渠道一起補齊`, pj_s3d:`客服四渠道（電話、線上、社群、門市客訴）統一管理，並從零建立電話行銷團隊與 SOP，開闢新銷售渠道。`,
   pj_model_h:`職級 × 能力 × 薪資 連動模型`,
-  pj_model_intro:`三個元素互相連動，缺一不可。點選任一元素，看它在制度裡扮演的角色。`,
+  pj_model_intro:`三個元素互相連動，缺一不可。以下完整呈現每個元素在制度裡扮演的角色。`,
+  pj_sim_h:`互動模擬：不同職級的能力與薪酬`,
+  pj_sim_intro:`選擇職級，查看該職級的核心職責、能力分佈與薪酬結構如何連動。本演練為制度示意。`,
   pj_m1t:`職級`, pj_m2t:`能力`, pj_m3t:`薪資`,
   pj_m1h:`職級：看得見的晉升路徑`, pj_m1d:`把門市職位拆成清楚的階梯，每一級的責任範圍與期待行為都寫明。前線不再猜「做到什麼程度可以升」，主管也不再憑感覺用人。`,
   pj_m2h:`能力：培訓對準缺口`, pj_m2d:`每一職級對應明確的能力要求，培訓與認證直接對準缺口設計。學習不再是福利，而是晉升的必經之路，參與動機自然不同。`,
@@ -126,34 +128,38 @@ var I18N = {
   view_project_btn:`查看專案頁`, qp_done_tag:`專案頁 · 點我進入`,
   n16:`第二頁專案頁完成：Bose 大中華區培訓戰略，套主頁與 Triumph 樣本同模板（較矮酒紅 Hero＋數據條、總覽、做法、戰略模型互動、成果、相關專案、Let's Connect 深酒紅頁尾）；可從作品集 Bose 卡片、Triumph 頁相關專案、或底部快速導覽「專案」清單進入。其餘 10 個專案已用同模板整合進本頁，作品集 12 張卡與底部清單點哪個跳哪個。`,
   bx_title:`Bose 大中華區<br />培訓戰略`,
-  bx_lede:`統籌大中華區新品上市（NPL）與培訓戰略，對齊商業目標。透過跨市場內容共製、學習體系與通路賦能，把培訓從支援功能轉化為可複製的區域競爭力。`,
-  bx_stat1:`堂課`, bx_stat2:`人次（團隊培訓）`, bx_stat3:`週｜教材交付週期`, bx_stat4:`位直屬 Trainer`,
-  bx_over_p1:`大中華區培訓的難題，不在課程不夠多，而在<b>各市場節奏不同、上市時程緊，培訓若跟不上商業目標，就只是成本。</b>新品上市（NPL）一波接一波，前線需要的不只是產品知識，而是能直接轉成銷售行為的準備度。三區原本各自製作同一新品簡報及影片，平均交付約需七週，重複投入更排擠了團隊改善與創新的時間。`,
-  bx_over_p2:`我的做法是先把培訓戰略對齊商業目標，統籌大中華區 NPL，讓每次上市訓練都有明確目的。同時重整 Content Team 與 LMS 學習生態，優化學習體驗（LX）與跨市場協作：管理四位直屬 Trainer，依業績、重要性和急迫性排序專案，以儀表板掌握進度，採共製教材、各市場在地化，縮短交付並讓管理者有一致的執行標準。`,
-  bx_over_p3:`更重要的是把前線變成洞察來源：整理業績與現場觀察，作為區域銷售策略、教材更新與總部市場回饋的依據。這套戰略建立在先前台港澳市場的實作基礎上，包括新人 Onboarding、教練制度、軟技能與 TTT 課程，以及門市績效追蹤。進一步依各通路需求培育店長與經銷商講師，並將亞洲 GOLD 新品資訊依 NDA、各市場上市進度分階段揭露，讓區域策略有現場方法與執行制度支撐。`,
+  bx_lede:`四位培訓講師，如何支撐大中華區不同市場的新品上市？我以跨市場協作、人才培育及上市治理，讓培訓成為可複製的商業能力。`,
+  bx_stat1:`年度業績目標達成率`, bx_stat2:`培訓人次`, bx_stat3:`教材交付時間縮短`, bx_stat4:`經銷商門市網絡規模`,
+  bx_over_p1:`大中華區培訓的難題，不在課程不夠多，而在<b>各市場節奏不同、各通路有自己的問題、上市時程緊，培訓若跟不上商業目標，就難以轉化為實際的業務成果。</b>真正的挑戰，是讓第一線銷售人員在新品上市前掌握產品知識與銷售技巧，並將兩者轉化為實際銷售行動。`,
+  bx_over_p2:`管理四位直屬講師，統籌中國及台港澳的直營、經銷與電商培訓，並親自教授銷售技巧及進行門市帶教。以人才培育與績效追蹤經驗為基礎，重新設計區域培訓的分工與執行標準。`,
+  bx_over_p3:`更重要的是把前線變成洞察來源：整理業績與現場觀察，作為區域銷售策略、教材更新與總部市場回饋的依據。這套戰略建立在先前台港澳市場的實作基礎上，包括新人 Onboarding、教練制度、軟技能與 TTT 課程，以及門市績效追蹤。進一步依各通路需求培育店長與經銷商講師，並將亞洲未上市新品資訊依 NDA、各市場上市進度分階段揭露，讓區域策略有現場方法與執行制度支撐。`,
   bx_info_scope:`大中華區 · NPL 與培訓戰略 · Content Team / LMS`,
   bx_role_val:`Training Manager, Greater China · Project Owner & Training Lead`,
   bx_comp_k:`核心能力`,
   bx_challenge_h:`挑戰`,
-  bx_strategy_h:`策略`,
+  bx_strategy_h:`我的責任`,
   bx_foundation_h:`實作基礎`,
   bx_s1t:`先對齊商業目標，再排培訓`, bx_s1d:`培訓先對齊業績與上市節奏。以重要性和急迫性排序專案，刪減低效益工作，並用儀表板讓責任人、進度與成果透明。`,
   bx_s2t:`前線洞察，帶回區域與總部`, bx_s2d:`以各市場的業績與現場觀察決定新品教材及帶教重點；三區共製 Product Overview 與影片，各自依語言與文化在地化，兼顧標準與顧客需求。`,
-  bx_s3t:`上市準備度與通路賦能`, bx_s3d:`依市場鋪貨與上市時程規劃 GOLD 培訓，並以店長能力標準、TTT、經銷商講師制度及評核，讓第一線與通路具備自行落地的能力。`,
-  bx_model_h:`戰略對齊 × 學習生態 × 上市檢核`,
-  bx_model_intro:`三個元素互相連動，缺一不可。以下完整呈現我如何分配資源、建立標準並擴大管理能力。`,
+  bx_s3t:`上市準備度與通路賦能`, bx_s3d:`依市場鋪貨與上市時程規劃未上市新品培訓，並以店長能力標準、TTT、經銷商講師制度及評核，讓第一線與通路具備自行落地的能力。`,
+  bx_model_h:`戰略與執行`,
+  bx_model_intro:`戰略對齊 × 學習生態 × 上市檢核`,
   bx_m1t:`戰略對齊`, bx_m2t:`學習生態`, bx_m3t:`上市檢核`,
-  bx_m1h:`戰略對齊：培訓跟著商業目標走`, bx_m1d:`以業績、重要性、急迫性及投入資源審視專案。儀表板使跨市場進度透明，降低重複工作，為團隊保留新的創意與改善時間。`,
-  bx_m2h:`學習生態：內容共製與人才培育`, bx_m2d:`整合 Content Team 與 LMS，採新品簡報及影片共製、各市場在地化，配合種子講師與店長培育，讓學習不只是一門課，而是持續運轉的系統。`,
-  bx_m3h:`上市檢核：準備度決定上市品質`, bx_m3d:`亞洲 GOLD 依 NDA、資訊揭露權限與各市場鋪貨時程分階段安排。以 Trainer、通路講師及店長的訓練進度追蹤執行，及早發現準備缺口。`,
-  bx_o1:`大中華區團隊共完成 132 堂課、4,467 人次培訓。`,
-  bx_o2b:`7 → 3 週`, bx_o2:`新品教材與影片交付週期由約 7 週降至 3 週，時間縮短約 57%；各市場仍可因文化差異調整。`,
-  bx_o3:`輔導中國大型經銷商建立自主培訓能力，其門市網絡超過 400 間，涵蓋一至三線城市；此數為經銷商網絡規模，非原廠直管店數或完訓人數。`,
-  bx_radar_h:`產品組合管理`, bx_radar_d:`展示不同產品線的銷售賦能思維：依降噪、舒適度、音質與使用情境等面向規劃顧客試聽與展示。點選品類切換雷達圖；數值為策略示意，非實測評分或官方產品規格。`,
+  bx_m1h:`戰略對齊｜讓四人團隊發揮更大效益`, bx_m1d:`以業績、重要性與急迫性排序專案，透過儀表板整合進度及成果。新品簡報（Product Overview）與影片改為共同製作、各市場在地化，交付由約七週縮至三週。`,
+  bx_m2h:`學習生態｜讓通路自己具備培訓能力`, bx_m2d:`整合內容團隊與 LMS，建立店長能力標準、個別輔導及種子講師培育（TTT）。協助擁有 400 多間門市的經銷商建立講師、教材與評核制度，原廠由直接授課轉向輔導與品質監督。`,
+  bx_m3h:`上市檢核｜讓各市場在正確時間前做好準備`, bx_m3d:`統籌亞洲市場未上市新品培訓，依保密協議（NDA）、資訊揭露權限及各市場鋪貨時程安排培訓。追蹤講師與通路準備度，將第一線業績和顧客回饋帶回教材及區域決策。`,
+  bx_o1:`疫情期間，大中華區達成年度業績目標，團隊完成 132 堂課，支援各市場銷售。`,
+  bx_o2b:`7 → 3 週`, bx_o2:`教材與影片交付週期由約七週縮短至三週，並保留各市場在地化彈性。`,
+  bx_o3:`協助大型經銷商建立自主培訓體系，原廠團隊從直接授課轉向人才培育與品質監督。`,
+  bx_radar_h:`產品組合管理`, bx_radar_d:`同一套銷售方式無法適用所有產品。選擇品類，探索如何依產品特色、客群與使用情境設計試聽、展示和帶教。雷達數值為策略示意。`,
   bx_weight:`示意策略權重`, bx_flow_h:`NPL 專案管理路徑`, bx_adv_h:`核心競爭優勢`,
-  bx_sim_h:`戰略賦能與商務價值轉化`, bx_sim_sub:`NPL 落地模擬：從市場訊號到商務決策。選擇市場情境、部署培訓與銷售策略，觀察可能的影響。下方為示意情境，非 Bose 實際績效。`,
-  bx_insight_h:`策略洞察：產品力即戰略`,
-  bx_insight:`在 Bose 的 NPL 專案中，我的角色是「翻譯者」：將技術特色轉化為顧客可感知的價值，透過符合產品、文化與客群的視聽體驗、情境式銷售與帶教，使第一線有能力將策略落在人與顧客身上。更重要的是，我希望培養的是管理者，而不是執行者：讓 Trainer 培育經銷商講師及店長，使這套方法能在不同市場持續複製。`,
+  bx_out_business:`業績支援`,
+  bx_out_efficiency:`營運效率`,
+  bx_out_talent:`人才與通路發展`,
+  bx_flow_intro:`從產品規劃到各市場上市`,
+  bx_sim_h:`如果你是區域培訓主管？`, bx_sim_sub:`選擇一個市場情境，再決定培訓與銷售策略，看看不同決策的可能影響。本演練為示意，非實際績效。`,
+  bx_insight_h:`我的管理信念`,
+  bx_insight:`產品力即戰略：把技術轉化為顧客真正能感受的價值，讓講師培養管理者，讓管理者帶出更強的第一線。`,
   n18:`12 個專案頁逐頁對照舊版補齊：每頁右側導覽（本頁章節＋Created By＋Project Info＋核心能力＋策略洞察）與原模擬器／互動（ORID、領導力自測、ESCO 精算、Wear OS 手錶、同理心、GSP 展示、S Pen 畫布、Prompt／協作回放、限時話術、Learning ROI 等）全部整合，手機改上方換行導覽。`,
   n17:`Bose 頁補完整：參考 GitHub 原站模擬器（project_npl_sound）移植產品組合雷達圖（四品類切換）、NPL 專案管理路徑五步驟、競爭優勢八項、NPL 落地模擬器（市場情報 → 戰略部署 → 商務結果，三情境雙選項）與策略洞察，套酒紅＋暖金同模板、三語同步；原站綠色改暖金。`,
   foot_h:`與我聯繫`,
@@ -191,7 +197,7 @@ var I18N = {
   j2b2:`Led store organization and incentive redesign with a "Grade × Competency × Salary" model; linked training to store KPIs and drove NPS to <b>#1 in APAC</b> within three months.`,
   j2b3:`Built a telemarketing team and SOPs from scratch, opening a new sales channel generating ~<b>NT$1M</b> in monthly revenue.`,
   j3th:`Greater China Training Strategy & Governance`,
-  j3b1:`Orchestrated Greater China training strategy aligned with business goals, supporting <b>103%–112%</b> revenue attainment; influenced the global product roadmap with frontline market insight.`,
+  j3b1:`Orchestrated Greater China training strategy aligned with business goals, supporting <b>103%</b> annual sales target attainment; influenced the global product roadmap with frontline market insight.`,
   j3b2:`Restructured the Content Team and LMS ecosystem, optimizing learning experience (LX), cross-market collaboration and regional leadership development.`,
   j3b3:`Established standardized GTM checks using training readiness as a launch risk indicator.`,
   j4co:`Independent Consultant`, j4th:`Retail Operations & Training Consultant`,
@@ -215,7 +221,7 @@ var I18N = {
   j8b3:`Supported market-share growth from 17% to <b>47%</b> through training.`,
   port_h:`Featured Portfolio`, f_all:`All`, detail_btn:`View Details`,
   pr1cap:`stores`, pr1t:`Triumph: Organization & Incentive Redesign for 192 Stores`, pr1d:`Built a "Grade × Competency × Salary" model and linked training to store KPIs, driving NPS to #1 in APAC.`,
-  pr2t:`Bose Greater China Training Strategy`, pr2d:`Orchestrated Greater China NPL and training strategy, turning frontline insight into the global product roadmap and supporting 103%–112% revenue attainment.`,
+  pr2t:`Bose Greater China Training Strategy`, pr2d:`Led Greater China NPL and training strategy: cross-market collaboration, talent development and launch governance supporting 103% annual sales target attainment.`,
   pr3t:`Samsung Master Trainer System & Retail LMS`, pr3d:`Established Taiwan's Master Trainer certification system and retail LMS platform, training over 1,500 frontline staff.`,
   pr4t:`Fossil Multi-Brand Leadership & PGP`, pr4d:`Four-brand training system and Potential Group Program, moving frontline managers from executors to leaders.`,
   pr5cap:`store rollout in progress`, pr5t:`Dingju AIoT Energy Project`, pr5d:`12-store project with site surveys and data collection complete; installation and go-live expected January 2027, alongside three AI-assisted products.`,
@@ -272,7 +278,9 @@ var I18N = {
   pj_s2t:`Link training to store KPIs`, pj_s2d:`Competency management replaced one-off courses: training goals aligned with store KPIs, coaching had a basis, and learning impact could be verified on the floor.`,
   pj_s3t:`Complete operations and channels`, pj_s3d:`Unified the four service channels (phone, online, social, store complaints) and built a telemarketing team and SOPs from scratch, opening a new sales channel.`,
   pj_model_h:`The Grade × Competency × Salary Model`,
-  pj_model_intro:`The three elements move together — none works alone. Select any element to see its role in the system.`,
+  pj_model_intro:`The three elements move together — none works alone. Below is the full model of each element's role in the system.`,
+  pj_sim_h:`Interactive Simulator: Capability & Pay by Role Level`,
+  pj_sim_intro:`Select a role level to see how its core responsibilities, capability mix and compensation structure connect. Illustrative model.`,
   pj_m1t:`Grade`, pj_m2t:`Competency`, pj_m3t:`Salary`,
   pj_m1h:`Grade: a visible promotion path`, pj_m1d:`Store roles form a clear ladder, each level with defined scope and expected behavior. The frontline no longer guesses what promotion takes, and managers no longer staff by feel.`,
   pj_m2h:`Competency: training aimed at the gap`, pj_m2d:`Each grade carries explicit capability requirements, and training and certification are designed against those gaps. Learning stops being a perk and becomes the path to promotion.`,
@@ -285,34 +293,38 @@ var I18N = {
   view_project_btn:`View Project Page`, qp_done_tag:`Project page · tap to enter`,
   n16:`Second project page done: Bose Greater China Training Strategy, on the same template as home and the Triumph sample (shorter burgundy hero with stats bar, overview, approach, interactive strategy model, outcomes, related projects, Let's Connect footer). Enter it from the portfolio Bose card, the Triumph page's related projects, or the bottom quick nav Projects list. The remaining 10 pages are pending.`,
   bx_title:`Bose Greater China<br />Training Strategy`,
-  bx_lede:`Led Greater China NPL and training strategy in alignment with business goals. Shared content, learning systems and channel enablement turned training from a support function into a scalable regional capability.`,
-  bx_stat1:`courses`, bx_stat2:`participant instances (team delivery)`, bx_stat3:`weeks | content delivery cycle`, bx_stat4:`direct-report trainers`,
-  bx_over_p1:`The challenge in Greater China training was not a shortage of courses, but <b>different market rhythms and tight launches: training that cannot keep up with business goals becomes a cost.</b> Each market needs more than product knowledge; it needs launch readiness that translates into sales behavior. Three markets originally produced the same launch materials separately, taking around seven weeks and leaving less time for improvement and innovation.`,
-  bx_over_p2:`My approach was to align training strategy with business goals first, coordinating Greater China NPL so each launch program had a commercial purpose. I reorganized Content Team and LMS learning practices to improve learning experience and cross-market collaboration: led four direct-report trainers, prioritized projects by performance, importance and urgency, tracked progress in a dashboard, and shared production with local adaptation to shorten delivery and align execution standards.`,
-  bx_over_p3:`More importantly, the frontline became a source of insight: sales data and field observations informed regional sales strategy, content updates and market feedback to headquarters. This strategy built on earlier Taiwan/Hong Kong/Macau hands-on experience in onboarding, coaching, soft-skills and TTT courses, and store performance tracking. I then developed channel-specific store managers and distributor instructors, and phased Asia GOLD disclosure by NDA and local launch timing, linking regional strategy to practical methods and implementation systems.`,
+  bx_lede:`How can four trainers support new product launches across Greater China's different markets? Through cross-market collaboration, talent development and launch governance, I turned training into a replicable commercial capability.`,
+  bx_stat1:`Annual sales target attainment`, bx_stat2:`Training participant instances`, bx_stat3:`Shorter content delivery time`, bx_stat4:`Distributor store network`,
+  bx_over_p1:`The challenge in Greater China training was not a shortage of courses, but <b>different market rhythms, channel-specific issues and tight launch timelines: training that cannot keep up with business goals rarely becomes real business results.</b> The real challenge was ensuring frontline sales staff mastered both product knowledge and selling skills before launch — and turned both into sales action.`,
+  bx_over_p2:`I managed four direct-report trainers and coordinated direct-store, distributor and e-commerce training across mainland China, Taiwan, Hong Kong and Macau, while personally teaching selling skills and coaching in stores. Building on talent development and performance-tracking experience, I redesigned how regional training was divided and executed.`,
+  bx_over_p3:`More importantly, the frontline became a source of insight: sales data and field observations informed regional sales strategy, content updates and market feedback to headquarters. This strategy built on earlier Taiwan/Hong Kong/Macau hands-on experience in onboarding, coaching, soft-skills and TTT courses, and store performance tracking. I then developed channel-specific store managers and distributor instructors, and phased unreleased-product disclosure in Asia by NDA and local launch timing, linking regional strategy to practical methods and implementation systems.`,
   bx_info_scope:`Greater China · NPL & training strategy · Content Team / LMS`,
   bx_role_val:`Training Manager, Greater China · Project Owner & Training Lead`,
   bx_comp_k:`Key Competencies`,
   bx_challenge_h:`The Challenge`,
-  bx_strategy_h:`The Strategy`,
+  bx_strategy_h:`My Responsibility`,
   bx_foundation_h:`Implementation Foundation`,
   bx_s1t:`Align with business goals before scheduling training`, bx_s1d:`Align training with sales and launch rhythms first. Prioritize projects by importance and urgency, remove low-value work and make owners, progress and results visible through a dashboard.`,
   bx_s2t:`Bring frontline insight back to the region and HQ`, bx_s2d:`Use each market's sales data and field observations to prioritize launch content and coaching. Share Product Overview and video production across three markets, then localize to balance standards with customer needs.`,
-  bx_s3t:`Launch readiness and channel enablement`, bx_s3d:`Plan GOLD training according to local distribution and launch timing; use manager competency standards, TTT, distributor instructors and assessments to equip frontline teams and partners to execute independently.`,
-  bx_model_h:`Strategy Alignment × Learning Ecosystem × Launch Readiness`,
-  bx_model_intro:`The three elements work together. Below is the full model for allocating resources, setting standards and scaling management capability.`,
+  bx_s3t:`Launch readiness and channel enablement`, bx_s3d:`Plan unreleased-product training according to local distribution and launch timing; use manager competency standards, TTT, distributor instructors and assessments to equip frontline teams and partners to execute independently.`,
+  bx_model_h:`Strategy & Execution`,
+  bx_model_intro:`Strategy Alignment × Learning Ecosystem × Launch Readiness`,
   bx_m1t:`Strategy Alignment`, bx_m2t:`Learning Ecosystem`, bx_m3t:`Launch Readiness`,
-  bx_m1h:`Strategy alignment: training follows business goals`, bx_m1d:`Review projects against sales impact, importance, urgency and resource needs. A shared dashboard makes progress visible, reduces duplication and frees time for improvement and creativity.`,
-  bx_m2h:`Learning ecosystem: shared content and talent development`, bx_m2d:`Integrate content and LMS practices through shared launch slides and videos with local adaptation, supported by trainer and manager development so learning becomes a sustained system rather than a standalone class.`,
-  bx_m3h:`Launch readiness: preparation supports launch quality`, bx_m3d:`Phase Asia GOLD briefings by NDA, disclosure authorization and local distribution timing. Track trainer, channel instructor and store-manager preparation to identify readiness gaps early.`,
-  bx_o1:`The Greater China team delivered 132 courses and 4,467 participant instances.`,
-  bx_o2b:`7 → 3 weeks`, bx_o2:`Launch materials and videos moved from about seven weeks to three, a roughly 57% shorter delivery cycle, while maintaining local adaptation.`,
-  bx_o3:`Enabled a major mainland Chinese distributor to build its own training capability; its network included more than 400 stores across tier 1–3 cities. This is the partner's footprint, not company-operated stores or the number trained.`,
-  bx_radar_h:`Portfolio Management`, bx_radar_d:`Explore the sales enablement approach across product lines: plan listening and demonstrations around noise cancellation, comfort, sound and usage scenarios. Switch categories to view illustrative radar scores, not measured ratings or official product specifications.`,
+  bx_m1h:`Strategy Alignment | Making a Four-Person Team Go Further`, bx_m1d:`Projects were prioritized by sales impact, importance and urgency, with a dashboard integrating progress and results. New-product briefings (Product Overview) and videos moved to shared production with local adaptation, cutting delivery from about seven weeks to three.`,
+  bx_m2h:`Learning Ecosystem | Channels That Can Train Themselves`, bx_m2d:`I integrated the content team and LMS, and built store-manager competency standards, individual coaching and seed-trainer development (TTT). A distributor with 400+ stores was helped to build its own instructor, content and assessment systems, shifting the brand team from direct teaching to coaching and quality oversight.`,
+  bx_m3h:`Launch Readiness | Every Market Ready in Time`, bx_m3d:`I coordinated unreleased-product training across Asian markets under confidentiality agreements (NDA), disclosure authorization and local distribution timing. Trainer and channel readiness was tracked, and frontline sales results and customer feedback were fed back into content and regional decisions.`,
+  bx_o1:`During the pandemic, Greater China achieved its annual sales target; the team delivered 132 courses supporting sales across markets.`,
+  bx_o2b:`7 → 3 weeks`, bx_o2:`Content and video delivery shortened from about seven weeks to three, while keeping local adaptation flexibility.`,
+  bx_o3:`A major distributor built its own training system, shifting the brand team from direct teaching to talent development and quality oversight.`,
+  bx_radar_h:`Portfolio Management`, bx_radar_d:`One selling approach does not fit every product. Select a category to explore how listening experiences, demonstrations and coaching are designed around product features, audiences and usage scenarios. Radar values are illustrative.`,
   bx_weight:`Illustrative weight`, bx_flow_h:`NPL Management Process`, bx_adv_h:`Core Competitive Advantages`,
-  bx_sim_h:`Strategic Enablement & Business Value`, bx_sim_sub:`NPL simulation: move from market signals to commercial decisions. Select a scenario, deploy an enablement and sales strategy, and examine potential effects. Illustrative scenarios, not actual Bose performance.`,
-  bx_insight_h:`Strategic Reflection: Product is Strategy`,
-  bx_insight:`In Bose NPL, my role was a translator of technology into value customers can perceive. Product-specific audio and visual experiences, localized selling scenarios and coaching helped frontline teams turn strategy into customer experiences. More importantly, I aimed to develop managers rather than task executors: trainers who could develop distributor instructors and store managers so the approach could be repeated across markets.`,
+  bx_out_business:`Business Support`,
+  bx_out_efficiency:`Operational Efficiency`,
+  bx_out_talent:`Talent & Channel Development`,
+  bx_flow_intro:`From product planning to launch in each market`,
+  bx_sim_h:`If You Were the Regional Training Lead?`, bx_sim_sub:`Choose a market scenario, then decide the training and sales strategy to see the possible impact of different decisions. This exercise is illustrative, not actual performance.`,
+  bx_insight_h:`My Management Belief`,
+  bx_insight:`Product is strategy: turn technology into value customers can truly feel; let trainers develop managers, and managers build a stronger frontline.`,
   n18:`All 12 project pages completed page by page against the originals: each now has the right rail (page sections, Created By, Project Info, competencies, strategic insight) and its original simulator/interactive (ORID, leadership diagnostic, ESCO calculator, Wear OS watch, empathy, GSP demo, S Pen canvas, prompt/chat replay, timed pitch, Learning ROI); on phones the rail becomes a wrapping top nav.`,
   n17:`Bose page completed: product portfolio radar (four switchable categories), the five-step NPL management path, eight competitive advantages, the NPL launch simulator (market intelligence → strategic intervention → business outcome; three scenarios, two options each) and the strategic reflection were ported from the original GitHub page (project_npl_sound) into the burgundy + gold template with trilingual sync; the original green accents became warm gold.`,
   foot_h:`Get in Touch`,
@@ -350,7 +362,7 @@ var I18N = {
   j2b2:`主导门市组织与激励制度调整，设计「职级 × 能力 × 薪资」连动模型；培训连结门市 KPI，三个月内 NPS 跃升至<b>亚太区第一</b>。`,
   j2b3:`从零建立电话行销团队与 SOP，开辟新销售渠道，每月创造约 <b>NT$100 万</b>营收。`,
   j3th:`大中华区培训战略与治理`,
-  j3b1:`统筹大中华区培训战略，对齐商业目标，支持营收达成 <b>103%–112%</b>；以前线市场洞察影响全球产品路径图。`,
+  j3b1:`统筹大中华区培训战略，对齐商业目标，支持年度业绩目标达成 <b>103%</b>；以前线市场洞察影响全球产品路径图。`,
   j3b2:`重整 Content Team 与 LMS 生态，优化学习体验（LX）与跨市场协作，建构区域领导力体系。`,
   j3b3:`建立标准化 GTM 检核机制，以训练准备度作为上市风控指标，确保导入精准度与速度。`,
   j4co:`独立顾问`, j4th:`零售营运与训练顾问`,
@@ -374,7 +386,7 @@ var I18N = {
   j8b3:`以训练支持市占成长，协助市占率由 17% 提升至 <b>47%</b>。`,
   port_h:`精选项目与作品`, f_all:`全部`, detail_btn:`查看详情`,
   pr1cap:`间门市`, pr1t:`Triumph 192 间门市组织与激励重塑`, pr1d:`建立「职级 × 能力 × 薪资」连动模型，培训连结门市 KPI，推动 NPS 跃升至亚太区第一。`,
-  pr2t:`Bose 大中华区培训战略`, pr2d:`统筹大中华区 NPL 与培训战略，将前线洞察转化为全球产品路径图，支持营收达成 103%–112%。`,
+  pr2t:`Bose 大中华区培训战略`, pr2d:`统筹大中华区 NPL 与培训战略：跨市场协作、人才培育与上市治理，支持年度业绩目标达成 103%。`,
   pr3t:`Samsung Master Trainer 制度与零售 LMS`, pr3d:`创立全台 Master Trainer 认证体系与零售 LMS 平台，培训超过 1,500 名前线人员。`,
   pr4t:`Fossil 多品牌领导力与 PGP 计划`, pr4d:`跨四品牌训练体系与 Potential Group Program，让前线主管从「执行者」转型为「领导者」。`,
   pr5cap:`店导入进行中`, pr5t:`鼎洰 AIoT 能源项目`, pr5d:`12 店项目完成现场勘查与数据搜集，安装与上线预计 2027 年 1 月；同步推进三项 AI 辅助产品。`,
@@ -431,7 +443,9 @@ var I18N = {
   pj_s2t:`培训连结门市 KPI`, pj_s2d:`以能力管理取代单次课程：培训目标对齐门市 KPI，主管辅导有依据，学习成效能在现场被验证。`,
   pj_s3t:`营运与渠道一起补齐`, pj_s3d:`客服四渠道（电话、线上、社群、门市客诉）统一管理，并从零建立电话行销团队与 SOP，开辟新销售渠道。`,
   pj_model_h:`职级 × 能力 × 薪资 连动模型`,
-  pj_model_intro:`三个元素互相连动，缺一不可。点选任一元素，看它在制度里扮演的角色。`,
+  pj_model_intro:`三个元素互相连动，缺一不可。以下完整呈现每个元素在制度里扮演的角色。`,
+  pj_sim_h:`互动模拟：不同职级的能力与薪酬`,
+  pj_sim_intro:`选择职级，查看该职级的核心职责、能力分布与薪酬结构如何连动。本演练为制度示意。`,
   pj_m1t:`职级`, pj_m2t:`能力`, pj_m3t:`薪资`,
   pj_m1h:`职级：看得见的晋升路径`, pj_m1d:`把门市职位拆成清楚的阶梯，每一级的责任范围与期待行为都写明。前线不再猜「做到什么程度可以升」，主管也不再凭感觉用人。`,
   pj_m2h:`能力：培训对准缺口`, pj_m2d:`每一职级对应明确的能力要求，培训与认证直接对准缺口设计。学习不再是福利，而是晋升的必经之路，参与动机自然不同。`,
@@ -444,34 +458,38 @@ var I18N = {
   view_project_btn:`查看项目页`, qp_done_tag:`项目页 · 点我进入`,
   n16:`第二页项目页完成：Bose 大中华区培训战略，套主页与 Triumph 样本同模板（较矮酒红 Hero＋数据条、总览、做法、战略模型互动、成果、相关项目、Let's Connect 深酒红页尾）；可从作品集 Bose 卡片、Triumph 页相关项目、或底部快速导航「项目」清单进入。其余 10 页待套用。`,
   bx_title:`Bose 大中华区<br />培训战略`,
-  bx_lede:`统筹大中华区新品上市（NPL）与培训战略，对齐商业目标。通过跨市场内容共制、学习体系与渠道赋能，把培训从支持功能转化为可复制的区域竞争力。`,
-  bx_stat1:`堂课`, bx_stat2:`人次（团队培训）`, bx_stat3:`周｜教材交付周期`, bx_stat4:`位直属 Trainer`,
-  bx_over_p1:`大中华区培训的难题，不在课程不够多，而在<b>各市场节奏不同、上市时程紧，培训若跟不上商业目标，就只是成本。</b>新品上市（NPL）一波接一波，一线需要的不只是产品知识，而是能直接转化为销售行为的准备度。三区原本各自制作同一新品简报及影片，平均交付约需七周，重复投入更压缩了团队改善与创新的时间。`,
-  bx_over_p2:`我的做法是先把培训战略对齐商业目标，统筹大中华区 NPL，让每次上市培训都有明确目的。同时重整 Content Team 与 LMS 学习生态，优化学习体验（LX）与跨市场协作：管理四位直属 Trainer，依业绩、重要性和紧迫性排序项目，以仪表板掌握进度，采用共制教材、各市场本地化，缩短交付并让管理者有一致的执行标准。`,
-  bx_over_p3:`更重要的是把一线变成洞察来源：整理业绩与现场观察，作为区域销售策略、教材更新与总部市场反馈的依据。这套战略建立在先前台港澳市场的实作基础上，包括新人 Onboarding、教练制度、软技能与 TTT 课程，以及门店绩效追踪。进一步依各渠道需求培养店长与经销商讲师，并将亚洲 GOLD 新品信息依 NDA、各市场上市进度分阶段披露，让区域策略有现场方法与执行制度支撑。`,
+  bx_lede:`四位培训讲师，如何支撑大中华区不同市场的新品上市？我以跨市场协作、人才培育及上市治理，让培训成为可复制的商业能力。`,
+  bx_stat1:`年度业绩目标达成率`, bx_stat2:`培训人次`, bx_stat3:`教材交付时间缩短`, bx_stat4:`经销商门店网络规模`,
+  bx_over_p1:`大中华区培训的难题，不在课程不够多，而在<b>各市场节奏不同、各渠道有自己的问题、上市时程紧，培训若跟不上商业目标，就难以转化为实际的业务成果。</b>真正的挑战，是让一线销售人员在新品上市前掌握产品知识与销售技巧，并将两者转化为实际销售行动。`,
+  bx_over_p2:`管理四位直属讲师，统筹中国及台港澳的直营、经销与电商培训，并亲自教授销售技巧及进行门店带教。以人才培育与绩效追踪经验为基础，重新设计区域培训的分工与执行标准。`,
+  bx_over_p3:`更重要的是把一线变成洞察来源：整理业绩与现场观察，作为区域销售策略、教材更新与总部市场反馈的依据。这套战略建立在先前台港澳市场的实作基础上，包括新人 Onboarding、教练制度、软技能与 TTT 课程，以及门店绩效追踪。进一步依各渠道需求培养店长与经销商讲师，并将亚洲未上市新品信息依 NDA、各市场上市进度分阶段披露，让区域策略有现场方法与执行制度支撑。`,
   bx_info_scope:`大中华区 · NPL 与培训战略 · Content Team / LMS`,
   bx_role_val:`Training Manager, Greater China · Project Owner & Training Lead`,
   bx_comp_k:`核心能力`,
   bx_challenge_h:`挑战`,
-  bx_strategy_h:`策略`,
+  bx_strategy_h:`我的责任`,
   bx_foundation_h:`实作基础`,
   bx_s1t:`先对齐商业目标，再排培训`, bx_s1d:`培训先对齐业绩与上市节奏。以重要性和紧迫性排序项目，删减低效益工作，并用仪表板让责任人、进度与成果透明。`,
   bx_s2t:`一线洞察，带回区域与总部`, bx_s2d:`以各市场的业绩与现场观察决定新品教材及带教重点；三区共制 Product Overview 与影片，各自依语言与文化本地化，兼顾标准与顾客需求。`,
-  bx_s3t:`上市准备度与渠道赋能`, bx_s3d:`依市场铺货与上市时程规划 GOLD 培训，并以店长能力标准、TTT、经销商讲师制度及评核，让一线与渠道具备自行落地的能力。`,
-  bx_model_h:`战略对齐 × 学习生态 × 上市检核`,
-  bx_model_intro:`三个元素互相连动，缺一不可。以下完整呈现我如何分配资源、建立标准并扩大管理能力。`,
+  bx_s3t:`上市准备度与渠道赋能`, bx_s3d:`依市场铺货与上市时程规划未上市新品培训，并以店长能力标准、TTT、经销商讲师制度及评核，让一线与渠道具备自行落地的能力。`,
+  bx_model_h:`战略与执行`,
+  bx_model_intro:`战略对齐 × 学习生态 × 上市检核`,
   bx_m1t:`战略对齐`, bx_m2t:`学习生态`, bx_m3t:`上市检核`,
-  bx_m1h:`战略对齐：培训跟着商业目标走`, bx_m1d:`以业绩、重要性、紧迫性及投入资源审视项目。仪表板使跨市场进度透明，降低重复工作，为团队保留新的创意与改善时间。`,
-  bx_m2h:`学习生态：内容共制与人才培养`, bx_m2d:`整合 Content Team 与 LMS，采用新品简报及影片共制、各市场本地化，配合种子讲师与店长培养，让学习不只是一门课，而是持续运转的系统。`,
-  bx_m3h:`上市检核：准备度决定上市质量`, bx_m3d:`亚洲 GOLD 依 NDA、信息披露权限与各市场铺货时程分阶段安排。以 Trainer、渠道讲师及店长的培训进度追踪执行，及早发现准备缺口。`,
-  bx_o1:`大中华区团队共完成 132 堂课、4,467 人次培训。`,
-  bx_o2b:`7 → 3 周`, bx_o2:`新品教材与影片交付周期由约 7 周降至 3 周，时间缩短约 57%；各市场仍可因文化差异调整。`,
-  bx_o3:`辅导中国大型经销商建立自主培训能力，其门店网络超过 400 家，覆盖一至三线城市；此数为经销商网络规模，非原厂直管店数或完训人数。`,
-  bx_radar_h:`产品组合管理`, bx_radar_d:`展示不同产品线的销售赋能思维：依降噪、舒适度、音质与使用情境等面向规划顾客试听与展示。点选品类切换雷达图；数值为策略示意，非实测评分或官方产品规格。`,
+  bx_m1h:`战略对齐｜让四人团队发挥更大效益`, bx_m1d:`以业绩、重要性与紧迫性排序项目，透过仪表板整合进度及成果。新品简报（Product Overview）与影片改为共同制作、各市场本地化，交付由约七周缩至三周。`,
+  bx_m2h:`学习生态｜让渠道自己具备培训能力`, bx_m2d:`整合内容团队与 LMS，建立店长能力标准、个别辅导及种子讲师培育（TTT）。协助拥有 400 多家门店的经销商建立讲师、教材与评核制度，原厂由直接授课转向辅导与品质监督。`,
+  bx_m3h:`上市检核｜让各市场在正确时间前做好准备`, bx_m3d:`统筹亚洲市场未上市新品培训，依保密协议（NDA）、信息披露权限及各市场铺货时程安排培训。追踪讲师与渠道准备度，将一线业绩和顾客反馈带回教材及区域决策。`,
+  bx_o1:`疫情期间，大中华区达成年度业绩目标，团队完成 132 堂课，支持各市场销售。`,
+  bx_o2b:`7 → 3 周`, bx_o2:`教材与影片交付周期由约七周缩短至三周，并保留各市场本地化弹性。`,
+  bx_o3:`协助大型经销商建立自主培训体系，原厂团队从直接授课转向人才培育与品质监督。`,
+  bx_radar_h:`产品组合管理`, bx_radar_d:`同一套销售方式无法适用所有产品。选择品类，探索如何依产品特色、客群与使用情境设计试听、展示和带教。雷达数值为策略示意。`,
   bx_weight:`示意策略权重`, bx_flow_h:`NPL 项目管理路径`, bx_adv_h:`核心竞争优势`,
-  bx_sim_h:`战略赋能与商务价值转化`, bx_sim_sub:`NPL 落地模拟：从市场讯号到商务决策。选择市场情境、部署培训与销售策略，观察可能的影响。下方为示意情境，非 Bose 实际绩效。`,
-  bx_insight_h:`策略洞察：产品力即战略`,
-  bx_insight:`在 Bose 的 NPL 项目中，我的角色是「翻译者」：将技术特色转化为顾客可感知的价值，通过符合产品、文化与客群的视听体验、情境式销售与带教，使一线有能力将策略落在人与顾客身上。更重要的是，我希望培养的是管理者，而不是执行者：让 Trainer 培养经销商讲师及店长，使这套方法能在不同市场持续复制。`,
+  bx_out_business:`业绩支援`,
+  bx_out_efficiency:`营运效率`,
+  bx_out_talent:`人才与渠道发展`,
+  bx_flow_intro:`从产品规划到各市场上市`,
+  bx_sim_h:`如果你是区域培训主管？`, bx_sim_sub:`选择一个市场情境，再决定培训与销售策略，看看不同决策的可能影响。本演练为示意，非实际绩效。`,
+  bx_insight_h:`我的管理信念`,
+  bx_insight:`产品力即战略：把技术转化为顾客真正能感受的价值，让讲师培养管理者，让管理者带出更强的一线。`,
   n18:`12 个项目页逐页对照旧版补齐：每页右侧导航（本页章节＋Created By＋Project Info＋核心能力＋策略洞察）与原模拟器／互动（ORID、领导力自测、ESCO 精算、Wear OS 手表、同理心、GSP 展示、S Pen 画布、Prompt／协作回放、限时话术、Learning ROI 等）全部整合，手机改上方换行导航。`,
   n17:`Bose 页补完整：参考 GitHub 原站模拟器（project_npl_sound）移植产品组合雷达图（四品类切换）、NPL 项目管理路径五步骤、竞争优势八项、NPL 落地模拟器（市场情报 → 战略部署 → 商务结果，三情境双选项）与策略洞察，套酒红＋暖金同模板、三语同步；原站绿色改暖金。`,
   foot_h:`与我联系`,
@@ -761,85 +779,36 @@ function railNavItems(id){
   var data = PROJECT_RAIL[id], l = genLang(), nav = (data[l] || data.zh).nav;
   function item(key, target){ return { label: nav[key] || genLoc(RAIL_EXTRA[key]) || key, target: target }; }
   function extra(key, target){ return { label: genLoc(RAIL_EXTRA[key]), target: target }; }
-  switch(id){
-    case "triumph": return [item("overview","overview"), item("framework","approach"), item("model","simulator-triumph"),
-      extra("outcomes","outcomes"), extra("related","related-projects")];
-    case "bose": return [item("overview","overview-bose"), extra("approach","approach-bose"),
-      extra("model","model-bose"), item("details","portfolio-bose"), extra("flow","flow-bose"),
-      extra("advantages","advantages-bose"), extra("simulator","simulator-bose"),
-      extra("outcomes","outcomes-bose")];
-    case "pgp_retail": return [item("overview","gen-overview-sec"), item("details","gen-sec-2"),
-      extra("simulator","gen-simulator"), item("outcomes","gen-sec-4"), extra("related","gen-related-sec")];
-    case "apac_leadership": return [item("overview","gen-overview-sec"), item("details","gen-sec-2"),
-      item("demo","gen-sec-3"), extra("simulator","gen-simulator"), extra("related","gen-related-sec")];
-    case "ems_retail": return [item("overview","gen-overview-sec"), item("details","gen-sec-2"),
-      item("demo","gen-simulator"), item("sdgs","gen-sec-4"), extra("related","gen-related-sec")];
-    case "fossil_q": return [item("overview","gen-overview-sec"), item("matrix","gen-sec-3"),
-      item("demo","gen-simulator"), extra("related","gen-related-sec")];
-    case "foundation": return [item("overview","gen-overview-sec"), item("framework","gen-sec-1"),
-      extra("simulator","gen-simulator"), item("impact","gen-sec-3"), extra("related","gen-related-sec")];
-    case "gcp_learner": return [item("overview","gen-overview-sec"), item("details","gen-sec-1"),
-      item("demo","gen-simulator"), extra("related","gen-related-sec")];
-    case "learn_with_galaxy": return [item("overview","gen-overview-sec"), item("courses","gen-simulator"),
-      item("join","gen-sec-4"), extra("related","gen-related-sec")];
-    case "resume_creation": return [item("overview","gen-overview-sec"), item("problem","gen-sec-1"),
-      item("approach","gen-sec-2"), item("demo","gen-simulator"), extra("related","gen-related-sec")];
-    case "sss_master_trainer": return [item("overview","gen-overview-sec"), item("details","gen-sec-1"),
-      extra("simulator","gen-simulator"), item("rewards","gen-sec-3"), extra("related","gen-related-sec")];
-    case "training_model": return [item("overview","gen-overview-sec"), item("tech","gen-sec-2"),
-      item("exp","gen-simulator"), extra("related","gen-related-sec")];
-    default: return [extra("related","gen-related-sec")];
-  }
+  if(id === "triumph") return [item("overview","overview"), extra("approach","approach"),
+    extra("model","model-triumph"), extra("simulator","simulator-triumph"),
+    extra("outcomes","outcomes"), extra("related","related-projects")];
+  if(id === "bose") return [item("overview","overview-bose"), extra("approach","approach-bose"),
+    item("details","portfolio-bose"), extra("flow","flow-bose"),
+    extra("simulator","simulator-bose"), extra("outcomes","outcomes-bose"),
+    extra("related","related-projects-bose")];
+  var p = null;
+  PROJECT_DATA.forEach(function(x){ if(x.id === id) p = x; });
+  if(!p) return [extra("related","gen-related-sec")];
+  var items = [item("overview","gen-overview-sec")];
+  (p.sections || []).forEach(function(sec, i){
+    items.push({ label: genLoc(sec.heading), target: "gen-sec-" + i });
+  });
+  items.push(extra("simulator","gen-simulator"));
+  items.push(extra("related","gen-related-sec"));
+  return items;
 }
 function renderRail(id){
   var aside = document.querySelector('[data-rail="' + id + '"]');
   if(!aside || !PROJECT_RAIL[id]) return;
-  var l = genLang(), pack = PROJECT_RAIL[id][l] || PROJECT_RAIL[id].zh, s = pack.sidebar;
   var items = railNavItems(id);
-  var infoRows = [
-    [s.role, s.roleVal], [s.scale, s.scaleVal], [s.brand, s.brandDesc],
-    [s.outcomeLabel, s.outcomeVal], [s.statusLabel, s.statusVal]
-  ].filter(function(r){ return r[0] && r[1]; });
-  var quote = s.quote ? '<p class="rail-quote">' + ixEsc(s.quote) +
-    (s.quoteDesc ? "\n" + ixEsc(s.quoteDesc) : "") + "</p>" : "";
-  if(id === "bose"){
-    aside.innerHTML =
-      '<nav class="rail-card" aria-label="' + ixEsc(genLoc(RAIL_EXTRA.navTitle)) + '">' +
-        "<h3>" + ixEsc(genLoc(RAIL_EXTRA.navTitle)) + '</h3><div class="rail-nav">' +
-        items.map(function(it, i){
-          return '<a href="#' + it.target + '" data-rail-target="' + it.target + '"><span class="no">0' +
-            (i + 1) + "</span><span>" + ixEsc(it.label) + "</span></a>";
-        }).join("") + "</div></nav>";
-    aside.scrollTop = 0;
-    updateRailActive();
-    return;
-  }
   aside.innerHTML =
     '<nav class="rail-card" aria-label="' + ixEsc(genLoc(RAIL_EXTRA.navTitle)) + '">' +
       "<h3>" + ixEsc(genLoc(RAIL_EXTRA.navTitle)) + '</h3><div class="rail-nav">' +
       items.map(function(it, i){
-        return '<a href="#' + it.target + '" data-rail-target="' + it.target + '"><span class="no">0' +
-          (i + 1) + "</span><span>" + ixEsc(it.label) + "</span></a>";
-      }).join("") + "</div></nav>" +
-    '<section class="rail-card rail-creator"><h3>' + ixEsc(s.created || "Created By") + "</h3>" +
-      '<div class="rail-person"><span class="r" aria-hidden="true">R</span><div><b>Rick Sung</b>' +
-      (s.jobTitle ? "<span>" + ixEsc(s.jobTitle) + "</span>" : "") + "</div></div>" + quote +
-      '<div class="rail-actions"><a class="rail-contact" href="mailto:ricksgtw@gmail.com">' +
-      ixEsc(genLoc(RAIL_EXTRA.contact)) + '</a>' +
-      '<a class="rail-linkedin" href="https://www.linkedin.com/in/ricksgtw/" target="_blank" rel="noopener" aria-label="LinkedIn">' +
-      '<svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a></div></section>' +
-    '<details class="rail-more"><summary>' + ixEsc(genLoc(RAIL_EXTRA.moreInfo)) + "</summary>" +
-      '<section class="rail-card rail-info"><h3>' + ixEsc(s.project || "Project Info") + "</h3><dl>" +
-      infoRows.map(function(r){ return "<div><dt>" + ixEsc(r[0]) + "</dt><dd>" + ixEsc(r[1]) + "</dd></div>"; }).join("") +
-      "</dl></section>" +
-      ((s.built && (s.builtVal || s.techVal)) ?
-        '<section class="rail-card rail-built"><h3>' + ixEsc(s.built) + "</h3><p>" +
-        ixEsc([s.builtVal, s.techVal].filter(Boolean).join(" · ")) + "</p></section>" : "") +
-      (s.insight ? '<section class="rail-card rail-insight"><h3>' + ixEsc(s.insight.title) +
-        "</h3><p>" + ixEsc(s.insight.text) + "</p></section>" : "") +
-    "</details>";
+        return '<a href="#' + it.target + '" data-rail-target="' + it.target + '"><span class="no">' +
+          (i + 1 < 10 ? "0" : "") + (i + 1) + "</span><span>" + ixEsc(it.label) + "</span></a>";
+      }).join("") + "</div></nav>";
   aside.scrollTop = 0;
-  syncRailDetails();
   updateRailActive();
 }
 function syncRailDetails(){
@@ -1939,9 +1908,27 @@ function renderGeneric(p){
     return '<div class="stat"><b>' + genEsc(st.value) + "</b><span>" + genEsc(genLoc(st.label)) + "</span></div>";
   }).join("");
   document.getElementById("gen-sections").innerHTML = (p.sections || []).map(function(sec, i){
-    return '<div class="gen-sec" id="gen-sec-' + i + '"><h3>' + genEsc(genLoc(sec.heading)) + "</h3><p>" +
+    return '<div class="gen-sec" id="gen-sec-' + i + '"><span class="k">' +
+      (i + 2 < 10 ? "0" : "") + (i + 2) + " · Section</span><h3>" + genEsc(genLoc(sec.heading)) + "</h3><p>" +
       genEsc(genLoc(sec.body)) + "</p></div>";
   }).join("");
+  var simNo = (p.sections || []).length + 2;
+  document.getElementById("gen-sim-k").textContent =
+    (simNo < 10 ? "0" : "") + simNo + " · Interactive Simulator";
+  var pack = PROJECT_RAIL[p.id] ? (PROJECT_RAIL[p.id][genLang()] || PROJECT_RAIL[p.id].zh) : null;
+  var sb = pack ? pack.sidebar : {};
+  var factRows = [
+    [sb.role || "Role", sb.roleVal],
+    [sb.scale, sb.scaleVal],
+    [ixL("類別", "Category", "类别"), genLoc(p.badge) || p.category],
+    [sb.statusLabel, sb.statusVal]
+  ].filter(function(r){ return r[0] && r[1]; });
+  document.getElementById("gen-facts").innerHTML =
+    "<dl>" + factRows.map(function(r){
+      return "<div><dt>" + ixEsc(r[0]) + "</dt><dd>" + ixEsc(r[1]) + "</dd></div>";
+    }).join("") + "</dl>" +
+    (sb.brandDesc ? '<p class="facts-comp"><span>' + ixEsc(sb.brand || ixL("核心能力", "Key Competencies", "核心能力")) +
+      "</span><b>" + ixEsc(sb.brandDesc) + "</b></p>" : "");
   var sim = p.interactive || {};
   if(p.id === "ems_retail"){
     var emsT = EMS_LABELS[genLang()] || EMS_LABELS.zh;
@@ -2137,7 +2124,7 @@ var BOSE_I18N = {
       [
         "01",
         "Roadmap",
-        "規劃上市時程、培訓資源及 GOLD 資訊揭露。"
+        "規劃上市時程、培訓資源及 未上市新品資訊揭露。"
       ],
       [
         "02",
@@ -2278,7 +2265,7 @@ var BOSE_I18N = {
       [
         "01",
         "Roadmap",
-        "Plan launch timing, training resources and GOLD disclosure."
+        "Plan launch timing, training resources and unreleased-product disclosure."
       ],
       [
         "02",
@@ -2419,7 +2406,7 @@ var BOSE_I18N = {
       [
         "01",
         "Roadmap",
-        "规划上市时程、培训资源及 GOLD 信息披露。"
+        "规划上市时程、培训资源及 未上市新品信息披露。"
       ],
       [
         "02",
@@ -2574,7 +2561,8 @@ function renderBose(){
       "</h3><p>" + boseEsc(f[2]) + "</p></article>";
   }).join("");
 
-  document.getElementById("bose-adv").innerHTML = L.adv.map(function(a, i){
+  var advHost = document.getElementById("bose-adv");
+  if(advHost) advHost.innerHTML = L.adv.map(function(a, i){
     return '<article class="adv"><div class="no">0' + (i + 1) + "</div><h3>" + boseEsc(a[0]) +
       "</h3><p>" + boseEsc(a[1]) + "</p></article>";
   }).join("");
