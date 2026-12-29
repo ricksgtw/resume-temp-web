@@ -1,0 +1,12 @@
+
+.an-demo{border:1px solid var(--line,#5b3c49);border-radius:18px;overflow:hidden;background:#241920;color:#f4eaf0;font-size:.92rem}
+.an-top,.an-audio,.an-export{display:flex;gap:14px;align-items:center;justify-content:space-between;padding:14px 18px;background:#34232e;flex-wrap:wrap}
+.an-top b{font-size:1.1rem;color:#ecd2a0}.an-top span,.an-audio small,.an-export small,.an-foot{color:#c5abb9;font-size:.76rem}
+.an-tabs,.an-steps,.an-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:12px 16px}
+.an-btn{cursor:pointer;border:1px solid #735563;background:#3b2934;color:#f4eaf0;border-radius:9px;font:inherit;padding:8px 12px}
+.an-active{background:#e8c789;color:#301e29;border-color:#e8c789;font-weight:700}
+.an-steps{padding-top:0}.an-steps .an-btn{flex:1;white-space:nowrap}.an-audio small{display:block;margin-top:5px}.an-wave{display:flex;align-items:center;gap:3px;height:30px;max-width:100%;overflow:hidden}.an-wave i{width:4px;border-radius:4px;background:#e2bf81;opacity:.75}
+.an-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px}.an-pane{min-width:0;padding:12px;border:1px solid #5f4351;border-radius:11px;background:#2d2028}
+.an-pane h4{margin:0 0 12px;color:#eed5a6;font-size:.94rem}.an-row{display:flex;gap:9px;width:100%;text-align:left;cursor:pointer;background:transparent;border:1px solid transparent;color:inherit;padding:10px 7px;border-radius:7px;font:inherit;line-height:1.5}.an-row time{color:#e5c486;flex-shrink:0;font-family:monospace}.an-current{background:#48303c;border-color:#8d6e62}.an-note{border-bottom:1px solid #654653;padding:8px 0}.an-note:last-child{border:0}.an-note b{color:#e8c789}.an-note p{margin:5px 0;font-size:.89rem}
+.an-empty{padding:17px;text-align:center;color:#e4d4db}.an-empty p{margin:8px 0 13px}.an-empty .an-btn{margin-top:8px}.an-actions{justify-content:flex-end}.an-export .an-tabs{padding:0}.an-export small{width:100%;}.an-foot{padding:8px 18px;text-align:center;border-top:1px solid #5f4351}
+@media(max-width:680px){.an-grid{grid-template-columns:1fr}.an-steps .an-btn{flex:1 1 42%}.an-wave{max-width:100%}.an-top,.an-audio,.an-export{padding:12px}}
