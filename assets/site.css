@@ -1423,3 +1423,27 @@
   .apac-flow-step{flex-direction:row;align-items:flex-start;text-align:left;padding:0}
   .apac-flow-text{margin:0 0 0 1.1rem;padding-top:.65rem}
 }
+
+/* Unified flow chart 2026-12-29: every process section, burgundy-to-gold
+   track, numbered nodes, last node gold, mobile vertical timeline.
+   Cycle badge sits outside the node so it never covers the number. */
+.uflow{list-style:none;margin:1.6rem 0 0;padding:1.2rem 0 0;display:grid;grid-template-columns:repeat(var(--n,5),minmax(0,1fr));gap:1rem;position:relative}
+.uflow::before{content:"";position:absolute;left:calc(50%/var(--n,5));right:calc(50%/var(--n,5));top:2.35rem;height:3px;border-radius:999px;background:linear-gradient(90deg,#7a1f2b,#a63a3a 55%,#d9a441)}
+.uflow-step{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0;padding:0 .25rem}
+.uflow-node{position:relative;z-index:1;width:3.4rem;height:3.4rem;border-radius:50%;display:grid;place-items:center;background:#7a1f2b;color:#fff6f0;border:2px solid rgba(217,164,65,.75);box-shadow:0 0 0 6px var(--uflow-bg,var(--bg));flex:0 0 auto}
+.uflow-num{font-weight:800;letter-spacing:.04em;line-height:1}
+.uflow-step.is-last .uflow-node{background:#d9a441;color:#3a141b;border-color:#f2cf8b}
+.uflow-cycle{position:absolute;right:-.95rem;bottom:-.55rem;width:1.35rem;height:1.35rem;border-radius:50%;display:grid;place-items:center;background:#fff6f0;color:#7a1f2b;font-size:.95rem;font-weight:800;line-height:1;border:1px solid rgba(122,31,43,.35)}
+.uflow-text{margin-top:1rem;line-height:1.75;overflow-wrap:break-word;display:flex;flex-direction:column;gap:.35rem}
+.uflow-text b{font-weight:700}
+.uflow-text span{color:var(--muted);font-size:.93rem;line-height:1.8}
+.uflow-intro{margin:0;color:var(--muted);line-height:1.92}
+.uflow-note{margin:1.2rem 0 0;color:var(--muted);line-height:1.92}
+.gen-sec .uflow{--uflow-bg:var(--surface)}
+.flow5{display:block}
+@media(max-width:70rem){
+  .uflow{grid-template-columns:1fr;gap:1.35rem;padding-top:.4rem}
+  .uflow::before{left:1.65rem;right:auto;top:1rem;bottom:1rem;width:3px;height:auto;background:linear-gradient(180deg,#7a1f2b,#a63a3a 55%,#d9a441)}
+  .uflow-step{flex-direction:row;align-items:flex-start;text-align:left;padding:0}
+  .uflow-text{margin:0 0 0 1.1rem;padding-top:.65rem}
+}

@@ -1864,6 +1864,73 @@ function genOptResult(o){
   if(o.impact) parts.push(genLoc(o.impact));
   return parts.join("\n");
 }
+
+/* ---------- unified flow chart (all process sections, 2026-12-29) ----------
+   One burgundy-to-gold track for every flow: story flows (Samsung/PGP/APAC/
+   Fossil), Bose NPL, and generic sections whose body is an arrow chain, a
+   numbered 01-0n sequence, or the Foundation positive cycle. Copy is parsed,
+   never rewritten; trailing notes stay as a note under the chart. */
+function uflowHTML(steps, cycle){
+  return '<ol class="uflow" style="--n:' + steps.length + '">' + steps.map(function(st, i){
+    var last = i === steps.length - 1;
+    var title = typeof st === "string" ? st : st.title;
+    var desc = typeof st === "string" ? "" : (st.desc || "");
+    return '<li class="uflow-step' + (last ? " is-last" : "") + '">' +
+      '<span class="uflow-node"><span class="uflow-num">0' + (i + 1) + "</span>" +
+      (last && cycle ? '<span class="uflow-cycle" aria-hidden="true">↻</span>' : "") + "</span>" +
+      '<span class="uflow-text"><b>' + genEsc(title) + "</b>" +
+      (desc ? "<span>" + genEsc(desc) + "</span>" : "") + "</span></li>";
+  }).join("") + "</ol>";
+}
+function parseArrowFlow(text){
+  var parts = String(text || "").split(/\s*→\s*/).map(function(x){ return x.trim(); }).filter(Boolean);
+  if(parts.length < 3) return null;
+  var note = "", last = parts[parts.length - 1];
+  var m = last.match(/^(.+?[。.])\s*(.+)$/);
+  if(m){ parts[parts.length - 1] = m[1].replace(/[。.]$/, ""); note = m[2]; }
+  else parts[parts.length - 1] = last.replace(/[。.]$/, "");
+  return { steps: parts, note: note };
+}
+function parseNumberedFlow(text){
+  var chunks = String(text || "").split("；").map(function(x){ return x.trim(); }).filter(Boolean);
+  var intro = "", steps = [];
+  chunks.forEach(function(c){
+    var m = c.match(/^(\d+)\s+([^：:]+)[：:]([\s\S]*)$/);
+    if(m) steps.push({ title: m[2].trim(), desc: m[3].trim() });
+    else if(!steps.length) intro = intro ? intro + "；" + c : c;
+    else steps[steps.length - 1].desc += "；" + c;
+  });
+  return steps.length >= 3 ? { intro: intro, steps: steps } : null;
+}
+function parseCycleFlow(text){
+  var chunks = String(text || "").split("；").map(function(x){ return x.trim(); }).filter(Boolean);
+  if(chunks.length < 3) return null;
+  var intro = "", first = chunks[0];
+  var m = first.match(/^([\s\S]*[。.])\s+([^。.]{1,60}?[：:][\s\S]*)$/);
+  if(m){ intro = m[1]; chunks[0] = m[2]; }
+  var steps = [];
+  for(var i = 0; i < chunks.length; i++){
+    var mm = chunks[i].match(/^([^：:]{1,60})[：:]([\s\S]*)$/);
+    if(!mm) return null;
+    steps.push({ title: mm[1].trim(), desc: mm[2].trim() });
+  }
+  return { intro: intro, steps: steps };
+}
+function flowSectionHTML(p, sec, idx){
+  var body = genLoc(sec.body);
+  var arrow = parseArrowFlow(body);
+  if(arrow) return uflowHTML(arrow.steps, false) +
+    (arrow.note ? '<p class="uflow-note">' + genEsc(arrow.note) + "</p>" : "");
+  var numbered = parseNumberedFlow(body);
+  if(numbered) return (numbered.intro ? '<p class="uflow-intro">' + genEsc(numbered.intro) + "</p>" : "") +
+    uflowHTML(numbered.steps, false);
+  if(p.id === "foundation" && (idx === 3 || /正向循環|正向循环|Positive Cycle/.test(genLoc(sec.heading) || ""))){
+    var cycle = parseCycleFlow(body);
+    if(cycle) return (cycle.intro ? '<p class="uflow-intro">' + genEsc(cycle.intro) + "</p>" : "") +
+      uflowHTML(cycle.steps, true);
+  }
+  return null;
+}
 function renderGeneric(p){
   currentGeneric = p;
   document.getElementById("gen-tag").textContent = genLoc(p.badge) || p.category || "Project";
@@ -1876,10 +1943,11 @@ function renderGeneric(p){
     return '<div class="stat"><b>' + genEsc(genLoc(st.value)) + "</b><span>" + genEsc(genLoc(st.label)) + "</span></div>";
   }).join("");
   document.getElementById("gen-sections").innerHTML = (p.sections || []).map(function(sec, i){
+    var flow = flowSectionHTML(p, sec, i);
     return '<div class="gen-sec" id="gen-sec-' + i + '"><div class="gen-sec-head"><span class="k">' +
       (i + 2 < 10 ? "0" : "") + (i + 2) + (sec.heading && sec.heading.en ? " · " + genEsc(sec.heading.en) : "") +
-      "</span><h3>" + genEsc(genLoc(sec.heading)) + '</h3></div><p>' +
-      genEsc(genLoc(sec.body)) + "</p></div>";
+      "</span><h3>" + genEsc(genLoc(sec.heading)) + "</h3></div>" +
+      (flow || "<p>" + genEsc(genLoc(sec.body)) + "</p>") + "</div>";
   }).join("");
   // Samsung follows the approved Bose chapter order; all other generic projects keep their current content.
   var overviewText = document.getElementById("gen-overview");
@@ -1898,7 +1966,7 @@ function renderGeneric(p){
     document.getElementById("gen-sections").innerHTML =
       '<section class="block" id="gen-sss-strategy"><div class="sec-head"><span class="k">02 · Strategy &amp; Execution</span><h2>'+ixEsc(ixL("戰略與執行","Strategy & Execution","战略与执行"))+'</h2></div>'+
       story.strategy.map(function(sec,i){ return '<div class="gen-sec" id="gen-sec-'+i+'"><div class="gen-sec-head"><span class="k">0'+(i+1)+'</span><h3>'+genEsc(genLoc(sec.heading))+'</h3></div><p>'+genEsc(genLoc(sec.body))+'</p></div>'; }).join("")+
-      '</section><section class="block" id="gen-sss-flow"><div class="sec-head"><span class="k">03 · '+ixEsc(story.flowTitle ? story.flowTitle.en : "Certification Process")+'</span><h2>'+ixEsc(story.flowTitle ? genLoc(story.flowTitle) : ixL("認證流程","Certification Process","认证流程"))+'</h2></div>'+(p.id === "apac_leadership" ? '<ol class="apac-flow">'+genLoc(story.flow).split(/\s*→\s*/).map(function(step,i,arr){ return '<li class="apac-flow-step'+(i===arr.length-1?' is-last':'')+'"><span class="apac-flow-node"><span class="apac-flow-num">0'+(i+1)+'</span>'+(i===arr.length-1?'<span class="apac-flow-cycle" aria-hidden="true">↻</span>':'')+'</span><span class="apac-flow-text">'+genEsc(step)+'</span></li>'; }).join("")+'</ol>' : '<p class="gen-overview">'+genEsc(genLoc(story.flow))+'</p>')+'</section>';
+      '</section><section class="block" id="gen-sss-flow"><div class="sec-head"><span class="k">03 · '+ixEsc(story.flowTitle ? story.flowTitle.en : "Certification Process")+'</span><h2>'+ixEsc(story.flowTitle ? genLoc(story.flowTitle) : ixL("認證流程","Certification Process","认证流程"))+'</h2></div>'+(function(){ var f = parseArrowFlow(genLoc(story.flow)); return f ? uflowHTML(f.steps, p.id === "apac_leadership") + (f.note ? '<p class="uflow-note">' + genEsc(f.note) + "</p>" : "") : '<p class="gen-overview">' + genEsc(genLoc(story.flow)) + "</p>"; })()+'</section>';
     document.getElementById("gen-simulator").insertAdjacentHTML("afterend", '<section class="block" id="gen-sss-outcomes"><div class="sec-head"><span class="k">05 · Outcomes</span><h2>'+ixEsc(ixL("成果","Outcomes","成果"))+'</h2></div><div class="outcomes">'+
       story.outcomes.map(function(o){return '<div class="outcome"><h3>'+genEsc(genLoc(o.heading))+'</h3><span>'+genEsc(genLoc(o.body))+'</span></div>';}).join("")+'</div></section>');
     simNo = 4;
@@ -2568,10 +2636,9 @@ function renderBose(){
   document.getElementById("bose-prod-name").textContent = L.products[boseCat].name;
   document.getElementById("bose-prod-desc").textContent = L.products[boseCat].desc;
 
-  document.getElementById("bose-flow").innerHTML = L.flow.map(function(f){
-    return '<article class="step"><div class="no">' + f[0] + "</div><h3>" + boseEsc(f[1]) +
-      "</h3><p>" + boseEsc(f[2]) + "</p></article>";
-  }).join("");
+  document.getElementById("bose-flow").innerHTML = uflowHTML(L.flow.map(function(f){
+    return { title: f[1], desc: f[2] };
+  }), false);
 
   var advHost = document.getElementById("bose-adv");
   if(advHost) advHost.innerHTML = L.adv.map(function(a, i){
