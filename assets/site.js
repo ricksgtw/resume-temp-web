@@ -520,9 +520,29 @@ var PROJECTS = {
     "zh-CN":[`实践人机协作模式，指挥 AI 代理人快速构建学习工具与知识库 Web App，跨越技术鸿沟，将创意即时转化为互动产品。`,`重点不在工具本身，而是让非技术伙伴也能自信驾驭 AI 工作流，从繁琐中解放，专注于创造与沟通。`]}
 };
 
+/* ---------- shared navigation state (single source of truth) ----------
+   preferredLang / fontScale / currentProject persist in localStorage.
+   The URL mirrors currentProject: canonical project-file path plus
+   #project/<id> hash, so refresh reloads the project on screen instead
+   of falling back to the loaded file's default project. */
+var NAV_STATE_KEYS = { lang: "preferredLang", font: "fontScale", project: "currentProject" };
+function navStateGet(key){ try { return window.localStorage.getItem(key); } catch(e){ return null; } }
+function navStateSet(key, value){
+  try {
+    if(value == null) window.localStorage.removeItem(key);
+    else window.localStorage.setItem(key, value);
+  } catch(e){}
+}
+var SUPPORTED_LANGS = ["zh-TW", "zh-CN", "en"];
+var SUPPORTED_FONTS = ["s", "m", "l"];
+function savedLang(){ var v = navStateGet(NAV_STATE_KEYS.lang); return SUPPORTED_LANGS.indexOf(v) >= 0 ? v : "zh-TW"; }
+function savedFont(){ var v = navStateGet(NAV_STATE_KEYS.font); return SUPPORTED_FONTS.indexOf(v) >= 0 ? v : "m"; }
+
 var currentLang = "zh-TW";
 function setLang(lang){
+  if(SUPPORTED_LANGS.indexOf(lang) < 0) lang = "zh-TW";
   currentLang = lang;
+  navStateSet(NAV_STATE_KEYS.lang, lang);
   document.documentElement.lang = lang;
   var dict = I18N[lang] || I18N["zh-TW"];
   document.querySelectorAll("[data-i18n]").forEach(function(el){
@@ -542,6 +562,8 @@ document.querySelectorAll("[data-lang]").forEach(function(b){
 });
 
 function setFont(size){
+  if(SUPPORTED_FONTS.indexOf(size) < 0) size = "m";
+  navStateSet(NAV_STATE_KEYS.font, size);
   document.documentElement.classList.remove("fs-s","fs-l");
   if(size === "s") document.documentElement.classList.add("fs-s");
   if(size === "l") document.documentElement.classList.add("fs-l");
@@ -2033,12 +2055,19 @@ function openProjectPage(key){
   document.body.setAttribute("data-view", "project");
   closeQuickPanel();
   setQuickActive("projects");
-  if(history.replaceState) history.replaceState(null, "", projectHashes[key]);
+  window.__PAGE_PROJECT__ = key;
+  navStateSet(NAV_STATE_KEYS.project, key);
+  if(history.replaceState){
+    try { history.replaceState(null, "", (PROJECT_FILES[key] || "") + projectHashes[key]); }
+    catch(e){ try { history.replaceState(null, "", projectHashes[key]); } catch(e2){} }
+  }
   window.scrollTo({top:0, behavior:"instant"});
   if(typeof maybeEnterProject === "function") maybeEnterProject(key);
   onScroll();
 }
-function goHome(anchor){ if(window.__PAGE_PROJECT__){ location.href="index.html"+(anchor&&anchor!=="top"?"#"+anchor:""); return; }
+function goHome(anchor){
+  navStateSet(NAV_STATE_KEYS.project, null);
+  if(window.__PAGE_PROJECT__){ location.href="index.html"+(anchor&&anchor!=="top"?"#"+anchor:""); return; }
   if(typeof stopProjectTimers === "function") stopProjectTimers();
   Object.keys(projectViews).forEach(function(k){ projectViews[k].hidden = true; });
   homeView.hidden = false;
@@ -2048,7 +2077,11 @@ renderTriumphSim();
 document.body.setAttribute("data-view", "home");
   closeQuickPanel();
   setQuickActive(anchor && anchor !== "top" ? anchor : "home");
-  if(history.replaceState) history.replaceState(null, "", anchor && anchor !== "top" ? "#" + anchor : "#top");
+  window.__PAGE_PROJECT__ = null;
+  if(history.replaceState){
+    try { history.replaceState(null, "", "index.html" + (anchor && anchor !== "top" ? "#" + anchor : "#top")); }
+    catch(e){ try { history.replaceState(null, "", anchor && anchor !== "top" ? "#" + anchor : "#top"); } catch(e2){} }
+  }
   if(anchor && anchor !== "top"){
     var el = document.getElementById(anchor);
     if(el){ el.scrollIntoView({behavior:"smooth"}); onScroll(); return; }
@@ -2057,7 +2090,7 @@ document.body.setAttribute("data-view", "home");
   onScroll();
 }
 document.querySelectorAll("[data-open-project]").forEach(function(b){
-  b.addEventListener("click", function(){ var id=b.getAttribute("data-open-project"); var f=PROJECT_FILES[id]; if(f && window.__PAGE_PROJECT__!==id) location.href=f; else openProjectPage(id); });
+  b.addEventListener("click", function(){ var id=b.getAttribute("data-open-project"); var f=PROJECT_FILES[id]; navStateSet(NAV_STATE_KEYS.project, id); if(f && window.__PAGE_PROJECT__!==id) location.href=f+(projectHashes[id]||""); else openProjectPage(id); });
 });
 document.querySelectorAll("[data-goto]").forEach(function(b){
   b.addEventListener("click", function(){
@@ -2652,9 +2685,33 @@ document.getElementById("bose-sim").addEventListener("click", function(e){
 });
 renderBose();
 
+/* Restore shared state before first project render: language and font
+   scale survive refresh and page-to-page navigation. */
+setLang(savedLang());
+setFont(savedFont());
 document.body.setAttribute("data-view", "home");
 setQuickActive("home");
 var LEGACY={"org-retail":"triumph","org_retail":"triumph","bose-gc":"bose","npl-sound":"bose","npl_sound":"bose","pgp":"pgp_retail","pgp-retail":"pgp_retail","sss":"sss_master_trainer","galaxy":"learn_with_galaxy","resume":"resume_creation","training":"training_model","apac":"apac_leadership","ems":"ems_retail","fossil":"fossil_q","gcp":"gcp_learner"};
-if(window.__PAGE_PROJECT__) openProjectPage(window.__PAGE_PROJECT__);
-else if(location.hash.indexOf("#project/")===0){var lid=location.hash.slice(9); openProjectPage(LEGACY[lid]||lid);}
-else if(location.hash.length>1){var el=document.getElementById(location.hash.slice(1)); if(el) el.scrollIntoView();}
+function projectFromHash(){
+  if(location.hash.indexOf("#project/") !== 0) return null;
+  var lid = location.hash.slice(9);
+  var key = LEGACY[lid] || lid;
+  return PROJECT_FILES[key] ? key : null;
+}
+/* Priority: #project/<id> hash (the project last opened on screen, e.g.
+   Samsung file + #project/pgp_retail after an in-page jump) wins over the
+   loaded file's default project; otherwise the project file itself wins.
+   openProjectPage then rewrites path + hash + currentProject to match.
+   Plain home (no project path/hash) stays home and clears any stale
+   currentProject, so refreshing home does not bounce back to a project. */
+var hashProject = projectFromHash();
+if(hashProject && hashProject !== window.__PAGE_PROJECT__) openProjectPage(hashProject);
+else if(window.__PAGE_PROJECT__) openProjectPage(window.__PAGE_PROJECT__);
+else {
+  navStateSet(NAV_STATE_KEYS.project, null);
+  if(location.hash.length > 1){ var el = document.getElementById(location.hash.slice(1)); if(el) el.scrollIntoView(); }
+}
+window.addEventListener("hashchange", function(){
+  var key = projectFromHash();
+  if(key && key !== window.__PAGE_PROJECT__) openProjectPage(key);
+});
