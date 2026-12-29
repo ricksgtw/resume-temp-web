@@ -132,6 +132,11 @@ var I18N = {
   bx_over_p2:`我的做法是先把培訓戰略對齊商業目標：統籌大中華區 NPL 與培訓戰略，讓每一次上市訓練都有明確的商業目的；同時重整 Content Team 與 LMS 生態，優化學習體驗（LX）與跨市場協作，建構區域領導力體系，讓內容生產與學習體驗有一致標準。`,
   bx_over_p3:`更重要的是把前線變成洞察來源：透過前線市場洞察影響全球產品路徑圖，提升區域競爭力。這套戰略建立在先前台港市場的實作基礎上——重構新人 Onboarding 與教練制度、推動軟技能與 TTT 課程、建立門市績效追蹤儀表板，讓區域戰略有現場驗證過的方法支撐。`,
   bx_info_scope:`大中華區 · NPL 與培訓戰略 · Content Team / LMS`,
+  bx_role_val:`Training Manager, Greater China · Project Owner & Training Lead`,
+  bx_comp_k:`核心能力`,
+  bx_challenge_h:`挑戰`,
+  bx_strategy_h:`策略`,
+  bx_foundation_h:`實作基礎`,
   bx_s1t:`先對齊商業目標，再排培訓`, bx_s1d:`培訓戰略先對齊商業目標與上市節奏，每個培訓專案都回答同一個問題：它支援哪個營收或上市目標？`,
   bx_s2t:`前線洞察，帶回全球`, bx_s2d:`把門市與市場的第一手洞察系統化整理，影響全球產品路徑圖——區域不只是執行全球策略，也參與形塑它。`,
   bx_s3t:`上市準備度當風控指標`, bx_s3d:`建立標準化 GTM 檢核機制，以訓練準備度作為上市風控指標，確保導入的精準度與速度，不讓培訓成為上市的瓶頸。`,
@@ -286,6 +291,11 @@ var I18N = {
   bx_over_p2:`My approach aligned training strategy with business goals first: orchestrating Greater China NPL and training strategy so every launch program had a clear commercial purpose. At the same time I restructured the Content Team and LMS ecosystem, optimizing learning experience (LX) and cross-market collaboration and building a regional leadership system, so content production and learning experience followed one consistent standard.`,
   bx_over_p3:`More importantly, the frontline became a source of insight: frontline market insight influenced the global product roadmap and strengthened regional competitiveness. The strategy built on earlier Taiwan/Hong Kong practice — revamped onboarding and coaching, soft-skills and TTT programs, and a store performance dashboard — so the regional strategy rested on methods already proven on the floor.`,
   bx_info_scope:`Greater China · NPL & training strategy · Content Team / LMS`,
+  bx_role_val:`Training Manager, Greater China · Project Owner & Training Lead`,
+  bx_comp_k:`Key Competencies`,
+  bx_challenge_h:`The Challenge`,
+  bx_strategy_h:`The Strategy`,
+  bx_foundation_h:`Implementation Foundation`,
   bx_s1t:`Align with business goals before scheduling training`, bx_s1d:`Training strategy aligned with business goals and launch rhythm first; every program answered one question: which revenue or launch goal does it support?`,
   bx_s2t:`Carry frontline insight back to global`, bx_s2d:`First-hand insight from stores and markets was systematized to influence the global product roadmap — the region did not only execute global strategy, it helped shape it.`,
   bx_s3t:`Training readiness as a launch risk indicator`, bx_s3d:`A standardized GTM check mechanism used training readiness as the launch risk indicator, ensuring rollout precision and speed so training never became the launch bottleneck.`,
@@ -440,6 +450,11 @@ var I18N = {
   bx_over_p2:`我的做法是先把培训战略对齐商业目标：统筹大中华区 NPL 与培训战略，让每一次上市训练都有明确的商业目的；同时重整 Content Team 与 LMS 生态，优化学习体验（LX）与跨市场协作，建构区域领导力体系，让内容生产与学习体验有一致标准。`,
   bx_over_p3:`更重要的是把前线变成洞察来源：透过前线市场洞察影响全球产品路径图，提升区域竞争力。这套战略建立在先前台港市场的实作基础上——重构新人 Onboarding 与教练制度、推动软技能与 TTT 课程、建立门市绩效追踪仪表板，让区域战略有现场验证过的方法支撑。`,
   bx_info_scope:`大中华区 · NPL 与培训战略 · Content Team / LMS`,
+  bx_role_val:`Training Manager, Greater China · Project Owner & Training Lead`,
+  bx_comp_k:`核心能力`,
+  bx_challenge_h:`挑战`,
+  bx_strategy_h:`策略`,
+  bx_foundation_h:`实作基础`,
   bx_s1t:`先对齐商业目标，再排培训`, bx_s1d:`培训战略先对齐商业目标与上市节奏，每个培训项目都回答同一个问题：它支持哪个营收或上市目标？`,
   bx_s2t:`前线洞察，带回全球`, bx_s2d:`把门市与市场的第一手洞察系统化整理，影响全球产品路径图——区域不只是执行全球策略，也参与形塑它。`,
   bx_s3t:`上市准备度当风控指标`, bx_s3d:`建立标准化 GTM 检核机制，以训练准备度作为上市风控指标，确保导入的精准度与速度，不让培训成为上市的瓶颈。`,
@@ -741,6 +756,8 @@ var RAIL_EXTRA = {
   advantages: { zh: "競爭優勢", en: "Competitive Advantages", cn: "竞争优势" },
   navTitle: { zh: "本頁導覽", en: "On This Page", cn: "本页导航" },
   contact: { zh: "聯絡我", en: "Contact Me", cn: "联系我" },
+  approach: { zh: "做法", en: "Approach", cn: "做法" },
+  model: { zh: "戰略模型", en: "Framework", cn: "战略模型" },
   moreInfo: { zh: "專案資訊與策略洞察", en: "Project Info & Insight", cn: "项目信息与策略洞察" }
 };
 function railNavItems(id){
@@ -750,9 +767,10 @@ function railNavItems(id){
   switch(id){
     case "triumph": return [item("overview","overview"), item("framework","approach"), item("model","simulator-triumph"),
       extra("outcomes","outcomes"), extra("related","related-projects")];
-    case "bose": return [item("overview","overview-bose"), item("details","portfolio-bose"), extra("flow","flow-bose"),
-      extra("advantages","advantages-bose"), extra("simulator","simulator-bose"), extra("outcomes","outcomes-bose"),
-      extra("related","related-projects-bose")];
+    case "bose": return [item("overview","overview-bose"), extra("approach","approach-bose"),
+      extra("model","model-bose"), item("details","portfolio-bose"), extra("flow","flow-bose"),
+      extra("advantages","advantages-bose"), extra("simulator","simulator-bose"),
+      extra("outcomes","outcomes-bose")];
     case "pgp_retail": return [item("overview","gen-overview-sec"), item("details","gen-sec-2"),
       extra("simulator","gen-simulator"), item("outcomes","gen-sec-4"), extra("related","gen-related-sec")];
     case "apac_leadership": return [item("overview","gen-overview-sec"), item("details","gen-sec-2"),
@@ -787,6 +805,18 @@ function renderRail(id){
   ].filter(function(r){ return r[0] && r[1]; });
   var quote = s.quote ? '<p class="rail-quote">' + ixEsc(s.quote) +
     (s.quoteDesc ? "\n" + ixEsc(s.quoteDesc) : "") + "</p>" : "";
+  if(id === "bose"){
+    aside.innerHTML =
+      '<nav class="rail-card" aria-label="' + ixEsc(genLoc(RAIL_EXTRA.navTitle)) + '">' +
+        "<h3>" + ixEsc(genLoc(RAIL_EXTRA.navTitle)) + '</h3><div class="rail-nav">' +
+        items.map(function(it, i){
+          return '<a href="#' + it.target + '" data-rail-target="' + it.target + '"><span class="no">0' +
+            (i + 1) + "</span><span>" + ixEsc(it.label) + "</span></a>";
+        }).join("") + "</div></nav>";
+    aside.scrollTop = 0;
+    updateRailActive();
+    return;
+  }
   aside.innerHTML =
     '<nav class="rail-card" aria-label="' + ixEsc(genLoc(RAIL_EXTRA.navTitle)) + '">' +
       "<h3>" + ixEsc(genLoc(RAIL_EXTRA.navTitle)) + '</h3><div class="rail-nav">' +
