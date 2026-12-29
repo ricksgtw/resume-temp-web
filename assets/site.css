@@ -1335,3 +1335,9 @@
 @media (max-width:38rem){
   .ix-grid3,.ix-kpis{grid-template-columns:minmax(0,1fr)}
 }
+
+/* Milk beautify 2026-12-29: Bose/Samsung competency tags + simulator header alignment */
+.comp-tags{display:flex;flex-wrap:wrap;column-gap:.85rem;row-gap:.35rem;font-weight:700}
+.comp-tag{font-family:inherit;letter-spacing:normal;font-size:inherit;color:var(--gold);text-transform:none;white-space:nowrap}
+.sim,.gen-sim{padding:clamp(1.1rem,3vw,2rem);border-radius:1rem}
+@media(max-width:38rem){.sim,.gen-sim{padding:1rem}.comp-tags{column-gap:.6rem}}
