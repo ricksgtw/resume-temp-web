@@ -1372,3 +1372,8 @@
 .ix-option{line-height:1.75}
 .ix-radar svg{width:min(26rem,100%)}
 @media(max-width:38rem){.proj-stats .stat span{font-size:.86rem}.ix-option{padding:.9rem 1rem}}
+
+/* Samsung Master Trainer re-upload beautify (Bose spec) */
+#project-view-sss .facts-strip .fact-val{white-space:nowrap}
+#project-view-sss .core-tags{display:flex;flex-wrap:wrap;gap:.5rem}
+@media (max-width:70rem){#project-view-sss .flow-steps{flex-direction:column}#project-view-sss .facts-strip{grid-template-columns:1fr 1fr}}
