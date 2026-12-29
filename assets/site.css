@@ -1495,3 +1495,17 @@
   #project-view .step .no{position:absolute;left:0;top:0}
   #project-view .step:not(:last-child)::after{content:"↓";right:auto;left:1.7rem;top:auto;bottom:-1.35rem;transform:translateX(-50%)}
 }
+
+/* GCP Helper portfolio demo: five palettes from the original V1.2_110 theme collection. */
+.gsp-demo[data-theme="dark"]{--gsp-bg:#050505;--gsp-fg:#ffffff;--gsp-panel:#161616;--gsp-border:#555555;--gsp-accent:#4d94ff;--gsp-active:#ffffff;--gsp-active-fg:#111111}
+.gsp-demo[data-theme="light"]{--gsp-bg:#f0f2f5;--gsp-fg:#202124;--gsp-panel:#ffffff;--gsp-border:#dadce0;--gsp-accent:#4285f4;--gsp-active:#4285f4;--gsp-active-fg:#ffffff}
+.gsp-demo[data-theme="cyber"]{--gsp-bg:#000000;--gsp-fg:#00f0ff;--gsp-panel:#111111;--gsp-border:#fcee0a;--gsp-accent:#fcee0a;--gsp-active:#00f0ff;--gsp-active-fg:#000000}
+.gsp-demo[data-theme="chiikawa"]{--gsp-bg:#fff0f5;--gsp-fg:#5d4037;--gsp-panel:#ffffff;--gsp-border:#ef9aaf;--gsp-accent:#d32f2f;--gsp-active:#ffcdd2;--gsp-active-fg:#5d4037}
+.gsp-demo[data-theme="ghibli"]{--gsp-bg:#e3f2fd;--gsp-fg:#5d4037;--gsp-panel:#fff;--gsp-border:#a5d6a7;--gsp-accent:#2e7d32;--gsp-active:#a5d6a7;--gsp-active-fg:#1b431f}
+.gsp-demo[data-theme]{background:var(--gsp-bg);color:var(--gsp-fg);border-color:var(--gsp-border)}
+.gsp-demo .ix-chip,.gsp-demo .ix-field textarea,.gsp-demo .ix-field select,.gsp-demo .ix-field input[type="text"]{color:var(--gsp-fg);background:var(--gsp-panel);border:1px solid var(--gsp-border);max-width:100%}
+.gsp-demo .ix-chip.on{background:var(--gsp-active);color:var(--gsp-active-fg);border-color:var(--gsp-accent)}
+.gsp-demo .ix-field textarea{box-sizing:border-box;display:block;width:100%;min-height:5.5rem;padding:.7rem;border-radius:.5rem;font:inherit;resize:vertical}
+.gsp-demo .ix-field select{box-sizing:border-box;padding:.6rem;border-radius:.5rem;font:inherit;width:100%}
+.gsp-demo .gsp-result{background:var(--gsp-panel);color:var(--gsp-fg);border-color:var(--gsp-border)}
+.gsp-demo .gsp-result h5,.gsp-demo .gsp-result p,.gsp-demo .gsp-result pre,.gsp-demo .gsp-result strong{color:var(--gsp-fg)}
