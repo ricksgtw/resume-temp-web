@@ -1377,3 +1377,27 @@
 #project-view-sss .facts-strip .fact-val{white-space:nowrap}
 #project-view-sss .core-tags{display:flex;flex-wrap:wrap;gap:.5rem}
 @media (max-width:70rem){#project-view-sss .flow-steps{flex-direction:column}#project-view-sss .facts-strip{grid-template-columns:1fr 1fr}}
+
+/* Milk beautify 2026-12-29: Fossil wearables page to Bose spec (Kaka a602551 merged 8aab97e) */
+/* Hero metrics 1,000+ / NT$500K / 6% / 11: equal columns, gold rule, labels wrap in zh/en/cn */
+.proj-stats .stat{min-width:0}
+.proj-stats .stat b{overflow-wrap:anywhere}
+.proj-stats .stat span{overflow-wrap:break-word;line-height:1.55}
+/* Facts strip: Role once, core tags editorial like Bose/Samsung */
+.facts-strip dl>div{min-width:0}
+.facts-strip dd{overflow-wrap:break-word;line-height:1.65}
+.comp-tags{display:flex;flex-wrap:wrap;column-gap:.85rem;row-gap:.35rem;font-weight:700}
+/* Strategy three columns + launch flow: readable without clicking, phone vertical */
+.gen-flow{gap:.6rem;overflow-wrap:break-word}
+.gen-sec p{overflow-wrap:break-word}
+/* Wear OS simulator: brand matrix cards equal, watch centred, chips tappable */
+.ix-chips{gap:.5rem;flex-wrap:wrap}
+.ix-card{min-width:0;overflow-wrap:break-word}
+.ix-card h5{line-height:1.5}
+.watch-screen{margin-inline:auto}
+.gen-sim .ix-sub h4{letter-spacing:.01em;line-height:1.55}
+@media(max-width:38rem){
+  .proj-stats .stat span{font-size:.86rem}
+  .comp-tags{column-gap:.6rem}
+  .ix-grid3{grid-template-columns:minmax(0,1fr)}
+}
