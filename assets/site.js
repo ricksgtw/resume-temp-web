@@ -130,7 +130,7 @@ var I18N = {
   bx_stat1:`堂課`, bx_stat2:`培訓人次`, bx_stat3:`週｜教材交付週期`, bx_stat4:`位直屬講師`,
   bx_over_p1:`各市場上市節奏、文化及通路不同；三地各自製作同一產品教材，交付約需七週。<b>如何在有限人力下，讓培訓跟上業務，同時保留在地彈性？</b>`,
   bx_over_p2:`管理四位直屬講師，統籌中國及台港澳的直營、經銷與電商培訓。以先前門市帶教、人才培育及績效追蹤經驗為基礎，重新設計區域培訓的分工與執行標準。`,
-  bx_over_p3:`更重要的是把前線變成洞察來源：整理業績與現場觀察，作為區域銷售策略、教材更新與總部市場回饋的依據。這套戰略建立在先前台港澳市場的實作基礎上，包括新人 Onboarding、教練制度、軟技能與 TTT 課程，以及門市績效追蹤。進一步依各通路需求培育店長與經銷商講師，並將亞洲 GOLD 新品資訊依 NDA、各市場上市進度分階段揭露，讓區域策略有現場方法與執行制度支撐。`,
+  bx_over_p3:`更重要的是把前線變成洞察來源：整理業績與現場觀察，作為區域銷售策略、教材更新與總部市場回饋的依據。這套戰略建立在先前台港澳市場的實作基礎上，包括新人 Onboarding、教練制度、軟技能與 TTT 課程，以及門市績效追蹤。進一步依各通路需求培育店長與經銷商講師，並將亞洲未上市新品資訊依 NDA、各市場上市進度分階段揭露，讓區域策略有現場方法與執行制度支撐。`,
   bx_info_scope:`大中華區 · NPL 與培訓戰略 · Content Team / LMS`,
   bx_role_val:`Training Manager, Greater China · Project Owner & Training Lead`,
   bx_comp_k:`核心能力`,
@@ -139,13 +139,13 @@ var I18N = {
   bx_foundation_h:`實作基礎`,
   bx_s1t:`先對齊商業目標，再排培訓`, bx_s1d:`培訓先對齊業績與上市節奏。以重要性和急迫性排序專案，刪減低效益工作，並用儀表板讓責任人、進度與成果透明。`,
   bx_s2t:`前線洞察，帶回區域與總部`, bx_s2d:`以各市場的業績與現場觀察決定新品教材及帶教重點；三區共製 Product Overview 與影片，各自依語言與文化在地化，兼顧標準與顧客需求。`,
-  bx_s3t:`上市準備度與通路賦能`, bx_s3d:`依市場鋪貨與上市時程規劃 GOLD 培訓，並以店長能力標準、TTT、經銷商講師制度及評核，讓第一線與通路具備自行落地的能力。`,
+  bx_s3t:`上市準備度與通路賦能`, bx_s3d:`依市場鋪貨與上市時程規劃未上市新品培訓，並以店長能力標準、TTT、經銷商講師制度及評核，讓第一線與通路具備自行落地的能力。`,
   bx_model_h:`戰略與執行`,
   bx_model_intro:`戰略對齊 × 學習生態 × 上市檢核`,
   bx_m1t:`戰略對齊`, bx_m2t:`學習生態`, bx_m3t:`上市檢核`,
   bx_m1h:`戰略對齊｜讓四人團隊發揮更大效益`, bx_m1d:`以業績、重要性與急迫性排序專案，透過儀表板整合進度及成果。新品簡報（Product Overview）與影片改為共同製作、各市場在地化，交付由約七週縮至三週。`,
   bx_m2h:`學習生態｜讓通路自己具備培訓能力`, bx_m2d:`整合內容團隊與 LMS，建立店長能力標準、個別輔導及種子講師培育（TTT）。協助擁有 400 多間門市的經銷商建立講師、教材與評核制度，原廠由直接授課轉向輔導與品質監督。`,
-  bx_m3h:`上市檢核｜讓各市場在正確時間做好準備`, bx_m3d:`擔任亞洲 GOLD Project 負責人，依保密協議（NDA）、資訊揭露權限及各市場鋪貨時程安排培訓。追蹤講師與通路準備度，將第一線業績和顧客回饋帶回教材及區域決策。`,
+  bx_m3h:`上市檢核｜讓各市場在正確時間做好準備`, bx_m3d:`統籌亞洲市場未上市新品培訓，依保密協議（NDA）、資訊揭露權限及各市場鋪貨時程安排培訓。追蹤講師與通路準備度，將第一線業績和顧客回饋帶回教材及區域決策。`,
   bx_o1:`團隊完成 132 堂課、4,467 培訓人次。`,
   bx_o2b:`7 → 3 週`, bx_o2:`教材與影片交付週期縮短約 57%，保留在地化彈性。`,
   bx_o3:`協助擁有 400 多間門市網絡的中國大型經銷商建立自主培訓能力。`,
@@ -289,7 +289,7 @@ var I18N = {
   bx_stat1:`courses`, bx_stat2:`participant instances`, bx_stat3:`weeks | content delivery cycle`, bx_stat4:`direct-report trainers`,
   bx_over_p1:`Markets differed in launch timing, culture and channel needs. Producing the same materials separately took about seven weeks. <b>How could a small team keep pace without sacrificing local relevance?</b>`,
   bx_over_p2:`Led four direct-report trainers supporting direct retail, distributors and e-commerce across Greater China. Drawing on earlier store coaching, talent development and performance tracking, I redesigned how the regional team worked.`,
-  bx_over_p3:`More importantly, the frontline became a source of insight: sales data and field observations informed regional sales strategy, content updates and market feedback to headquarters. This strategy built on earlier Taiwan/Hong Kong/Macau hands-on experience in onboarding, coaching, soft-skills and TTT courses, and store performance tracking. I then developed channel-specific store managers and distributor instructors, and phased Asia GOLD disclosure by NDA and local launch timing, linking regional strategy to practical methods and implementation systems.`,
+  bx_over_p3:`More importantly, the frontline became a source of insight: sales data and field observations informed regional sales strategy, content updates and market feedback to headquarters. This strategy built on earlier Taiwan/Hong Kong/Macau hands-on experience in onboarding, coaching, soft-skills and TTT courses, and store performance tracking. I then developed channel-specific store managers and distributor instructors, and phased disclosure of unreleased products across Asia by NDA and local launch timing, linking regional strategy to practical methods and implementation systems.`,
   bx_info_scope:`Greater China · NPL & training strategy · Content Team / LMS`,
   bx_role_val:`Training Manager, Greater China · Project Owner & Training Lead`,
   bx_comp_k:`Key Competencies`,
@@ -298,13 +298,13 @@ var I18N = {
   bx_foundation_h:`Implementation Foundation`,
   bx_s1t:`Align with business goals before scheduling training`, bx_s1d:`Align training with sales and launch rhythms first. Prioritize projects by importance and urgency, remove low-value work and make owners, progress and results visible through a dashboard.`,
   bx_s2t:`Bring frontline insight back to the region and HQ`, bx_s2d:`Use each market's sales data and field observations to prioritize launch content and coaching. Share Product Overview and video production across three markets, then localize to balance standards with customer needs.`,
-  bx_s3t:`Launch readiness and channel enablement`, bx_s3d:`Plan GOLD training according to local distribution and launch timing; use manager competency standards, TTT, distributor instructors and assessments to equip frontline teams and partners to execute independently.`,
+  bx_s3t:`Launch readiness and channel enablement`, bx_s3d:`Plan training for unreleased products according to local distribution and launch timing; use manager competency standards, TTT, distributor instructors and assessments to equip frontline teams and partners to execute independently.`,
   bx_model_h:`Strategy & Execution`,
   bx_model_intro:`Strategic Alignment × Learning Ecosystem × Launch Readiness`,
   bx_m1t:`Strategy Alignment`, bx_m2t:`Learning Ecosystem`, bx_m3t:`Launch Readiness`,
   bx_m1h:`Strategic alignment | Make a four-person team go further`, bx_m1d:`Prioritized projects by sales performance, importance and urgency, with a shared dashboard. Co-produced Product Overview decks and videos for local adaptation, cutting delivery from about seven weeks to three.`,
   bx_m2h:`Learning ecosystem | Build capability within the channel`, bx_m2d:`Integrated content and LMS practices, with manager competency standards, coaching and Train-the-Trainer (TTT). Helped a distributor with a 400+ store network build its own instructors, materials and assessments, shifting the brand team toward coaching and quality oversight.`,
-  bx_m3h:`Launch readiness | Prepare each market at the right time`, bx_m3d:`Led Asia GOLD Project, phasing training by NDA, disclosure permissions and local distribution timing. Tracked trainer and channel readiness, feeding frontline sales and customer insights back into content and regional decisions.`,
+  bx_m3h:`Launch readiness | Prepare each market at the right time`, bx_m3d:`Led training for unreleased products across Asia, phasing training by NDA, disclosure permissions and local distribution timing. Tracked trainer and channel readiness, feeding frontline sales and customer insights back into content and regional decisions.`,
   bx_o1:`Team delivery: 132 courses and 4,467 participant instances.`,
   bx_o2b:`7 → 3 weeks`, bx_o2:`Content delivery cycle shortened by about 57%, while retaining local adaptation.`,
   bx_o3:`Supported a major mainland Chinese distributor with a 400+ store network in establishing its own training capability.`,
@@ -448,7 +448,7 @@ var I18N = {
   bx_stat1:`堂课`, bx_stat2:`培训人次`, bx_stat3:`周｜教材交付周期`, bx_stat4:`位直属讲师`,
   bx_over_p1:`各市场上市节奏、文化及渠道不同；三地各自制作同一产品教材，交付约需七周。<b>如何在有限人力下，让培训跟上业务，同时保留本地灵活性？</b>`,
   bx_over_p2:`管理四位直属讲师，统筹中国及台港澳的直营、经销与电商培训。以先前门店带教、人才培养及绩效跟踪经验为基础，重新设计区域培训的分工与执行标准。`,
-  bx_over_p3:`更重要的是把一线变成洞察来源：整理业绩与现场观察，作为区域销售策略、教材更新与总部市场反馈的依据。这套战略建立在先前台港澳市场的实作基础上，包括新人 Onboarding、教练制度、软技能与 TTT 课程，以及门店绩效追踪。进一步依各渠道需求培养店长与经销商讲师，并将亚洲 GOLD 新品信息依 NDA、各市场上市进度分阶段披露，让区域策略有现场方法与执行制度支撑。`,
+  bx_over_p3:`更重要的是把一线变成洞察来源：整理业绩与现场观察，作为区域销售策略、教材更新与总部市场反馈的依据。这套战略建立在先前台港澳市场的实作基础上，包括新人 Onboarding、教练制度、软技能与 TTT 课程，以及门店绩效追踪。进一步依各渠道需求培养店长与经销商讲师，并将亚洲未上市新品信息依 NDA、各市场上市进度分阶段披露，让区域策略有现场方法与执行制度支撑。`,
   bx_info_scope:`大中华区 · NPL 与培训战略 · Content Team / LMS`,
   bx_role_val:`Training Manager, Greater China · Project Owner & Training Lead`,
   bx_comp_k:`核心能力`,
@@ -457,13 +457,13 @@ var I18N = {
   bx_foundation_h:`实作基础`,
   bx_s1t:`先对齐商业目标，再排培训`, bx_s1d:`培训先对齐业绩与上市节奏。以重要性和紧迫性排序项目，删减低效益工作，并用仪表板让责任人、进度与成果透明。`,
   bx_s2t:`一线洞察，带回区域与总部`, bx_s2d:`以各市场的业绩与现场观察决定新品教材及带教重点；三区共制 Product Overview 与影片，各自依语言与文化本地化，兼顾标准与顾客需求。`,
-  bx_s3t:`上市准备度与渠道赋能`, bx_s3d:`依市场铺货与上市时程规划 GOLD 培训，并以店长能力标准、TTT、经销商讲师制度及评核，让一线与渠道具备自行落地的能力。`,
+  bx_s3t:`上市准备度与渠道赋能`, bx_s3d:`依市场铺货与上市时程规划未上市新品培训，并以店长能力标准、TTT、经销商讲师制度及评核，让一线与渠道具备自行落地的能力。`,
   bx_model_h:`战略与执行`,
   bx_model_intro:`战略对齐 × 学习生态 × 上市检核`,
   bx_m1t:`战略对齐`, bx_m2t:`学习生态`, bx_m3t:`上市检核`,
   bx_m1h:`战略对齐｜让四人团队发挥更大效益`, bx_m1d:`以业绩、重要性与紧迫性排序项目，通过仪表板整合进度及成果。新品简报（Product Overview）与视频改为共同制作、各市场本地化，交付由约七周缩至三周。`,
   bx_m2h:`学习生态｜让渠道自己具备培训能力`, bx_m2d:`整合内容团队与 LMS，建立店长能力标准、个别辅导及种子讲师培养（TTT）。协助拥有 400 多家门店的经销商建立讲师、教材与评核制度，原厂由直接授课转向辅导与质量监督。`,
-  bx_m3h:`上市检核｜让各市场在正确时间做好准备`, bx_m3d:`担任亚洲 GOLD Project 负责人，依保密协议（NDA）、信息披露权限及各市场铺货时间安排培训。追踪讲师与渠道准备度，将一线业绩和顾客反馈带回教材及区域决策。`,
+  bx_m3h:`上市检核｜让各市场在正确时间做好准备`, bx_m3d:`统筹亚洲市场未上市新品培训，依保密协议（NDA）、信息披露权限及各市场铺货时间安排培训。追踪讲师与渠道准备度，将一线业绩和顾客反馈带回教材及区域决策。`,
   bx_o1:`团队完成 132 堂课、4,467 培训人次。`,
   bx_o2b:`7 → 3 周`, bx_o2:`教材与视频交付周期缩短约 57%，保留本地化灵活性。`,
   bx_o3:`协助拥有 400 多家门店网络的中国大型经销商建立自主培训能力。`,
@@ -2137,7 +2137,7 @@ var BOSE_I18N = {
       [
         "01",
         "Roadmap",
-        "規劃上市時程、培訓資源及 GOLD 資訊揭露。"
+        "規劃上市時程、培訓資源及 未上市新品資訊揭露。"
       ],
       [
         "02",
@@ -2278,7 +2278,7 @@ var BOSE_I18N = {
       [
         "01",
         "Roadmap",
-        "Plan launch timing, training resources and GOLD disclosure."
+        "Plan launch timing, training resources and disclosure of unreleased product information."
       ],
       [
         "02",
@@ -2419,7 +2419,7 @@ var BOSE_I18N = {
       [
         "01",
         "Roadmap",
-        "规划上市时程、培训资源及 GOLD 信息披露。"
+        "规划上市时程、培训资源及 未上市新品信息披露。"
       ],
       [
         "02",
