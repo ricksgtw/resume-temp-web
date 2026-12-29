@@ -1077,7 +1077,7 @@
 .facts-strip dl{margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
 .facts-strip dt{font-family:var(--display);letter-spacing:.22em;font-size:.74rem;color:var(--amber);text-transform:uppercase}
 .facts-strip dd{margin:.3rem 0 0;font-weight:700;line-height:1.55}
-.facts-comp{margin:1.2rem 0 0;padding-top:1.1rem;border-top:1px solid var(--line);display:flex;gap:1rem;flex-wrap:wrap;align-items:baseline}
+.facts-comp{margin:1.2rem 0 0;padding-top:1.1rem;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:.55rem;align-items:flex-start}
 .facts-comp span{font-family:var(--display);letter-spacing:.22em;font-size:.74rem;color:var(--amber);text-transform:uppercase}
 .overview-sub{margin:1.8rem 0 .6rem;font-size:1.15rem}
 .overview-sub:first-child{margin-top:0}
