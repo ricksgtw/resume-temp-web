@@ -150,7 +150,7 @@ var I18N = {
   bx_o2b:`7 → 3 週`, bx_o2:`新品教材與影片交付週期由約 7 週降至 3 週，時間縮短約 57%；各市場仍可因文化差異調整。`,
   bx_o3:`輔導中國大型經銷商建立自主培訓能力，其門市網絡超過 400 間，涵蓋一至三線城市；此數為經銷商網絡規模，非原廠直管店數或完訓人數。`,
   bx_radar_h:`產品組合管理`, bx_radar_d:`展示不同產品線的銷售賦能思維：依降噪、舒適度、音質與使用情境等面向規劃顧客試聽與展示。點選品類切換雷達圖；數值為策略示意，非實測評分或官方產品規格。`,
-  bx_weight:`示意策略權重`, bx_flow_h:`NPL 專案管理路徑`, bx_adv_h:`競爭優勢分析`,
+  bx_weight:`示意策略權重`, bx_flow_h:`NPL 專案管理路徑`, bx_adv_h:`核心競爭優勢`,
   bx_sim_h:`戰略賦能與商務價值轉化`, bx_sim_sub:`NPL 落地模擬：從市場訊號到商務決策。選擇市場情境、部署培訓與銷售策略，觀察可能的影響。下方為示意情境，非 Bose 實際績效。`,
   bx_insight_h:`策略洞察：產品力即戰略`,
   bx_insight:`在 Bose 的 NPL 專案中，我的角色是「翻譯者」：將技術特色轉化為顧客可感知的價值，透過符合產品、文化與客群的視聽體驗、情境式銷售與帶教，使第一線有能力將策略落在人與顧客身上。更重要的是，我希望培養的是管理者，而不是執行者：讓 Trainer 培育經銷商講師及店長，使這套方法能在不同市場持續複製。`,
@@ -309,7 +309,7 @@ var I18N = {
   bx_o2b:`7 → 3 weeks`, bx_o2:`Launch materials and videos moved from about seven weeks to three, a roughly 57% shorter delivery cycle, while maintaining local adaptation.`,
   bx_o3:`Enabled a major mainland Chinese distributor to build its own training capability; its network included more than 400 stores across tier 1–3 cities. This is the partner's footprint, not company-operated stores or the number trained.`,
   bx_radar_h:`Portfolio Management`, bx_radar_d:`Explore the sales enablement approach across product lines: plan listening and demonstrations around noise cancellation, comfort, sound and usage scenarios. Switch categories to view illustrative radar scores, not measured ratings or official product specifications.`,
-  bx_weight:`Illustrative weight`, bx_flow_h:`NPL Management Process`, bx_adv_h:`Competitive Advantages`,
+  bx_weight:`Illustrative weight`, bx_flow_h:`NPL Management Process`, bx_adv_h:`Core Competitive Advantages`,
   bx_sim_h:`Strategic Enablement & Business Value`, bx_sim_sub:`NPL simulation: move from market signals to commercial decisions. Select a scenario, deploy an enablement and sales strategy, and examine potential effects. Illustrative scenarios, not actual Bose performance.`,
   bx_insight_h:`Strategic Reflection: Product is Strategy`,
   bx_insight:`In Bose NPL, my role was a translator of technology into value customers can perceive. Product-specific audio and visual experiences, localized selling scenarios and coaching helped frontline teams turn strategy into customer experiences. More importantly, I aimed to develop managers rather than task executors: trainers who could develop distributor instructors and store managers so the approach could be repeated across markets.`,
@@ -468,7 +468,7 @@ var I18N = {
   bx_o2b:`7 → 3 周`, bx_o2:`新品教材与影片交付周期由约 7 周降至 3 周，时间缩短约 57%；各市场仍可因文化差异调整。`,
   bx_o3:`辅导中国大型经销商建立自主培训能力，其门店网络超过 400 家，覆盖一至三线城市；此数为经销商网络规模，非原厂直管店数或完训人数。`,
   bx_radar_h:`产品组合管理`, bx_radar_d:`展示不同产品线的销售赋能思维：依降噪、舒适度、音质与使用情境等面向规划顾客试听与展示。点选品类切换雷达图；数值为策略示意，非实测评分或官方产品规格。`,
-  bx_weight:`示意策略权重`, bx_flow_h:`NPL 项目管理路径`, bx_adv_h:`竞争优势分析`,
+  bx_weight:`示意策略权重`, bx_flow_h:`NPL 项目管理路径`, bx_adv_h:`核心竞争优势`,
   bx_sim_h:`战略赋能与商务价值转化`, bx_sim_sub:`NPL 落地模拟：从市场讯号到商务决策。选择市场情境、部署培训与销售策略，观察可能的影响。下方为示意情境，非 Bose 实际绩效。`,
   bx_insight_h:`策略洞察：产品力即战略`,
   bx_insight:`在 Bose 的 NPL 项目中，我的角色是「翻译者」：将技术特色转化为顾客可感知的价值，通过符合产品、文化与客群的视听体验、情境式销售与带教，使一线有能力将策略落在人与顾客身上。更重要的是，我希望培养的是管理者，而不是执行者：让 Trainer 培养经销商讲师及店长，使这套方法能在不同市场持续复制。`,
@@ -2137,61 +2137,41 @@ var BOSE_I18N = {
       [
         "01",
         "Roadmap",
-        "規劃上市培訓時程與資源；GOLD 依 NDA、資訊揭露權限及市場上市進度安排。"
+        "規劃上市時程、培訓資源及 GOLD 資訊揭露。"
       ],
       [
         "02",
         "Segment",
-        "依不同市場、客群及通路需求，區分產品賣點與展示情境。"
+        "依市場、客群與通路需求，定義產品賣點。"
       ],
       [
         "03",
         "GTM 策略",
-        "共製 Product Overview 與影片，各市場在地化產品知識、銷售話術及視聽素材。"
+        "共製產品簡報及影片，各市場在地化。"
       ],
       [
         "04",
         "Launch",
-        "分階段執行新品訓練，協調區域 Trainer 與經銷商講師，補足前線知識與能力。"
+        "按上市進度分階段培訓，補足前線能力。"
       ],
       [
         "05",
         "Ecosystem",
-        "建立通路自主管理與店長帶教能力，依業績和現場觀察持續更新教材。"
+        "培育通路講師、店長，依績效持續改善。"
       ]
     ],
     "adv": [
       [
-        "技術轉譯",
-        "把降噪、音質等技術轉為員工與顧客能理解的產品價值。"
+        "產品價值轉譯",
+        "把降噪、音質等技術轉化為顧客能感受的價值，依產品、客群與市場文化設計歌單、片單、情境展示及銷售帶教。"
       ],
       [
-        "用戶體驗",
-        "根據產品特色與顧客偏好提供不同試聽情境。"
+        "跨市場培訓整合",
+        "以業績與重要性排序專案、儀表板追蹤進度，整合新品教材及影片共同製作、各市場在地化，將交付週期由約七週縮短至三週。"
       ],
       [
-        "品牌力",
-        "透過在地語言與文化，保持一致品牌溝通。"
-      ],
-      [
-        "生態系統",
-        "讓各市場的教材、影片與數位學習資源共同製作、各地使用。"
-      ],
-      [
-        "空間音訊",
-        "以合適片單、歌單及影音展示說明沉浸式體驗。"
-      ],
-      [
-        "賦能體系",
-        "建立店長標準、經銷商講師、教材與評核，擴大培訓能力。"
-      ],
-      [
-        "零售體驗",
-        "以業績、顧客需求及現場觀察調整帶教方式。"
-      ],
-      [
-        "市場情蒐",
-        "用儀表板追蹤專案進度，整理前線洞察作為市場策略與培訓改善依據。"
+        "通路與人才發展",
+        "透過店長能力標準、一對一輔導與經銷商講師、教材及評核制度，讓原廠團隊從重複授課轉為培育管理者與品質監督。"
       ]
     ],
     "simSteps": [
@@ -2298,61 +2278,41 @@ var BOSE_I18N = {
       [
         "01",
         "Roadmap",
-        "Plan launch training and resources; schedule GOLD by NDA, disclosure rights and local launch timing."
+        "Plan launch timing, training resources and GOLD disclosure."
       ],
       [
         "02",
         "Segment",
-        "Identify relevant product value and demo scenarios for market, customer and channel needs."
+        "Define product value for each market, customer and channel."
       ],
       [
         "03",
         "GTM Strategy",
-        "Share Product Overview and video production; localize product knowledge, sales scripts and media."
+        "Co-produce launch slides and videos; adapt locally."
       ],
       [
         "04",
         "Launch",
-        "Phase launch training, coordinate regional and distributor trainers, and close frontline capability gaps."
+        "Phase training by launch timing; close frontline capability gaps."
       ],
       [
         "05",
         "Ecosystem",
-        "Develop independent channel trainers and manager coaching; update content based on sales and field observation."
+        "Develop channel trainers and managers; improve through performance feedback."
       ]
     ],
     "adv": [
       [
-        "Technology Translation",
-        "Translate audio and noise-cancellation features into perceived customer value."
+        "Product Value Translation",
+        "Turn audio and noise-cancellation technology into customer-perceived value through product-specific playlists, video selections, demonstrations and localized sales coaching."
       ],
       [
-        "User Experience",
-        "Adapt listening scenarios by product characteristics and customer preferences."
+        "Cross-market Training Integration",
+        "Prioritize by sales impact, track progress in dashboards and produce shared materials and videos for local adaptation, shortening delivery from about seven to three weeks."
       ],
       [
-        "Brand Strength",
-        "Retain consistent brand communication in local languages and cultures."
-      ],
-      [
-        "Ecosystem",
-        "Produce shared content, videos and learning resources for local use."
-      ],
-      [
-        "Spatial Audio",
-        "Use suitable films, playlists and demonstrations to explain immersive listening."
-      ],
-      [
-        "Enablement System",
-        "Develop manager standards and distributor instructors, content and assessments."
-      ],
-      [
-        "Retail Experience",
-        "Adapt coaching based on performance, customer needs and field observation."
-      ],
-      [
-        "Market Intelligence",
-        "Track project progress and capture frontline insight for market strategy and training improvement."
+        "Channel & Talent Development",
+        "Use store-manager competency standards, individual coaching, distributor instructors, materials and assessments to shift from repeated direct delivery to developing managers and quality oversight."
       ]
     ],
     "simSteps": [
@@ -2459,61 +2419,41 @@ var BOSE_I18N = {
       [
         "01",
         "Roadmap",
-        "规划上市培训时程与资源；GOLD 依 NDA、信息披露权限及市场上市进度安排。"
+        "规划上市时程、培训资源及 GOLD 信息披露。"
       ],
       [
         "02",
         "Segment",
-        "依不同市场、客群及渠道需求，区分产品卖点与展示情境。"
+        "依市场、客群与渠道需求，定义产品卖点。"
       ],
       [
         "03",
         "GTM 策略",
-        "共制 Product Overview 与影片，各市场本地化产品知识、销售话术及视听素材。"
+        "共制产品简报及影片，各市场本地化。"
       ],
       [
         "04",
         "Launch",
-        "分阶段执行新品培训，协调区域 Trainer 与经销商讲师，补足一线知识与能力。"
+        "按上市进度分阶段培训，补足一线能力。"
       ],
       [
         "05",
         "Ecosystem",
-        "建立渠道自主管理与店长带教能力，依业绩和现场观察持续更新教材。"
+        "培养渠道讲师、店长，依绩效持续改善。"
       ]
     ],
     "adv": [
       [
-        "技术转译",
-        "把降噪、音质等技术转化为员工与顾客能理解的产品价值。"
+        "产品价值转译",
+        "把降噪、音质等技术转化为顾客能感受的价值，依产品、客群与市场文化设计歌单、片单、情境展示及销售带教。"
       ],
       [
-        "用户体验",
-        "根据产品特色与顾客偏好提供不同试听情境。"
+        "跨市场培训整合",
+        "以业绩与重要性排序项目、仪表板追踪进度，整合新品教材及影片共同制作、各市场本地化，将交付周期由约七周缩短至三周。"
       ],
       [
-        "品牌力",
-        "通过本地语言与文化，保持一致品牌沟通。"
-      ],
-      [
-        "生态系统",
-        "让各市场的教材、影片与数字学习资源共同制作、各地使用。"
-      ],
-      [
-        "空间音频",
-        "以合适片单、歌单及影音展示说明沉浸式体验。"
-      ],
-      [
-        "赋能体系",
-        "建立店长标准、经销商讲师、教材与评核，扩大培训能力。"
-      ],
-      [
-        "零售体验",
-        "以业绩、顾客需求及现场观察调整带教方式。"
-      ],
-      [
-        "市场情报",
-        "用仪表板追踪项目进度，整理一线洞察作为市场策略与培训改善依据。"
+        "渠道与人才发展",
+        "通过店长能力标准、一对一辅导与经销商讲师、教材及评核制度，让原厂团队从重复授课转为培养管理者与质量监督。"
       ]
     ],
     "simSteps": [
