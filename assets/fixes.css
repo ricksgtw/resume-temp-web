@@ -1,0 +1,45 @@
+/* Milk fixes on bf84a21 (kaka/home-content-20261229). Loaded after site.css.
+   1) Homepage hero: restore the original formal-site Unsplash image
+      (resume2027 Index.html hero, photo-1614850523459-c2f4c699c52e)
+      under the existing burgundy overlay. The hero on/off toggle still
+      works: .hero.no-img in site.css has higher specificity than .hero.
+   2) Mobile horizontal overflow (EMS page, English + A+, 390px, +63px):
+      grid children default to min-width:auto, so long English labels and
+      KPI figures forced their tracks wider than the viewport. */
+
+/* --- 1. Original hero image, burgundy/gold overlay retained --- */
+.hero {
+  background:
+    linear-gradient(90deg, rgba(48,17,30,.92) 0%, rgba(48,17,30,.72) 44%, rgba(48,17,30,.28) 76%, rgba(48,17,30,.42) 100%),
+    linear-gradient(180deg, rgba(48,17,30,.34), transparent 40%, rgba(48,17,30,.62)),
+    url("https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?q=80&w=2070&auto=format&fit=crop") center / cover no-repeat,
+    linear-gradient(155deg, var(--navy) 15%, var(--navy2) 92%);
+}
+@media (max-width: 38rem) {
+  .hero {
+    background:
+      linear-gradient(180deg, rgba(48,17,30,.82) 0%, rgba(48,17,30,.66) 55%, rgba(48,17,30,.78) 100%),
+      url("https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?q=80&w=2070&auto=format&fit=crop") center / cover no-repeat,
+      linear-gradient(155deg, var(--navy) 15%, var(--navy2) 92%);
+  }
+}
+
+/* --- 2. Overflow guards for simulator / generic project views --- */
+.gen-sim, .gen-sec, .ix-stack, .ix-sub, .ix-card { min-width: 0; }
+.ix-grid2 > *, .ix-grid3 > *, .ix-kpis > *, .gen-related > * { min-width: 0; }
+.ix-field input, .ix-field select { min-width: 0; box-sizing: border-box; }
+.ix-chip { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+.ix-kpi b { overflow-wrap: anywhere; }
+.ix-meter .row { flex-wrap: wrap; }
+img { max-width: 100%; }
+
+@media (max-width: 38rem) {
+  /* EMS KPI figure ($ yearly benefit) at A+ was the widest item:
+     shrink it and let the 2-up KPI grid actually shrink. */
+  .ix-kpi { padding: .9rem .8rem; }
+  .ix-kpi b { font-size: 1.3rem; }
+  .ix-bar { grid-template-columns: minmax(0, 6.2rem) minmax(0, 1fr) minmax(0, 4.6rem); }
+  .ix-bar > * { min-width: 0; overflow-wrap: anywhere; }
+  .gen-sim { padding-inline: 1rem; }
+  .ix-card { padding: 1.1rem 1rem; }
+}
