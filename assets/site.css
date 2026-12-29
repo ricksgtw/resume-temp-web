@@ -1509,3 +1509,26 @@
 .gsp-demo .ix-field select{box-sizing:border-box;padding:.6rem;border-radius:.5rem;font:inherit;width:100%}
 .gsp-demo .gsp-result{background:var(--gsp-panel);color:var(--gsp-fg);border-color:var(--gsp-border)}
 .gsp-demo .gsp-result h5,.gsp-demo .gsp-result p,.gsp-demo .gsp-result pre,.gsp-demo .gsp-result strong{color:var(--gsp-fg)}
+
+/* GCP Helper beautify 2026-12-29 (Milk, Kaka 1496ce7 merged 18c0008):
+   Bose spec — Role once in facts strip, nav-only rail 01-05, four equal
+   hero metrics, strategy three across, AI learning workflow uflow (mobile
+   vertical), outcomes three across, simulator header aligned. Layout only;
+   copy, numbers and trilingual text untouched. */
+#project-view-generic[data-project="gcp_learner"] .proj-stats .stat b{white-space:nowrap}
+#project-view-generic[data-project="gcp_learner"] #gen-sss-strategy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(1.4rem,3vw,2.4rem)}
+#project-view-generic[data-project="gcp_learner"] #gen-sss-strategy .sec-head{grid-column:1/-1}
+#project-view-generic[data-project="gcp_learner"] #gen-sss-strategy .gen-sec{display:block;border-top:2px solid var(--gold);padding:1.15rem .15rem 0;margin-top:0}
+#project-view-generic[data-project="gcp_learner"] #gen-sss-strategy .gen-sec h3{margin-bottom:.55rem;overflow-wrap:break-word}
+#project-view-generic[data-project="gcp_learner"] .gsp-demo{display:grid;gap:1rem}
+#project-view-generic[data-project="gcp_learner"] .gsp-demo .ix-field{margin:0}
+#project-view-generic[data-project="gcp_learner"] .gsp-result{margin-top:.2rem}
+#project-view-generic[data-project="gcp_learner"] .gsp-result .ix-chip{margin-top:.8rem}
+@media(max-width:62rem){
+  #project-view-generic[data-project="gcp_learner"] #gen-sss-strategy{grid-template-columns:minmax(0,1fr)}
+  #project-view-generic[data-project="gcp_learner"] #gen-sss-strategy .gen-sec{padding:1.4rem 0 1.5rem}
+}
+@media(max-width:38rem){
+  #project-view-generic[data-project="gcp_learner"] .proj-stats .stat b{font-size:clamp(1.25rem,6.4vw,1.65rem)}
+  #project-view-generic[data-project="gcp_learner"] .gsp-demo{padding:1.05rem}
+}

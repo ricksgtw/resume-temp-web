@@ -1435,8 +1435,8 @@ function renderGcp(p){
     }).join("") + "</div>" +
     '<div class="ix-field"><label for="gsp-model">' + ixL("選擇 Gemini 模型（原版選項示意）", "Select Gemini Model (original options)", "选择 Gemini 模型（原版选项示意）") + '</label><select id="gsp-model" data-ix-input="gcp:model">' + models.map(function(m){return '<option' + (m === model ? ' selected' : '') + '>' + ixEsc(m) + '</option>';}).join("") + '</select></div>' +
     '<div class="ix-field"><label for="gsp-query">' + ixL("輸入 GSP Lab 編號或問題", "Enter a GSP Lab ID or issue", "输入 GSP Lab 编号或问题") + '</label><textarea id="gsp-query" data-ix-input="gcp:query" placeholder="GSP329 / GSP294 / GSP499">' + ixEsc(st.gspQuery) + '</textarea></div>' +
-    '<div class="ix-tabs">' + GSP_LABS.map(function(c){ return '<button type="button" class="ix-chip" data-ix="gcp:lab" data-value="' + c.key + '">' + ixEsc(genLoc(c.label)) + '</button>'; }).join("") + '</div>' +
-    '<div class="ix-tabs"><button type="button" class="ix-chip on" data-ix="gcp:format" data-value="notion">' + ixL("Notion 筆記", "Notion Note", "Notion 笔记") + '</button><button type="button" class="ix-chip on" data-ix="gcp:format" data-value="markdown">' + ixL("Markdown 筆記", "Markdown Note", "Markdown 笔记") + '</button></div>';
+    '<div class="ix-tabs">' + GSP_LABS.map(function(c){ return '<button type="button" class="ix-chip' + ((st.gspQuery||'').trim().toUpperCase() === c.key ? ' on' : '') + '" data-ix="gcp:lab" data-value="' + c.key + '">' + ixEsc(genLoc(c.label)) + '</button>'; }).join("") + '</div>' +
+    '<div class="ix-tabs"><button type="button" class="ix-chip' + (st.gspFormat === 'notion' ? ' on' : '') + '" data-ix="gcp:format" data-value="notion">' + ixL("Notion 筆記", "Notion Note", "Notion 笔记") + '</button><button type="button" class="ix-chip' + (st.gspFormat === 'markdown' ? ' on' : '') + '" data-ix="gcp:format" data-value="markdown">' + ixL("Markdown 筆記", "Markdown Note", "Markdown 笔记") + '</button></div>';
   if(st.gspResult && st.gspFormat){
     var lab = GSP_LABS.find(function(c){ return c.key === st.gspResult; });
     var heading = lab ? genLoc(lab.label) : ixL("示意學習筆記", "Sample Learning Note", "示意学习笔记");
