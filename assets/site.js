@@ -1995,7 +1995,7 @@ function renderGeneric(p){
   simK.style.display = ""; simH.style.display = "";
   if(p.id === "sss_master_trainer" || p.id === "pgp_retail" || p.id === "apac_leadership" || p.id === "fossil_q" || p.id === "foundation" || p.id === "gcp_learner" || p.id === "resume_creation"){
     var simCard = document.getElementById("gen-sim-body").closest(".gen-sim");
-    simCard.insertAdjacentHTML("beforebegin", '<div class="sec-head" id="gen-sss-sim-head"><span class="k">04 · Interactive Simulator</span><h2>'+genEsc(genLoc(sim.title))+'</h2></div>');
+    document.getElementById("gen-sim-intro").insertAdjacentHTML("beforebegin", '<div class="sec-head" id="gen-sss-sim-head"><span class="k">04 · Interactive Simulator</span><h2>'+genEsc(genLoc(sim.title))+'</h2></div>');
     simK.style.display = "none"; simH.style.display = "none";
   }
   document.getElementById("gen-sim-body").innerHTML = renderProjectInteractive(p);
