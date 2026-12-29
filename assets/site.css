@@ -1447,3 +1447,51 @@
   .uflow-step{flex-direction:row;align-items:flex-start;text-align:left;padding:0}
   .uflow-text{margin:0 0 0 1.1rem;padding-top:.65rem}
 }
+
+/* Foundation beautify + flow arrows 2026-12-29 (Milk, Kaka 555c05f merged
+   51afe09; unified uflow b34fa2c): Foundation to Bose spec — Role once in
+   facts strip, nav-only rail, continuous chapters 01-05, four equal hero
+   metrics, strategy three across, four outcomes equal width, readable
+   without clicking, burgundy + warm gold, phone vertical. Layout only;
+   copy, numbers and trilingual text untouched. */
+#project-view-generic[data-project="foundation"] .proj-stats .stat b{white-space:nowrap}
+#project-view-generic[data-project="foundation"] #gen-sss-strategy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(1.4rem,3vw,2.4rem)}
+#project-view-generic[data-project="foundation"] #gen-sss-strategy .sec-head{grid-column:1/-1}
+#project-view-generic[data-project="foundation"] #gen-sss-strategy .gen-sec{display:block;border-top:2px solid var(--gold);padding:1.15rem .15rem 0;margin-top:0}
+#project-view-generic[data-project="foundation"] #gen-sss-strategy .gen-sec h3{margin-bottom:.55rem}
+#gen-sss-outcomes .gen-outcomes{grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:clamp(1.2rem,2.6vw,2.2rem)}
+#gen-sss-outcomes .outcome{min-width:0}
+#gen-sss-outcomes .outcome h3{overflow-wrap:break-word}
+@media(max-width:62rem){
+  #project-view-generic[data-project="foundation"] #gen-sss-strategy{grid-template-columns:minmax(0,1fr)}
+  #project-view-generic[data-project="foundation"] #gen-sss-strategy .gen-sec{padding:1.4rem 0 1.5rem}
+  #gen-sss-outcomes .gen-outcomes{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:38rem){
+  #gen-sss-outcomes .gen-outcomes{grid-template-columns:minmax(0,1fr)}
+  #project-view-generic[data-project="foundation"] .proj-stats .stat b{font-size:clamp(1.35rem,7vw,1.7rem)}
+}
+/* Flow arrows on the unified track (all pages): arrowhead between numbered
+   nodes on desktop, down arrow on the mobile vertical timeline. */
+.uflow-step:not(.is-last)::after{content:"→";position:absolute;right:-.72rem;top:2.35rem;transform:translateY(-50%);z-index:2;color:#b07d1e;font-weight:900;font-size:1.05rem;line-height:1}
+.gen-sec:has(.uflow){grid-template-columns:minmax(0,1fr)}
+.gen-sec .uflow{--uflow-bg:var(--bg)}
+@media(max-width:70rem){
+  .uflow-step:not(.is-last)::after{content:"↓";right:auto;left:1.7rem;top:auto;bottom:-1.18rem;transform:translateX(-50%)}
+}
+/* Triumph approach steps join the same flow language: numbered burgundy
+   nodes on a burgundy-to-gold track, arrows between, last node gold,
+   mobile vertical timeline. */
+#project-view .steps{position:relative}
+#project-view .steps::before{content:"";position:absolute;left:16.6%;right:16.6%;top:1.7rem;height:3px;border-radius:999px;background:linear-gradient(90deg,#7a1f2b,#a63a3a 55%,#d9a441)}
+#project-view .step{position:relative}
+#project-view .step .no{position:relative;z-index:1;width:3.4rem;height:3.4rem;border-radius:50%;display:grid;place-items:center;background:#7a1f2b;color:#fff6f0;border:2px solid rgba(217,164,65,.75);box-shadow:0 0 0 6px var(--bg);font-size:1rem;font-weight:800;letter-spacing:.04em}
+#project-view .step:last-child .no{background:#d9a441;color:#3a141b;border-color:#f2cf8b}
+#project-view .step:not(:last-child)::after{content:"→";position:absolute;right:-1.35rem;top:1.7rem;transform:translateY(-50%);z-index:2;color:#b07d1e;font-weight:900;font-size:1.05rem;line-height:1}
+@media(max-width:46rem){
+  #project-view .steps{gap:1.6rem;padding-left:.4rem}
+  #project-view .steps::before{left:2.1rem;right:auto;top:1rem;bottom:1rem;width:3px;height:auto;background:linear-gradient(180deg,#7a1f2b,#a63a3a 55%,#d9a441)}
+  #project-view .step{padding:0 0 0 4.6rem;border-top:0}
+  #project-view .step .no{position:absolute;left:0;top:0}
+  #project-view .step:not(:last-child)::after{content:"↓";right:auto;left:1.7rem;top:auto;bottom:-1.35rem;transform:translateX(-50%)}
+}

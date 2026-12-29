@@ -1933,6 +1933,7 @@ function flowSectionHTML(p, sec, idx){
 }
 function renderGeneric(p){
   currentGeneric = p;
+  document.getElementById("project-view-generic").setAttribute("data-project", p.id);
   document.getElementById("gen-tag").textContent = genLoc(p.badge) || p.category || "Project";
   document.getElementById("gen-title").textContent = genLoc(p.title);
   document.getElementById("gen-lede").textContent = genLoc(p.subtitle);
@@ -1964,10 +1965,10 @@ function renderGeneric(p){
       '<h3 class="overview-sub">'+ixEsc(ixL("挑戰","Challenge","挑战"))+'</h3><p>'+genEsc(genLoc(story.challenge))+'</p>'+
       '<h3 class="overview-sub">'+ixEsc(ixL("我的責任","My Responsibility","我的职责"))+'</h3><p>'+genEsc(genLoc(story.responsibility))+'</p></div>');
     document.getElementById("gen-sections").innerHTML =
-      '<section class="block" id="gen-sss-strategy"><div class="sec-head"><span class="k">02 · Strategy &amp; Execution</span><h2>'+ixEsc(ixL("戰略與執行","Strategy & Execution","战略与执行"))+'</h2></div>'+
+      '<section class="block gen-strategy" id="gen-sss-strategy"><div class="sec-head"><span class="k">02 · Strategy &amp; Execution</span><h2>'+ixEsc(ixL("戰略與執行","Strategy & Execution","战略与执行"))+'</h2></div>'+
       story.strategy.map(function(sec,i){ return '<div class="gen-sec" id="gen-sec-'+i+'"><div class="gen-sec-head"><span class="k">0'+(i+1)+'</span><h3>'+genEsc(genLoc(sec.heading))+'</h3></div><p>'+genEsc(genLoc(sec.body))+'</p></div>'; }).join("")+
       '</section><section class="block" id="gen-sss-flow"><div class="sec-head"><span class="k">03 · '+ixEsc(story.flowTitle ? story.flowTitle.en : "Certification Process")+'</span><h2>'+ixEsc(story.flowTitle ? genLoc(story.flowTitle) : ixL("認證流程","Certification Process","认证流程"))+'</h2></div>'+(function(){ var f = parseArrowFlow(genLoc(story.flow)); return f ? uflowHTML(f.steps, p.id === "apac_leadership") + (f.note ? '<p class="uflow-note">' + genEsc(f.note) + "</p>" : "") : '<p class="gen-overview">' + genEsc(genLoc(story.flow)) + "</p>"; })()+'</section>';
-    document.getElementById("gen-simulator").insertAdjacentHTML("afterend", '<section class="block" id="gen-sss-outcomes"><div class="sec-head"><span class="k">05 · Outcomes</span><h2>'+ixEsc(ixL("成果","Outcomes","成果"))+'</h2></div><div class="outcomes">'+
+    document.getElementById("gen-simulator").insertAdjacentHTML("afterend", '<section class="block" id="gen-sss-outcomes"><div class="sec-head"><span class="k">05 · Outcomes</span><h2>'+ixEsc(ixL("成果","Outcomes","成果"))+'</h2></div><div class="outcomes gen-outcomes" style="--n:' + story.outcomes.length + '">'+
       story.outcomes.map(function(o){return '<div class="outcome"><h3>'+genEsc(genLoc(o.heading))+'</h3><span>'+genEsc(genLoc(o.body))+'</span></div>';}).join("")+'</div></section>');
     simNo = 4;
   }
