@@ -1086,3 +1086,15 @@
 #advantages-bose .adv-grid{grid-template-columns:repeat(2,1fr)}
 @media (max-width:62rem){.bose-layout{grid-template-columns:minmax(0,1fr)}.facts-strip dl{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:38rem){#advantages-bose .adv-grid{grid-template-columns:1fr}.facts-strip{padding:1.15rem 1.2rem}}
+
+/* Bose page polish 2026-12-29: burgundy+gold, spacious, mobile-readable */
+#project-view-bose .proj-hero{padding:clamp(3rem,8vw,5.5rem) 0 clamp(2rem,5vw,3.5rem)}
+#project-view-bose .lede{max-width:42rem;line-height:1.9;font-size:clamp(1rem,2.4vw,1.15rem)}
+#project-view-bose .proj-stats{gap:1rem;margin-top:2rem}
+#project-view-bose .stat{border-top:2px solid #c9a24b;padding-top:.9rem}
+#project-view-bose .block{padding:clamp(2.2rem,6vw,3.8rem) 0}
+#project-view-bose .sec-head .k{color:#8a5a12;letter-spacing:.14em}
+#project-view-bose p{line-height:1.95}
+#project-view-bose .facts-strip{border:1px solid rgba(122,31,43,.18);border-left:4px solid #c9a24b;border-radius:14px;padding:1.2rem 1.4rem;background:rgba(255,251,243,.7)}
+#project-view-bose .step,#project-view-bose .adv-grid>*{border-radius:14px}
+@media(max-width:640px){#project-view-bose .proj-stats{grid-template-columns:1fr 1fr}#project-view-bose .block{padding:2rem 0}#project-view-bose p{line-height:1.85}}
