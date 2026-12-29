@@ -80,10 +80,9 @@ var I18N = {
   n9:`定位職稱改為 Sr. Training Manager（Sr. 全名 Senior，資深）；Bose 兩段經歷維持當年實際職稱，未加 Sr.。`,
   n10:`「開放合作及諮詢」由 Hero 上方移到「下載履歷」按鈕旁，並改為可點擊按鈕，連結 email（mailto:ricksgtw@gmail.com）。`,
   n11:`Hero 四個按鈕配色已定版 A 暖金：四顆全部滿版實心暖金；配色挑選列已移除。`,
-  n12:`Hero 加圖片比較版：酒紅底＋右側金色光紋背景圖，左側壓暗保標題清晰；右上角可切換「有圖／無圖」直接比較，定版後移除切換。`,
+  n12:`Hero 加圖片比較版：酒紅底＋右側金色光紋背景圖，左側壓暗保標題清晰；已定版有圖版，比較切換已移除。`,
   n13:`95 分升級：編輯風襯線標題、Hero 圖片壓暗沉穩化＋數字計數動畫、四大核心改編輯欄、經歷改時間軸、作品封面統一酒紅調、技能與頁尾改深酒紅收尾、捲動浮現動畫；本說明框改為可收合。`,
   n14:`手機閱讀版：Hero 不再強制滿屏、標題整行放得下不再落單字、四顆按鈕改 2×2 等高、行高與留白收緊、照片改橫幅比例、選單與篩選等點擊區放大；桌機版不變。`,
-  cmp_img:`有圖`, cmp_noimg:`無圖`,
   notes_pending:`待你確認`,
   pnd2:`照片沿用舊站版本，是否換新照片？`,
   pnd3:`履歷下載沿用舊站 Google Drive 連結，是否換最新版檔案？`,
@@ -248,7 +247,6 @@ var I18N = {
   n12:`Hero image comparison version: burgundy base with golden light-ribbon artwork on the right, darkened on the left for headline clarity; use the top-right With image / No image toggle to compare, removed once finalized.`,
   n13:`95-point upgrade: editorial serif headlines, calmer darkened hero image with count-up stats, pillars as editorial columns, experience as a timeline, unified burgundy-toned portfolio covers, dark burgundy skills panel and footer bookend, scroll-reveal motion; these notes are now collapsible.`,
   n14:`Mobile reading pass: hero no longer forced to full screen, headline fits whole lines without orphans, the four buttons become an equal-height 2×2 grid, line-height and spacing tightened, photo in a wider crop, larger tap targets for menu and filters; desktop unchanged.`,
-  cmp_img:`With image`, cmp_noimg:`No image`,
   notes_pending:`For your confirmation`,
   pnd2:`Photo carried over from the old site — replace with a new one?`,
   pnd3:`Resume download still points to the old Google Drive folder — update to the latest file?`,
@@ -413,7 +411,6 @@ var I18N = {
   n12:`Hero 加图片比较版：酒红底＋右侧金色光纹背景图，左侧压暗保标题清晰；右上角可切换「有图／无图」直接比较，定版后移除切换。`,
   n13:`95 分升级：编辑风衬线标题、Hero 图片压暗沉稳化＋数字计数动画、四大核心改编辑栏、经历改时间轴、作品封面统一酒红调、技能与页尾改深酒红收尾、滚动浮现动画；本说明框改为可收合。`,
   n14:`手机阅读版：Hero 不再强制满屏、标题整行放得下不再落单字、四颗按钮改 2×2 等高、行高与留白收紧、照片改横幅比例、选单与筛选等点击区放大；桌机版不变。`,
-  cmp_img:`有图`, cmp_noimg:`无图`,
   notes_pending:`待你确认`,
   pnd2:`照片沿用旧站版本，是否换新照片？`,
   pnd3:`简历下载沿用旧站 Google Drive 链接，是否换最新版档案？`,
@@ -579,18 +576,6 @@ document.querySelectorAll("[data-font]").forEach(function(b){
 });
 
 
-var heroEl = document.getElementById("hero");
-document.querySelectorAll("[data-hero-img]").forEach(function(b){
-  b.addEventListener("click", function(){
-    var withImg = b.getAttribute("data-hero-img") === "on";
-    heroEl.classList.toggle("no-img", !withImg);
-    document.querySelectorAll("[data-hero-img]").forEach(function(x){
-      var on = x === b;
-      x.classList.toggle("on", on);
-      x.setAttribute("aria-pressed", on ? "true" : "false");
-    });
-  });
-});
 
 var menuBtn = document.getElementById("mobile-menu-btn");
 var mobileMenu = document.getElementById("mobile-menu");
