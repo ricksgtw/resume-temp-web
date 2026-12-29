@@ -1363,3 +1363,12 @@
   .ix-nums button{width:2.6rem;height:2.6rem}
   .proj-stats .stat span{font-size:.86rem}
 }
+
+/* Milk beautify 2026-12-29: APAC leadership page to Bose spec (Kaka apac 1e67f00 merged c210b00) */
+.proj-stats .stat{min-width:0}
+.proj-stats .stat b{overflow-wrap:anywhere}
+.facts-strip dd{overflow-wrap:break-word;line-height:1.65}
+.gen-flow{gap:.6rem}
+.ix-option{line-height:1.75}
+.ix-radar svg{width:min(26rem,100%)}
+@media(max-width:38rem){.proj-stats .stat span{font-size:.86rem}.ix-option{padding:.9rem 1rem}}
