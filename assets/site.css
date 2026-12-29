@@ -1098,3 +1098,34 @@
 #project-view-bose .facts-strip{border:1px solid rgba(122,31,43,.18);border-left:4px solid #c9a24b;border-radius:14px;padding:1.2rem 1.4rem;background:rgba(255,251,243,.7)}
 #project-view-bose .step,#project-view-bose .adv-grid>*{border-radius:14px}
 @media(max-width:640px){#project-view-bose .proj-stats{grid-template-columns:1fr 1fr}#project-view-bose .block{padding:2rem 0}#project-view-bose p{line-height:1.85}}
+
+/* Bose final polish 2026-12-29 (kaka/bose-copy-20261229 c157575 copy, layout only):
+   three core strengths as three equal cards; NPL five stages as one
+   continuous flowchart (desktop row with aligned arrows, narrow screens
+   stacked with down arrows). minmax(0,1fr) + overflow-wrap keep EN/A+
+   inside the cards. */
+#advantages-bose .adv-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;align-items:stretch}
+#advantages-bose .adv{min-width:0;border-top:3px solid var(--gold);display:flex;flex-direction:column}
+#advantages-bose .adv h3{overflow-wrap:break-word}
+#advantages-bose .adv p{overflow-wrap:break-word}
+#flow-bose .flow5{grid-template-columns:repeat(5,minmax(0,1fr));gap:1.8rem;align-items:stretch}
+#flow-bose .flow5 .step{position:relative;display:flex;flex-direction:column;min-width:0;
+  padding:1.35rem .95rem 1.45rem;border-top:3px solid var(--gold)}
+#flow-bose .flow5 .step .no{line-height:1.2}
+#flow-bose .flow5 .step h3{font-size:1rem;line-height:1.45;margin:.5rem 0 .45rem;
+  overflow-wrap:break-word;hyphens:auto}
+#flow-bose .flow5 .step p{font-size:.9rem;line-height:1.78;overflow-wrap:break-word}
+#flow-bose .flow5 .step:not(:last-child)::after{content:"→";position:absolute;z-index:1;
+  right:-1.48rem;top:1.42rem;width:1.15rem;text-align:center;
+  font-family:var(--display);font-weight:800;font-size:1.05rem;line-height:1;color:var(--amber)}
+@media (max-width:70rem){
+  #flow-bose .flow5{grid-template-columns:minmax(0,1fr);gap:2.15rem}
+  #flow-bose .flow5 .step{padding:1.3rem 1.35rem 1.4rem}
+  #flow-bose .flow5 .step h3{font-size:1.12rem}
+  #flow-bose .flow5 .step p{font-size:.95rem}
+  #flow-bose .flow5 .step:not(:last-child)::after{content:"↓";right:auto;top:auto;
+    left:50%;bottom:-1.72rem;transform:translateX(-50%)}
+}
+@media (max-width:62rem){
+  #advantages-bose .adv-grid{grid-template-columns:minmax(0,1fr)}
+}
