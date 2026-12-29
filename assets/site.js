@@ -3,7 +3,7 @@ var PROJECT_FILES={"triumph": "project_org_retail.html", "bose": "project_npl_so
 
 var I18N = {
 "zh-TW": {
-  c_apac_leadershipt:`亞太區領導力發展計畫`, c_apac_leadershipd:`在多元中建立共識，在複雜中穩定前行`, c_fossil_qt:`FOSSIL Group`, c_fossil_qd:`台灣市場進入策略`, c_foundationt:`AI 時代的文化韌性 (Cultural Resilience)`, c_foundationd:`強化組織韌性 (Resilience) 與 AI 無法取代的人類核心優勢`, c_learn_with_galaxyt:`三星學園：消費者體驗`, c_learn_with_galaxyd:`全方位玩轉 Galaxy 系列`, c_resume_creationt:`Vibe Coding｜個人作品集實作教學`, c_resume_creationd:`教導職場新鮮人運用 AI 建立個人網站，展現自我、研究主題與實作能力。`,
+  c_apac_leadershipt:`Bose｜亞太區領導力發展`, c_apac_leadershipd:`在多元中建立共識，在複雜中穩定前行`, c_fossil_qt:`Fossil｜智慧穿戴市場導入`, c_fossil_qd:`台灣市場進入策略`, c_foundationt:`Fossil Foundation｜公益與員工關係維護`, c_foundationd:`強化組織韌性 (Resilience) 與 AI 無法取代的人類核心優勢`, c_learn_with_galaxyt:`Samsung｜三星學園`, c_learn_with_galaxyd:`全方位玩轉 Galaxy 系列`, c_resume_creationt:`Vibe Coding｜個人作品集實作教學`, c_resume_creationd:`教導職場新鮮人運用 AI 建立個人網站，展現自我、研究主題與實作能力。`,
   nav_about:`關於`, nav_exp:`經歷`, nav_port:`作品集`, nav_skills:`技能`, nav_contact:`聯絡我`,
   badge:`開放合作及諮詢`,
   hero_title:`把前線能力，<br />做成<span class="hl">可複製的系統</span>。`,
@@ -57,10 +57,10 @@ var I18N = {
   port_h:`精選專案與作品`, f_all:`全部`, detail_btn:`查看詳情`,
   pr1cap:`間門市`, pr1t:`Triumph｜零售組織與人才制度重塑`, pr1d:`設計七級職級、能力標準與薪酬連動，5 間門市完成試評，支援 192 間門市及櫃點與 400+ 學員。`,
   pr2t:`Bose 大中華區培訓戰略`, pr2d:`統籌大中華區 NPL 與培訓戰略：跨市場協作、人才培育與上市治理，支援年度業績目標達成 103%。`,
-  pr3t:`Samsung Master Trainer 制度與零售 LMS`, pr3d:`從零建立全台通路產品認證及三星首個零售 E-learning，每次新品規劃 1,500 人以上培訓。`,
-  pr4t:`Fossil PGP 潛力人才與接班計畫`, pr4d:`建立 Potential Group Program，透過人才評鑑與培育，為店長及副店長建立接班標準。`,
-  pr5cap:`店導入進行中`, pr5t:`鼎洰 AIoT 能源專案`, pr5d:`12 店專案完成現場勘查與數據蒐集，安裝與上線預計 2027 年 1 月；同步推進三項 AI 輔助產品。`,
-  pr6t:`AI 學習工具與人機協作實作`, pr6d:`以 Vibe Coding 與 AI 代理人快速構建學習工具與知識庫，讓創意即時轉化為互動產品。`,
+  pr3t:`Samsung Master Trainer｜全台通路認證制度`, pr3d:`從零建立全台通路產品認證及三星首個零售 E-learning，每次新品規劃 1,500 人以上培訓。`,
+  pr4t:`Fossil PGP｜零售接班人才發展`, pr4d:`建立 Potential Group Program，透過人才評鑑與培育，為店長及副店長建立接班標準。`,
+  pr5cap:`店導入進行中`, pr5t:`AIoT 驅動的能源營運與 ESG 策略`, pr5d:`12 店專案完成現場勘查與數據蒐集，安裝與上線預計 2027 年 1 月；同步推進三項 AI 輔助產品。`,
+  pr6t:`GCP Helper｜AI 雲端學習助理`, pr6d:`以 Vibe Coding 與 AI 代理人快速構建學習工具與知識庫，讓創意即時轉化為互動產品。`,
   skills_h:`核心職能`,
   s1t:`培訓體系與人才發展`, s1d:`從需求洞察、種子講師與認證制度，到接班梯隊與學習成效追蹤，建置可規模化的人才系統。`,
   s2t:`零售營運與銷售賦能`, s2d:`門市 SOP、組織與激勵制度、新品上市 GTM 與銷售訓練，讓培訓直接連結門市 KPI 與營收。`,
@@ -92,10 +92,10 @@ var I18N = {
   qn_home:`首頁`, qn_projects:`專案`,
   qp_title:`全部專案`, qp_note:`11 個專案 · 全部已整合，點哪個跳哪個`,
   qp_sample_tag:`專案頁 · 點我進入`, qp_pending:`專案頁 · 點我進入`,
-  qp_org:`Triumph｜零售組織與人才制度重塑`, qp_apac:`APAC 領導力發展`, qp_npl:`Bose 大中華區培訓戰略`,
-  qp_sss:`Samsung Master Trainer 制度`, qp_fossil:`Fossil 多品牌訓練`, qp_pgp:`Fossil PGP 潛力人才計畫`,
-   qp_ems:`零售能源管理 EMS`, qp_gcp:`GCP 學習工具`,
-  qp_galaxy:`Learn with Galaxy 學習計畫`, qp_foundation:`Fossil 基金會`, qp_resume:`Vibe Coding 作品集教學`,
+  qp_org:`Triumph｜零售組織與人才制度重塑`, qp_apac:`Bose｜亞太區領導力發展`, qp_npl:`Bose 大中華區培訓戰略`,
+  qp_sss:`Samsung Master Trainer｜全台通路認證制度`, qp_fossil:`Fossil｜智慧穿戴市場導入`, qp_pgp:`Fossil PGP｜零售接班人才發展`,
+   qp_ems:`AIoT 驅動的能源營運與 ESG 策略`, qp_gcp:`GCP Helper｜AI 雲端學習助理`,
+  qp_galaxy:`Samsung｜三星學園`, qp_foundation:`Fossil Foundation｜公益與員工關係維護`, qp_resume:`Vibe Coding｜個人作品集實作教學`,
   pj_title:`Triumph｜零售組織與人才制度重塑`,
   pj_lede:`讓職級反映能力、讓薪酬對應責任，建立可辨識人才與培養接班主管的零售組織。`,
   pj_related_btn:`看相關專案`, pj_related_h:`相關專案`,
@@ -167,7 +167,7 @@ var I18N = {
   foot_built:`本網站以 AI 人機協作的方式完成。`
 },
 "en": {
-  c_apac_leadershipt:`APAC Leadership Program`, c_apac_leadershipd:`Build Consensus in Diversity, Lead Steadily in Complexity`, c_fossil_qt:`FOSSIL Group`, c_fossil_qd:`Taiwan Market Entry`, c_foundationt:`DEI & ESG Initiative`, c_foundationd:`Driving Social Impact through DEI`, c_learn_with_galaxyt:`Samsung Academy`, c_learn_with_galaxyd:`Mastering the Galaxy Series`, c_resume_creationt:`Vibe Coding | Personal Portfolio Workshop`, c_resume_creationd:`Teach new graduates to build a personal website with AI, showcasing their identity, research topics and practical skills.`,
+  c_apac_leadershipt:`Bose | APAC Leadership Development`, c_apac_leadershipd:`Build Consensus in Diversity, Lead Steadily in Complexity`, c_fossil_qt:`Fossil | Wearables Market Entry`, c_fossil_qd:`Taiwan Market Entry`, c_foundationt:`Fossil Foundation | Social Impact & Employee Relations`, c_foundationd:`Driving Social Impact through DEI`, c_learn_with_galaxyt:`Samsung Academy | Consumer Education`, c_learn_with_galaxyd:`Mastering the Galaxy Series`, c_resume_creationt:`Vibe Coding | Personal Portfolio Workshop`, c_resume_creationd:`Teach new graduates to build a personal website with AI, showcasing their identity, research topics and practical skills.`,
   nav_about:`About`, nav_exp:`Experience`, nav_port:`Portfolio`, nav_skills:`Skills`, nav_contact:`Contact`,
   badge:`Open to collaboration & consulting`,
   hero_title:`Turning frontline capability into <span class="hl">systems that scale</span>.`,
@@ -221,10 +221,10 @@ var I18N = {
   port_h:`Featured Portfolio`, f_all:`All`, detail_btn:`View Details`,
   pr1cap:`stores`, pr1t:`Triumph | Retail Organization & Talent System Redesign`, pr1d:`Designed seven competency grades and pay alignment, piloted in 5 stores, supporting 192 stores and counters and 400+ learners.`,
   pr2t:`Bose Greater China Training Strategy`, pr2d:`Led Greater China NPL and training strategy: cross-market collaboration, talent development and launch governance supporting 103% annual sales target attainment.`,
-  pr3t:`Samsung Master Trainer System & Retail LMS`, pr3d:`Built nationwide product certification and Samsung’s first retail e-learning system, planning training for 1,500+ people per launch.`,
-  pr4t:`Fossil PGP Leadership Succession`, pr4d:`Built the Potential Group Program to establish competency-based assessment and succession development for store leaders.`,
-  pr5cap:`store rollout in progress`, pr5t:`Dingju AIoT Energy Project`, pr5d:`12-store project with site surveys and data collection complete; installation and go-live expected January 2027, alongside three AI-assisted products.`,
-  pr6t:`AI Learning Tools & Human–Agent Collaboration`, pr6d:`Rapidly building learning tools and knowledge bases with vibe coding and AI agents, turning ideas into interactive products.`,
+  pr3t:`Samsung Master Trainer | Nationwide Retail Certification`, pr3d:`Built nationwide product certification and Samsung’s first retail e-learning system, planning training for 1,500+ people per launch.`,
+  pr4t:`Fossil PGP | Retail Leadership Succession`, pr4d:`Built the Potential Group Program to establish competency-based assessment and succession development for store leaders.`,
+  pr5cap:`store rollout in progress`, pr5t:`AIoT-Driven Energy Operations & ESG Strategy`, pr5d:`12-store project with site surveys and data collection complete; installation and go-live expected January 2027, alongside three AI-assisted products.`,
+  pr6t:`GCP Helper | AI Cloud Learning Assistant`, pr6d:`Rapidly building learning tools and knowledge bases with vibe coding and AI agents, turning ideas into interactive products.`,
   skills_h:`Core Competencies`,
   s1t:`Training Systems & Talent Development`, s1d:`From needs insight, seed trainer and certification systems to succession pipelines and learning-impact tracking — talent systems that scale.`,
   s2t:`Retail Operations & Sales Enablement`, s2d:`Store SOPs, organization and incentive design, product-launch GTM and sales training linked directly to store KPIs and revenue.`,
@@ -256,10 +256,10 @@ var I18N = {
   qn_home:`Home`, qn_projects:`Projects`,
   qp_title:`All Projects`, qp_note:`11 projects · all integrated, tap any to open`,
   qp_sample_tag:`Project page · tap to enter`, qp_pending:`Project page · tap to enter`,
-  qp_org:`Triumph | Retail Organization & Talent System Redesign`, qp_apac:`APAC Leadership Development`, qp_npl:`Bose Greater China Training Strategy`,
-  qp_sss:`Samsung Master Trainer System`, qp_fossil:`Fossil Multi-Brand Training`, qp_pgp:`Fossil PGP Potential Group Program`,
-   qp_ems:`Retail Energy Management (EMS)`, qp_gcp:`GCP Learning Tools`,
-  qp_galaxy:`Learn with Galaxy`, qp_foundation:`Fossil Foundation`, qp_resume:`Vibe Coding Portfolio Workshop`,
+  qp_org:`Triumph | Retail Organization & Talent System Redesign`, qp_apac:`Bose | APAC Leadership Development`, qp_npl:`Bose Greater China Training Strategy`,
+  qp_sss:`Samsung Master Trainer | Nationwide Retail Certification`, qp_fossil:`Fossil | Wearables Market Entry`, qp_pgp:`Fossil PGP | Retail Leadership Succession`,
+   qp_ems:`AIoT-Driven Energy Operations & ESG Strategy`, qp_gcp:`GCP Helper | AI Cloud Learning Assistant`,
+  qp_galaxy:`Samsung Academy | Consumer Education`, qp_foundation:`Fossil Foundation | Social Impact & Employee Relations`, qp_resume:`Vibe Coding | Personal Portfolio Workshop`,
   pj_title:`Triumph | Retail Organization & Talent System Redesign`,
   pj_lede:`Align job grades with competencies and pay with responsibilities to identify talent and build a succession pipeline.`,
   pj_related_btn:`Related Projects`, pj_related_h:`Related Projects`,
@@ -331,7 +331,7 @@ var I18N = {
   foot_built:`This website was built through AI human–machine collaboration.`
 },
 "zh-CN": {
-  c_apac_leadershipt:`亚太区领导力发展计划`, c_apac_leadershipd:`在多元中建立共识，在复杂中稳定前行`, c_fossil_qt:`FOSSIL Group`, c_fossil_qd:`台湾市场进入策略`, c_foundationt:`AI 时代的文化韧性 (Cultural Resilience)`, c_foundationd:`强化组织韧性 (Resilience) 与 AI 无法取代的人类核心优势`, c_learn_with_galaxyt:`三星学园：消费者体验`, c_learn_with_galaxyd:`全方位玩转 Galaxy 系列`, c_resume_creationt:`Vibe Coding｜个人作品集实作教学`, c_resume_creationd:`教导职场新人运用 AI 建立个人网站，展现自我、研究主题与实作能力。`,
+  c_apac_leadershipt:`Bose｜亚太区领导力发展`, c_apac_leadershipd:`在多元中建立共识，在复杂中稳定前行`, c_fossil_qt:`Fossil｜智能穿戴市场导入`, c_fossil_qd:`台湾市场进入策略`, c_foundationt:`Fossil Foundation｜公益与员工关系维护`, c_foundationd:`强化组织韧性 (Resilience) 与 AI 无法取代的人类核心优势`, c_learn_with_galaxyt:`Samsung｜三星学园`, c_learn_with_galaxyd:`全方位玩转 Galaxy 系列`, c_resume_creationt:`Vibe Coding｜个人作品集实作教学`, c_resume_creationd:`教导职场新人运用 AI 建立个人网站，展现自我、研究主题与实作能力。`,
   nav_about:`关于`, nav_exp:`经历`, nav_port:`作品集`, nav_skills:`技能`, nav_contact:`联系我`,
   badge:`开放合作及咨询`,
   hero_title:`把前线能力，<br />做成<span class="hl">可复制的系统</span>。`,
@@ -385,10 +385,10 @@ var I18N = {
   port_h:`精选项目与作品`, f_all:`全部`, detail_btn:`查看详情`,
   pr1cap:`间门市`, pr1t:`Triumph｜零售组织与人才制度重塑`, pr1d:`设计七级职级、能力标准与薪酬连动，5 家门店完成试评，支持 192 家门店及柜点与 400+ 学员。`,
   pr2t:`Bose 大中华区培训战略`, pr2d:`统筹大中华区 NPL 与培训战略：跨市场协作、人才培育与上市治理，支持年度业绩目标达成 103%。`,
-  pr3t:`Samsung Master Trainer 制度与零售 LMS`, pr3d:`从零建立全台渠道产品认证及三星首个零售 E-learning，每次新品规划 1,500 人以上培训。`,
-  pr4t:`Fossil PGP 潜力人才与接班计划`, pr4d:`建立 Potential Group Program，通过人才评估与培养，为店长及副店长建立接班标准。`,
-  pr5cap:`店导入进行中`, pr5t:`鼎洰 AIoT 能源项目`, pr5d:`12 店项目完成现场勘查与数据搜集，安装与上线预计 2027 年 1 月；同步推进三项 AI 辅助产品。`,
-  pr6t:`AI 学习工具与人机协作实作`, pr6d:`以 Vibe Coding 与 AI 代理人快速构建学习工具与知识库，让创意即时转化为互动产品。`,
+  pr3t:`Samsung Master Trainer｜全台渠道认证制度`, pr3d:`从零建立全台渠道产品认证及三星首个零售 E-learning，每次新品规划 1,500 人以上培训。`,
+  pr4t:`Fossil PGP｜零售接班人才发展`, pr4d:`建立 Potential Group Program，通过人才评估与培养，为店长及副店长建立接班标准。`,
+  pr5cap:`店导入进行中`, pr5t:`AIoT 驱动的能源营运与 ESG 策略`, pr5d:`12 店项目完成现场勘查与数据搜集，安装与上线预计 2027 年 1 月；同步推进三项 AI 辅助产品。`,
+  pr6t:`GCP Helper｜AI 云端学习助手`, pr6d:`以 Vibe Coding 与 AI 代理人快速构建学习工具与知识库，让创意即时转化为互动产品。`,
   skills_h:`核心职能`,
   s1t:`培训体系与人才发展`, s1d:`从需求洞察、种子讲师与认证制度，到接班梯队与学习成效追踪，建置可规模化的人才系统。`,
   s2t:`零售营运与销售赋能`, s2d:`门市 SOP、组织与激励制度、新品上市 GTM 与销售训练，让培训直接连结门市 KPI 与营收。`,
@@ -420,10 +420,10 @@ var I18N = {
   qn_home:`首页`, qn_projects:`项目`,
   qp_title:`全部项目`, qp_note:`11 个项目 · 全部已整合，点哪个跳哪个`,
   qp_sample_tag:`项目页 · 点我进入`, qp_pending:`專案頁 · 點我進入`,
-  qp_org:`Triumph｜零售组织与人才制度重塑`, qp_apac:`APAC 领导力发展`, qp_npl:`Bose 大中华区培训战略`,
-  qp_sss:`Samsung Master Trainer 制度`, qp_fossil:`Fossil 多品牌训练`, qp_pgp:`Fossil PGP 潜力人才计划`,
-   qp_ems:`零售能源管理 EMS`, qp_gcp:`GCP 学习工具`,
-  qp_galaxy:`Learn with Galaxy 学习计划`, qp_foundation:`Fossil 基金会`, qp_resume:`Vibe Coding 作品集教学`,
+  qp_org:`Triumph｜零售组织与人才制度重塑`, qp_apac:`Bose｜亚太区领导力发展`, qp_npl:`Bose 大中华区培训战略`,
+  qp_sss:`Samsung Master Trainer｜全台渠道认证制度`, qp_fossil:`Fossil｜智能穿戴市场导入`, qp_pgp:`Fossil PGP｜零售接班人才发展`,
+   qp_ems:`AIoT 驱动的能源营运与 ESG 策略`, qp_gcp:`GCP Helper｜AI 云端学习助手`,
+  qp_galaxy:`Samsung｜三星学园`, qp_foundation:`Fossil Foundation｜公益与员工关系维护`, qp_resume:`Vibe Coding｜个人作品集实作教学`,
   pj_title:`Triumph｜零售组织与人才制度重塑`,
   pj_lede:`让职级反映能力、让薪酬对应责任，建立可辨识人才与培养接班主管的零售组织。`,
   pj_related_btn:`看相关项目`, pj_related_h:`相关项目`,
@@ -2007,7 +2007,8 @@ function renderGeneric(p){
   var all = [{id:"triumph", title:{zh:"Triumph｜零售組織與人才制度重塑",en:"Triumph | Retail Organization & Talent System Redesign",cn:"Triumph｜零售组织与人才制度重塑"}, badge:"Org Transformation"},
              {id:"bose", title:{zh:"Bose 大中華區培訓戰略",en:"Bose Greater China Training Strategy",cn:"Bose 大中华区培训战略"}, badge:"GC Strategy"}]
     .concat(PROJECT_DATA);
-  all.filter(function(x){ return x.id !== p.id; }).slice(0, 3).forEach(function(x){
+  var PROJECT_CATEGORY = {triumph:"hr",bose:"hr",sss_master_trainer:"hr",pgp_retail:"hr",apac_leadership:"hr",foundation:"hr",learn_with_galaxy:"hr",ems_retail:"pm",fossil_q:"pm",gcp_learner:"ai",resume_creation:"ai"};
+  all.filter(function(x){ return x.id !== p.id && PROJECT_CATEGORY[x.id] === PROJECT_CATEGORY[p.id]; }).slice(0, 3).forEach(function(x){
     var b = document.createElement("button");
     b.type = "button";
     b.innerHTML = genEsc(genLoc(x.title)) + "<span>" + genEsc(genLoc(x.badge)) + "</span>";
