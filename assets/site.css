@@ -1262,3 +1262,76 @@
   .facts-strip dl{grid-template-columns:repeat(2,minmax(0,1fr))}
   .gen-sec{padding:1.25rem 1.1rem}
 }
+
+/* ===== Consistency pass 2026-12-29 (Bose page as the spec, layout only) =====
+   Same rail width, hero stat rules, facts strip, chapter rhythm and
+   editorial rows on all 12 project pages; no copy added. */
+.project-layout{grid-template-columns:minmax(0,1fr) 15rem;gap:2.6rem}
+.project-main section.block{padding-top:clamp(2.6rem,6vw,4.2rem)}
+.project-main .sec-head{margin-bottom:1.5rem}
+.project-main .sec-head h2{font-size:clamp(1.55rem,3vw,2.1rem)}
+/* hero metrics: gold rule over each figure; 3-stat pages fill the row */
+.proj-stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-top:2rem}
+.proj-stats:has(>.stat:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}
+.proj-stats .stat{border-top:2px solid #c9a24b;padding-top:.9rem;min-width:0}
+.proj-stats .stat b{overflow-wrap:break-word}
+.proj-stats .stat>span{overflow-wrap:break-word}
+/* facts strip: 3- or 4-field pages fill the strip evenly */
+.facts-strip dl{grid-template-columns:repeat(auto-fit,minmax(10.5rem,1fr))}
+/* Triumph approach steps: editorial columns like the Bose NPL path */
+#project-view .steps{gap:clamp(1.4rem,3vw,2.4rem)}
+#project-view .step{background:transparent;border:0;border-top:2px solid var(--gold);
+  border-radius:0;box-shadow:none;padding:1.15rem .15rem 0}
+/* generic chapters: title-left / explanation-right editorial rows */
+.gen-overview{color:var(--ink);font-size:1.04rem;max-width:46rem}
+.gen-sec{display:grid;grid-template-columns:minmax(11rem,14rem) minmax(0,1fr);
+  column-gap:2.6rem;background:transparent;border:0;border-top:1px solid var(--line);
+  border-radius:0;box-shadow:none;padding:1.9rem 0 2rem;margin-top:0;scroll-margin-top:5.6rem}
+.gen-sec:first-child{border-top:2px solid var(--gold);margin-top:2.2rem}
+.gen-sec .k{display:block;font-family:var(--display);letter-spacing:.14em;
+  font-size:.78rem;color:var(--amber);text-transform:uppercase;margin-bottom:.55rem}
+.gen-sec h3{margin:0;font-size:1.22rem;line-height:1.55;overflow-wrap:break-word}
+.gen-sec p{color:var(--ink);font-size:1.02rem;line-height:1.95;max-width:42rem;overflow-wrap:break-word}
+#gen-simulator{scroll-margin-top:5.6rem}
+.gen-sim{border-radius:2rem;padding:3rem 3rem 3.2rem;margin-top:0}
+.gen-sim h3{font-size:clamp(1.5rem,3vw,2.1rem)}
+/* related projects: three editorial cards like Bose/Triumph */
+.gen-related{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.4rem,3vw,2.4rem)}
+.gen-related button{background:transparent;border:0;border-top:2px solid var(--gold);
+  border-radius:0;padding:1.15rem .15rem 0;font-size:1.05rem;line-height:1.55;min-height:0}
+.gen-related button:hover{color:var(--blue)}
+.gen-related button span{margin-top:.45rem}
+@media (max-width:68rem){
+  .project-layout{grid-template-columns:minmax(0,1fr) 13.5rem;gap:1.9rem}
+}
+@media (max-width:62rem){
+  .project-layout{grid-template-columns:minmax(0,1fr)}
+  .facts-strip dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .facts-strip dl>div:last-child:nth-child(odd){grid-column:span 2}
+  .gen-related{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:46rem){
+  .gen-sec{grid-template-columns:minmax(0,1fr);padding:1.6rem 0 1.7rem}
+  .gen-sec-head{margin-bottom:.6rem}
+  .gen-sim{border-radius:1.3rem;padding:2.1rem 1.2rem 2.3rem}
+  .gen-related{grid-template-columns:minmax(0,1fr);gap:1.4rem}
+}
+@media (max-width:38rem){
+  .proj-stats,.proj-stats:has(>.stat:nth-child(3):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proj-stats .stat:last-child:nth-child(odd){grid-column:span 2}
+}
+/* simulator grids shrink instead of overflowing on phones (EN / A+) */
+.ix-grid2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ix-grid3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ix-grid2>*,.ix-grid3>*,.ix-sub,.gen-sim,.sim{min-width:0}
+.ix-radar svg{max-width:100%}
+.ix-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ix-kpi{min-width:0}
+.ix-kpi b{overflow-wrap:anywhere}
+@media (max-width:62rem){
+  .ix-grid2{grid-template-columns:minmax(0,1fr)}
+  .ix-grid3,.ix-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:38rem){
+  .ix-grid3,.ix-kpis{grid-template-columns:minmax(0,1fr)}
+}

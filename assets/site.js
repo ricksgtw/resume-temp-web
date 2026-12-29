@@ -773,28 +773,30 @@ var RAIL_EXTRA = {
   contact: { zh: "聯絡我", en: "Contact Me", cn: "联系我" },
   approach: { zh: "做法", en: "Approach", cn: "做法" },
   model: { zh: "戰略模型", en: "Framework", cn: "战略模型" },
-  moreInfo: { zh: "專案資訊與策略洞察", en: "Project Info & Insight", cn: "项目信息与策略洞察" }
+  moreInfo: { zh: "專案資訊與策略洞察", en: "Project Info & Insight", cn: "项目信息与策略洞察" },
+  overview: { zh: "專案總覽", en: "Project Overview", cn: "项目总览" },
+  strategy: { zh: "戰略與執行", en: "Strategy & Execution", cn: "战略与执行" }
 };
 function railNavItems(id){
   var data = PROJECT_RAIL[id], l = genLang(), nav = (data[l] || data.zh).nav;
   function item(key, target){ return { label: nav[key] || genLoc(RAIL_EXTRA[key]) || key, target: target }; }
   function extra(key, target){ return { label: genLoc(RAIL_EXTRA[key]), target: target }; }
-  if(id === "triumph") return [item("overview","overview"), extra("approach","approach"),
+  if(id === "triumph") return [extra("overview","overview"), extra("approach","approach"),
     extra("model","model-triumph"), extra("simulator","simulator-triumph"),
-    extra("outcomes","outcomes"), extra("related","related-projects")];
-  if(id === "bose") return [item("overview","overview-bose"), extra("approach","approach-bose"),
+    extra("outcomes","outcomes"), { label: genLoc(RAIL_EXTRA.related), target: "related-projects", noNum: true }];
+  if(id === "bose") return [extra("overview","overview-bose"), extra("strategy","approach-bose"),
     item("details","portfolio-bose"), extra("flow","flow-bose"),
     extra("simulator","simulator-bose"), extra("outcomes","outcomes-bose"),
-    extra("related","related-projects-bose")];
+    { label: genLoc(RAIL_EXTRA.related), target: "related-projects-bose", noNum: true }];
   var p = null;
   PROJECT_DATA.forEach(function(x){ if(x.id === id) p = x; });
   if(!p) return [extra("related","gen-related-sec")];
-  var items = [item("overview","gen-overview-sec")];
+  var items = [extra("overview","gen-overview-sec")];
   (p.sections || []).forEach(function(sec, i){
     items.push({ label: genLoc(sec.heading), target: "gen-sec-" + i });
   });
   items.push(extra("simulator","gen-simulator"));
-  items.push(extra("related","gen-related-sec"));
+  items.push({ label: genLoc(RAIL_EXTRA.related), target: "gen-related-sec", noNum: true });
   return items;
 }
 function renderRail(id){
@@ -806,7 +808,7 @@ function renderRail(id){
       "<h3>" + ixEsc(genLoc(RAIL_EXTRA.navTitle)) + '</h3><div class="rail-nav">' +
       items.map(function(it, i){
         return '<a href="#' + it.target + '" data-rail-target="' + it.target + '"><span class="no">' +
-          (i + 1 < 10 ? "0" : "") + (i + 1) + "</span><span>" + ixEsc(it.label) + "</span></a>";
+          (it.noNum ? "—" : (i + 1 < 10 ? "0" : "") + (i + 1)) + "</span><span>" + ixEsc(it.label) + "</span></a>";
       }).join("") + "</div></nav>";
   aside.scrollTop = 0;
   updateRailActive();
@@ -1908,8 +1910,9 @@ function renderGeneric(p){
     return '<div class="stat"><b>' + genEsc(st.value) + "</b><span>" + genEsc(genLoc(st.label)) + "</span></div>";
   }).join("");
   document.getElementById("gen-sections").innerHTML = (p.sections || []).map(function(sec, i){
-    return '<div class="gen-sec" id="gen-sec-' + i + '"><span class="k">' +
-      (i + 2 < 10 ? "0" : "") + (i + 2) + " · Section</span><h3>" + genEsc(genLoc(sec.heading)) + "</h3><p>" +
+    return '<div class="gen-sec" id="gen-sec-' + i + '"><div class="gen-sec-head"><span class="k">' +
+      (i + 2 < 10 ? "0" : "") + (i + 2) + (sec.heading && sec.heading.en ? " · " + genEsc(sec.heading.en) : "") +
+      "</span><h3>" + genEsc(genLoc(sec.heading)) + '</h3></div><p>' +
       genEsc(genLoc(sec.body)) + "</p></div>";
   }).join("");
   var simNo = (p.sections || []).length + 2;
@@ -1918,10 +1921,10 @@ function renderGeneric(p){
   var pack = PROJECT_RAIL[p.id] ? (PROJECT_RAIL[p.id][genLang()] || PROJECT_RAIL[p.id].zh) : null;
   var sb = pack ? pack.sidebar : {};
   var factRows = [
-    [sb.role || "Role", sb.roleVal],
-    [sb.scale, sb.scaleVal],
-    [ixL("類別", "Category", "类别"), genLoc(p.badge) || p.category],
-    [sb.statusLabel, sb.statusVal]
+    ["Role", sb.roleVal],
+    ["Scope", sb.scaleVal],
+    ["Category", genLoc(p.badge) || p.category],
+    ["Status", sb.statusVal]
   ].filter(function(r){ return r[0] && r[1]; });
   document.getElementById("gen-facts").innerHTML =
     "<dl>" + factRows.map(function(r){
@@ -1948,7 +1951,7 @@ function renderGeneric(p){
   var all = [{id:"triumph", title:{zh:"Triumph 192 間門市組織與激勵重塑",en:"Triumph: Organization & Incentive Redesign for 192 Stores",cn:"Triumph 192 间门市组织与激励重塑"}, badge:"Org Transformation"},
              {id:"bose", title:{zh:"Bose 大中華區培訓戰略",en:"Bose Greater China Training Strategy",cn:"Bose 大中华区培训战略"}, badge:"GC Strategy"}]
     .concat(PROJECT_DATA);
-  all.filter(function(x){ return x.id !== p.id; }).slice(0, 4).forEach(function(x){
+  all.filter(function(x){ return x.id !== p.id; }).slice(0, 3).forEach(function(x){
     var b = document.createElement("button");
     b.type = "button";
     b.innerHTML = genEsc(genLoc(x.title)) + "<span>" + genEsc(genLoc(x.badge)) + "</span>";
