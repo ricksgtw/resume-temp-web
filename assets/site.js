@@ -924,8 +924,7 @@ function renderPgp(p){
     ixChips(sim.chart.series.map(function(s){ return genLoc(s.name) + " · " + s.match; }), st.series, "pgp:series") +
     radarBlock(labels, [{ name: genLoc(series.name), values: keys.map(function(k){ return series.data[k]; }),
       color: st.series ? "#e8b06a" : "#c9a3ad", fill: st.series ? "rgba(232,176,106,.28)" : "rgba(201,163,173,.22)" }]) + "</div>";
-  html += '<div class="ix-sub"><h4>' + ixEsc(genLoc(sim.title)) + '</h4><p class="ix-desc">' +
-    ixEsc(genLoc(sim.description)) + '</p><div class="ix-nums">' +
+  html += '<div class="ix-sub"><div class="ix-nums">' +
     sim.scenarios.map(function(_, i){
       return '<button type="button" class="' + (i === st.step ? "on" : (st.picked[i] != null ? "done" : "")) +
         '" data-ix="pgp:step" data-value="' + i + '" aria-label="' + (i + 1) + '">' + (i + 1) + "</button>";
@@ -999,8 +998,7 @@ function renderApac(p){
           "Diagnostic not completed yet. Finish the 6 questions below to see your leadership profile and alignment index.",
           "尚未完成自测。先完成下方 6 题诊断，这里会显示你的领导力画像与对齐指数。") :
       (APAC_ROLE_DESCS[genLang()] || APAC_ROLE_DESCS.zh)[st.role]) + "</p></div></div>";
-  html += '<div class="ix-sub"><h4>' + ixEsc(genLoc(sim.title)) + '</h4><p class="ix-desc">' +
-    ixEsc(genLoc(sim.description)) + "</p>";
+  html += '<div class="ix-sub">';
   if(!st.started && !st.done){
     html += '<button type="button" class="ix-chip on" data-ix="apac:start">' +
       ixL("開始自測", "Start Diagnostic", "开始自测") + "</button>";
@@ -1582,8 +1580,7 @@ function renderSss(p){
       return '<div class="ix-card ix-course"><p style="color:#fff6f0;font-weight:700">' + ixEsc(c.name) +
         '</p><div class="ix-tags"><span>' + ixEsc(c.type) + "</span><span>" + ixEsc(c.tag) + "</span></div></div>";
     }).join("") + "</div></div></div>";
-  html += '<div class="ix-sub"><h4>' + ixEsc(genLoc(sim.title)) + '</h4><p class="ix-desc">' +
-    ixEsc(genLoc(sim.description)) + "</p>";
+  html += '<div class="ix-sub">';
   if(st.game === "intro"){
     html += '<button type="button" class="ix-chip on" data-ix="sss:start">' +
       ixL("開始挑戰", "Start Challenge", "开始挑战") + "</button>";
@@ -1955,7 +1952,7 @@ function renderGeneric(p){
     document.getElementById("gen-sections").innerHTML =
       '<section class="block gen-strategy" id="gen-sss-strategy"><div class="sec-head"><span class="k">02 · Strategy &amp; Execution</span><h2>'+ixEsc(ixL("戰略與執行","Strategy & Execution","战略与执行"))+'</h2></div>'+
       story.strategy.map(function(sec,i){ return '<div class="gen-sec" id="gen-sec-'+i+'"><div class="gen-sec-head"><span class="k">0'+(i+1)+'</span><h3>'+genEsc(genLoc(sec.heading))+'</h3></div><p>'+genEsc(genLoc(sec.body))+'</p></div>'; }).join("")+
-      '</section><section class="block" id="gen-sss-flow"><div class="sec-head"><span class="k">03 · '+ixEsc(story.flowTitle ? story.flowTitle.en : "Certification Process")+'</span><h2>'+ixEsc(story.flowTitle ? genLoc(story.flowTitle) : ixL("認證流程","Certification Process","认证流程"))+'</h2></div>'+(function(){ var f = parseArrowFlow(genLoc(story.flow)); return f ? uflowHTML(f.steps, p.id === "apac_leadership") + (f.note ? '<p class="uflow-note">' + genEsc(f.note) + "</p>" : "") : '<p class="gen-overview">' + genEsc(genLoc(story.flow)) + "</p>"; })()+'</section>';
+      '</section><section class="block" id="gen-sss-flow"><div class="sec-head"><span class="k">03 · '+ixEsc(story.flowTitle ? story.flowTitle.en : "Certification Process")+'</span><h2>'+ixEsc(story.flowTitle ? genLoc(story.flowTitle) : ixL("認證流程","Certification Process","认证流程"))+'</h2></div>'+(function(){ var f = parseArrowFlow(genLoc(story.flow)); return f ? uflowHTML(f.steps, p.id === "apac_leadership" || p.id === "foundation") + (f.note ? '<p class="uflow-note">' + genEsc(f.note) + "</p>" : "") : '<p class="gen-overview">' + genEsc(genLoc(story.flow)) + "</p>"; })()+'</section>';
     document.getElementById("gen-simulator").insertAdjacentHTML("afterend", '<section class="block" id="gen-sss-outcomes"><div class="sec-head"><span class="k">05 · Outcomes</span><h2>'+ixEsc(ixL("成果","Outcomes","成果"))+'</h2></div><div class="outcomes gen-outcomes" style="--n:' + story.outcomes.length + '">'+
       story.outcomes.map(function(o){return '<div class="outcome"><h3>'+genEsc(genLoc(o.heading))+'</h3><span>'+genEsc(genLoc(o.body))+'</span></div>';}).join("")+'</div></section>');
     simNo = 4;
@@ -1976,7 +1973,7 @@ function renderGeneric(p){
       return "<div><dt>" + ixEsc(r[0]) + "</dt><dd>" + ixEsc(r[1]) + "</dd></div>";
     }).join("") + "</dl>" +
     (sb.brandDesc ? '<p class="facts-comp"><span>' + ixEsc(sb.brand || ixL("核心能力", "Key Competencies", "核心能力")) +
-      "</span>" + ((p.id === "sss_master_trainer" || p.id === "pgp_retail" || p.id === "apac_leadership" || p.id === "fossil_q" || p.id === "foundation" || p.id === "gcp_learner" || p.id === "resume_creation") && sb.coreTags ? '<b style="display:flex;flex-wrap:wrap;column-gap:.85rem;row-gap:.35rem;font-weight:700">' + sb.coreTags.map(function(t){return '<span style="font-family:inherit;letter-spacing:normal;font-size:inherit;color:var(--gold);text-transform:none;white-space:nowrap">#'+ixEsc(t)+'</span>';}).join("") + '</b>' : "<b>" + ixEsc(sb.brandDesc) + "</b>") + "</p>" : "");
+      "</span>" + ((p.id === "sss_master_trainer" || p.id === "pgp_retail" || p.id === "apac_leadership" || p.id === "fossil_q" || p.id === "foundation" || p.id === "gcp_learner" || p.id === "resume_creation") && sb.coreTags ? '<b style="display:flex;flex-wrap:wrap;column-gap:.85rem;row-gap:.35rem;font-weight:700">' + sb.coreTags.map(function(t){return '<span style="font-family:inherit;letter-spacing:normal;font-size:inherit;color:var(--gold);text-transform:none">#'+ixEsc(t)+'</span>';}).join("") + '</b>' : "<b>" + ixEsc(sb.brandDesc) + "</b>") + "</p>" : "");
   var sim = p.interactive || {};
   if(p.id === "ems_retail"){
     var emsT = EMS_LABELS[genLang()] || EMS_LABELS.zh;
@@ -1991,11 +1988,7 @@ function renderGeneric(p){
   if(oldSimHead) oldSimHead.remove();
   var simK = document.getElementById("gen-sim-k"), simH = document.getElementById("gen-sim-title");
   simK.style.display = ""; simH.style.display = "";
-  if(p.id === "sss_master_trainer" || p.id === "pgp_retail" || p.id === "apac_leadership" || p.id === "fossil_q" || p.id === "foundation" || p.id === "gcp_learner" || p.id === "resume_creation"){
-    var simCard = document.getElementById("gen-sim-body").closest(".gen-sim");
-    simCard.insertAdjacentHTML("beforebegin", '<div class="sec-head" id="gen-sss-sim-head"><span class="k">04 · Interactive Simulator</span><h2>'+genEsc(genLoc(sim.title))+'</h2></div>');
-    simK.style.display = "none"; simH.style.display = "none";
-  }
+  /* reuse original sec-head */
   moveSimIntro("gen-simulator");
   document.getElementById("gen-sim-body").innerHTML = renderProjectInteractive(p);
   if(p.id === "learn_with_galaxy") initGalaxyCanvas();
@@ -2690,9 +2683,9 @@ renderBose();
 function moveSimIntro(secId){
   var sec = document.getElementById(secId); if(!sec) return;
   var intro = sec.querySelector(".sec-intro"), panel = sec.querySelector(".sim, .gen-sim");
-  if(intro && panel && intro.parentNode !== panel){
-    intro.classList.add("sim-intro");
-    panel.insertBefore(intro, panel.firstChild);
+  if(intro && panel){
+    intro.classList.remove("sim-intro");
+    panel.parentNode.insertBefore(intro, panel);
   }
 }
 moveSimIntro("simulator-triumph");
