@@ -4,7 +4,7 @@ var PROJECT_FILES={"triumph":"project_org_retail.html","bose":"project_npl_sound
 var I18N = {
 "zh-TW": {
   c_apac_leadershipt:`Bose｜亞太區領導力發展`, c_apac_leadershipd:`在多元中建立共識，在複雜中穩定前行`, c_fossil_qt:`Fossil｜智慧穿戴市場導入`, c_fossil_qd:`台灣市場進入策略`, c_foundationt:`Fossil Foundation｜公益與員工關係維護`, c_foundationd:`強化組織韌性 (Resilience) 與 AI 無法取代的人類核心優勢`, c_learn_with_galaxyt:`Samsung｜三星學園`, c_learn_with_galaxyd:`全方位玩轉 Galaxy 系列`, c_resume_creationt:`Vibe Coding｜個人作品集實作教學`, c_resume_creationd:`教導職場新鮮人運用 AI 建立個人網站，展現自我、研究主題與實作能力。`,
-  nav_about:`關於`, nav_exp:`經歷`, nav_port:`作品集`, nav_skills:`技能`, nav_contact:`聯絡我`,
+  c_esp32_panelt:`ESP32-S3｜智慧控制面板產品開發`, c_esp32_paneld:`運用 AI 開發智慧控制面板，同一平台適應門市、家庭與照護場域，並成功商業化。`,   nav_about:`關於`, nav_exp:`經歷`, nav_port:`作品集`, nav_skills:`技能`, nav_contact:`聯絡我`,
   badge:`開放合作及諮詢`,
   hero_title:`把前線能力，<br />做成<span class="hl">可複製的系統</span>。`,
   hero_role:`Sr. Training Manager｜零售營運與銷售賦能｜人才發展`,
@@ -90,12 +90,12 @@ var I18N = {
   n15:`專案頁樣本完成一頁：Triumph｜零售組織與人才制度重塑，套主頁同模板（同頂部 nav＋回首頁、較矮的酒紅 Hero＋數據條、總覽、主體模型互動、相關專案、Let's Connect 深酒紅頁尾）；主頁與專案頁底部都有同主題快速導覽，連到主頁各區塊，點「專案」展開 12 個專案清單，全部可點進各自的專案頁。`,
   back_home:`回首頁`, sample_btn:`查看專案頁樣本`,
   qn_home:`首頁`, qn_projects:`專案`,
-  qp_title:`全部專案`, qp_note:`11 個專案 · 全部已整合，點哪個跳哪個`,
+  qp_title:`全部專案`, qp_note:`12 個專案 · 全部已整合，點哪個跳哪個`,
   qp_sample_tag:`專案頁 · 點我進入`, qp_pending:`專案頁 · 點我進入`,
   qp_org:`Triumph｜零售組織與人才制度重塑`, qp_apac:`Bose｜亞太區領導力發展`, qp_npl:`Bose 大中華區培訓戰略`,
   qp_sss:`Samsung Master Trainer｜全台通路認證制度`, qp_fossil:`Fossil｜智慧穿戴市場導入`, qp_pgp:`Fossil PGP｜零售接班人才發展`,
    qp_ems:`AIoT 驅動的能源營運與 ESG 策略`, qp_gcp:`GCP Helper｜AI 雲端學習助理`,
-  qp_galaxy:`Samsung｜三星學園`, qp_foundation:`Fossil Foundation｜公益與員工關係維護`, qp_resume:`Vibe Coding｜個人作品集實作教學`,
+  qp_galaxy:`Samsung｜三星學園`, qp_foundation:`Fossil Foundation｜公益與員工關係維護`, qp_resume:`Vibe Coding｜個人作品集實作教學`, qp_esp32:`ESP32-S3｜智慧控制面板產品開發`,
   pj_title:`Triumph｜零售組織與人才制度重塑`,
   pj_lede:`讓職級反映能力、讓薪酬對應責任，建立可辨識人才與培養接班主管的零售組織。`,
   pj_related_btn:`看相關專案`, pj_related_h:`相關專案`,
@@ -168,7 +168,7 @@ var I18N = {
 },
 "en": {
   c_apac_leadershipt:`Bose | APAC Leadership Development`, c_apac_leadershipd:`Build Consensus in Diversity, Lead Steadily in Complexity`, c_fossil_qt:`Fossil | Wearables Market Entry`, c_fossil_qd:`Taiwan Market Entry`, c_foundationt:`Fossil Foundation | Social Impact & Employee Relations`, c_foundationd:`Driving Social Impact through DEI`, c_learn_with_galaxyt:`Samsung Academy | Consumer Education`, c_learn_with_galaxyd:`Mastering the Galaxy Series`, c_resume_creationt:`Vibe Coding | Personal Portfolio Workshop`, c_resume_creationd:`Teach new graduates to build a personal website with AI, showcasing their identity, research topics and practical skills.`,
-  nav_about:`About`, nav_exp:`Experience`, nav_port:`Portfolio`, nav_skills:`Skills`, nav_contact:`Contact`,
+  c_esp32_panelt:`ESP32-S3 | Smart Control Panel Product Development`, c_esp32_paneld:`AI-assisted smart control panel development — one platform adapted to retail, home and care settings, successfully commercialized.`,   nav_about:`About`, nav_exp:`Experience`, nav_port:`Portfolio`, nav_skills:`Skills`, nav_contact:`Contact`,
   badge:`Open to collaboration & consulting`,
   hero_title:`Turning frontline capability into <span class="hl">systems that scale</span>.`,
   hero_role:`Sr. Training Manager | Retail Operations & Sales Enablement | Talent Development`,
@@ -254,12 +254,12 @@ var I18N = {
   n15:`One project sample page is done: Triumph organization & incentive redesign for 192 stores, on the same template as home (same top nav plus a back-home button, shorter burgundy hero with stats bar, overview, interactive model, related projects, dark burgundy Let's Connect footer). Both home and project pages now carry the same themed bottom quick nav linking to every home section; the Projects button opens the full list of 12 projects (sample enterable, the rest pending template rollout; PGP is now included in the list). Once approved, the remaining 11 pages follow this template.`,
   back_home:`Back to Home`, sample_btn:`View Project Sample`,
   qn_home:`Home`, qn_projects:`Projects`,
-  qp_title:`All Projects`, qp_note:`11 projects · all integrated, tap any to open`,
+  qp_title:`All Projects`, qp_note:`12 projects · all integrated, tap any to open`,
   qp_sample_tag:`Project page · tap to enter`, qp_pending:`Project page · tap to enter`,
   qp_org:`Triumph | Retail Organization & Talent System Redesign`, qp_apac:`Bose | APAC Leadership Development`, qp_npl:`Bose Greater China Training Strategy`,
   qp_sss:`Samsung Master Trainer | Nationwide Retail Certification`, qp_fossil:`Fossil | Wearables Market Entry`, qp_pgp:`Fossil PGP | Retail Leadership Succession`,
    qp_ems:`AIoT-Driven Energy Operations & ESG Strategy`, qp_gcp:`GCP Helper | AI Cloud Learning Assistant`,
-  qp_galaxy:`Samsung Academy | Consumer Education`, qp_foundation:`Fossil Foundation | Social Impact & Employee Relations`, qp_resume:`Vibe Coding | Personal Portfolio Workshop`,
+  qp_galaxy:`Samsung Academy | Consumer Education`, qp_foundation:`Fossil Foundation | Social Impact & Employee Relations`, qp_resume:`Vibe Coding | Personal Portfolio Workshop`, qp_esp32:`ESP32-S3 | Smart Control Panel Product Development`,
   pj_title:`Triumph | Retail Organization & Talent System Redesign`,
   pj_lede:`Align job grades with competencies and pay with responsibilities to identify talent and build a succession pipeline.`,
   pj_related_btn:`Related Projects`, pj_related_h:`Related Projects`,
@@ -332,7 +332,7 @@ var I18N = {
 },
 "zh-CN": {
   c_apac_leadershipt:`Bose｜亚太区领导力发展`, c_apac_leadershipd:`在多元中建立共识，在复杂中稳定前行`, c_fossil_qt:`Fossil｜智能穿戴市场导入`, c_fossil_qd:`台湾市场进入策略`, c_foundationt:`Fossil Foundation｜公益与员工关系维护`, c_foundationd:`强化组织韧性 (Resilience) 与 AI 无法取代的人类核心优势`, c_learn_with_galaxyt:`Samsung｜三星学园`, c_learn_with_galaxyd:`全方位玩转 Galaxy 系列`, c_resume_creationt:`Vibe Coding｜个人作品集实作教学`, c_resume_creationd:`教导职场新人运用 AI 建立个人网站，展现自我、研究主题与实作能力。`,
-  nav_about:`关于`, nav_exp:`经历`, nav_port:`作品集`, nav_skills:`技能`, nav_contact:`联系我`,
+  c_esp32_panelt:`ESP32-S3｜智能控制面板产品开发`, c_esp32_paneld:`运用 AI 开发智能控制面板，同一平台适应门市、家庭与照护场域，并成功商业化。`,   nav_about:`关于`, nav_exp:`经历`, nav_port:`作品集`, nav_skills:`技能`, nav_contact:`联系我`,
   badge:`开放合作及咨询`,
   hero_title:`把前线能力，<br />做成<span class="hl">可复制的系统</span>。`,
   hero_role:`Sr. Training Manager｜零售营运与销售赋能｜人才发展`,
@@ -418,12 +418,12 @@ var I18N = {
   n15:`项目页样本完成一页：Triumph｜零售组织与人才制度重塑，套主页同模板（同顶部 nav＋回首页、较矮的酒红 Hero＋数据条、总览、主体模型互动、相关项目、Let's Connect 深酒红页尾）；主页与项目页底部都有同主题快速导航，连到主页各区块，点「项目」展开 12 个项目清单（样本可进，其余 10 页也已整合；PGP 已补进清单）。定版后依此模板套其余 11 页。`,
   back_home:`回首页`, sample_btn:`查看项目页样本`,
   qn_home:`首页`, qn_projects:`项目`,
-  qp_title:`全部项目`, qp_note:`11 个项目 · 全部已整合，点哪个跳哪个`,
+  qp_title:`全部项目`, qp_note:`12 个项目 · 全部已整合，点哪个跳哪个`,
   qp_sample_tag:`项目页 · 点我进入`, qp_pending:`專案頁 · 點我進入`,
   qp_org:`Triumph｜零售组织与人才制度重塑`, qp_apac:`Bose｜亚太区领导力发展`, qp_npl:`Bose 大中华区培训战略`,
   qp_sss:`Samsung Master Trainer｜全台渠道认证制度`, qp_fossil:`Fossil｜智能穿戴市场导入`, qp_pgp:`Fossil PGP｜零售接班人才发展`,
    qp_ems:`AIoT 驱动的能源营运与 ESG 策略`, qp_gcp:`GCP Helper｜AI 云端学习助手`,
-  qp_galaxy:`Samsung｜三星学园`, qp_foundation:`Fossil Foundation｜公益与员工关系维护`, qp_resume:`Vibe Coding｜个人作品集实作教学`,
+  qp_galaxy:`Samsung｜三星学园`, qp_foundation:`Fossil Foundation｜公益与员工关系维护`, qp_resume:`Vibe Coding｜个人作品集实作教学`, qp_esp32:`ESP32-S3｜智能控制面板产品开发`,
   pj_title:`Triumph｜零售组织与人才制度重塑`,
   pj_lede:`让职级反映能力、让薪酬对应责任，建立可辨识人才与培养接班主管的零售组织。`,
   pj_related_btn:`看相关项目`, pj_related_h:`相关项目`,
@@ -604,7 +604,7 @@ document.querySelectorAll("[data-filter]").forEach(function(b){
     document.querySelectorAll("[data-filter]").forEach(function(x){ x.classList.toggle("on", x === b); });
     var f = b.getAttribute("data-filter");
     document.querySelectorAll("#portfolio-grid .card").forEach(function(card){
-      card.hidden = !(f === "all" || card.getAttribute("data-cat") === f);
+      card.hidden = !(f === "all" || (card.getAttribute("data-cat") || "").split(/\s+/).indexOf(f) >= 0);
     });
   });
 });
@@ -2047,8 +2047,8 @@ function renderGeneric(p){
   var all = [{id:"triumph", title:{zh:"Triumph｜零售組織與人才制度重塑",en:"Triumph | Retail Organization & Talent System Redesign",cn:"Triumph｜零售组织与人才制度重塑"}, badge:"Org Transformation"},
              {id:"bose", title:{zh:"Bose 大中華區培訓戰略",en:"Bose Greater China Training Strategy",cn:"Bose 大中华区培训战略"}, badge:"GC Strategy"}]
     .concat(PROJECT_DATA);
-  var PROJECT_CATEGORY = {triumph:"hr",bose:"hr",sss_master_trainer:"hr",pgp_retail:"hr",apac_leadership:"hr",foundation:"hr",learn_with_galaxy:"hr",ems_retail:"pm",fossil_q:"pm",gcp_learner:"ai",resume_creation:"ai"};
-  all.filter(function(x){ return x.id !== p.id && PROJECT_CATEGORY[x.id] === PROJECT_CATEGORY[p.id]; }).slice(0, 3).forEach(function(x){
+  var PROJECT_CATEGORY = {triumph:"hr",bose:"hr",sss_master_trainer:"hr",pgp_retail:"hr",apac_leadership:"hr",foundation:"hr",learn_with_galaxy:"hr",ems_retail:"pm",fossil_q:"pm",gcp_learner:"ai",resume_creation:"ai",esp32_panel:["pm","ai"]};
+  all.filter(function(x){ if(x.id === p.id) return false; var a = [].concat(PROJECT_CATEGORY[x.id] || []), b = [].concat(PROJECT_CATEGORY[p.id] || []); return a.some(function(c){ return b.indexOf(c) >= 0; }); }).slice(0, 3).forEach(function(x){
     var b = document.createElement("button");
     b.type = "button";
     b.innerHTML = genEsc(genLoc(x.title)) + "<span>" + genEsc(genLoc(x.badge)) + "</span>";
