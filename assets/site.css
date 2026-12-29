@@ -1129,3 +1129,14 @@
 @media (max-width:62rem){
   #advantages-bose .adv-grid{grid-template-columns:minmax(0,1fr)}
 }
+
+/* Bose 3 fixes 20261229 */
+.framework-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.framework-grid .model-panel{margin-top:0;border:1px solid rgba(232,176,106,.35);border-radius:1.1rem;padding:1.4rem;background:rgba(255,255,255,.04)}
+#flow-bose .flow5{position:relative;align-items:stretch}
+#flow-bose .flow5 .step{position:relative}
+#flow-bose .flow5 .step:not(:last-child)::after{content:"→";position:absolute;right:-1.05rem;top:2.2rem;z-index:2;color:var(--gold,#e8b06a);font-weight:900;font-size:1.3rem}
+#flow-bose .flow5 .step:last-child{border-color:rgba(232,176,106,.8)}
+@media(max-width:70rem){.framework-grid{grid-template-columns:1fr}
+#flow-bose .flow5{grid-template-columns:1fr;gap:1.6rem;padding-left:1.2rem;border-left:2px solid rgba(232,176,106,.45)}
+#flow-bose .flow5 .step:not(:last-child)::after{content:"↓";right:auto;left:1.4rem;top:auto;bottom:-1.55rem}}
