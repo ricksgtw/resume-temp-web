@@ -1341,3 +1341,25 @@
 .comp-tag{font-family:inherit;letter-spacing:normal;font-size:inherit;color:var(--gold);text-transform:none;white-space:nowrap}
 .sim,.gen-sim{padding:clamp(1.1rem,3vw,2rem);border-radius:1rem}
 @media(max-width:38rem){.sim,.gen-sim{padding:1rem}.comp-tags{column-gap:.6rem}}
+
+/* Milk beautify 2026-12-29: PGP page to Bose spec (Kaka pgp-story 591a60e merged c402e1b) */
+/* Hero metrics: equal columns, gold rule, labels wrap cleanly in zh/en/cn */
+.proj-stats .stat{min-width:0}
+.proj-stats .stat b{overflow-wrap:anywhere}
+.proj-stats .stat span{overflow-wrap:break-word;line-height:1.55}
+/* Facts strip: Role once, editorial alignment like Bose */
+.facts-strip dl>div{min-width:0}
+.facts-strip dd{overflow-wrap:break-word;line-height:1.65}
+/* ORID simulator: numbered steps equal, options readable, radar centred */
+.ix-nums{gap:.5rem}
+.ix-nums button{flex:0 0 auto;font-weight:800}
+.ix-option{line-height:1.75;padding:1rem 1.15rem;border-radius:.9rem}
+.ix-result{border-radius:.9rem;padding:1.15rem 1.25rem;line-height:1.85}
+.ix-radar svg{width:min(26rem,100%)}
+.ix-legend{line-height:1.6}
+.gen-sim .ix-sub h4{letter-spacing:.01em}
+@media(max-width:38rem){
+  .ix-option{padding:.9rem 1rem}
+  .ix-nums button{width:2.6rem;height:2.6rem}
+  .proj-stats .stat span{font-size:.86rem}
+}
