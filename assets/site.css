@@ -1639,3 +1639,41 @@ html:not([lang="en"]) #approach .step h3{white-space:nowrap}
 #approach .step:last-child .no{background:transparent;color:var(--amber);border:0}
 #approach .step h3{margin:.55rem 0 0}
 @media(max-width:46rem){#approach .step .no{position:static}}
+
+/* Vibe Coding simulator contrast — keep the burgundy and warm-gold design,
+   with opaque reading surfaces and distinct control states. */
+.resume-studio {
+  --rsp-cream:#fff8ed; --rsp-ink:#352127; --rsp-wine:#5b2333;
+  --rsp-gold:#f2bd75; --rsp-gold-light:#ffd59e;
+  color:#fff6ee;
+}
+.resume-studio .rsp-head h4{color:#fff6ee}
+.resume-studio .rsp-head p,.resume-studio .ix-note{color:#f2dce1;opacity:1}
+.resume-studio .rsp-head>span,.resume-studio .rsp-steps h5{color:var(--rsp-gold-light)}
+.resume-studio .ix-chip{color:var(--rsp-gold-light);border-color:#d9a35e;background:transparent}
+.resume-studio .ix-chip:hover{color:#fff6ee;background:#612b40;border-color:var(--rsp-gold-light)}
+.resume-studio .ix-chip.on{background:var(--rsp-gold);color:#351b25;border-color:var(--rsp-gold)}
+.resume-studio .ix-chip:focus-visible{outline:2px solid #ffd59e;outline-offset:3px}
+.resume-studio .rsp-config{background:var(--rsp-cream);color:var(--rsp-ink);border-color:#d3bfa6}
+.resume-studio .rsp-config .rsp-group h5,.resume-studio .rsp-config .ix-field label{color:var(--rsp-wine)}
+.resume-studio .rsp-config .ix-chip{color:var(--rsp-wine);background:#fffdf8;border-color:#99707a}
+.resume-studio .rsp-config .ix-chip:hover{color:var(--rsp-wine);background:#f2e3d1;border-color:var(--rsp-wine)}
+.resume-studio .rsp-config .ix-chip.on,.resume-studio .rsp-config .ix-chip[aria-pressed="true"]{background:var(--rsp-wine);color:#fff8ed;border-color:var(--rsp-wine)}
+.resume-studio .rsp-config .ix-chip.on:hover,.resume-studio .rsp-config .ix-chip[aria-pressed="true"]:hover{background:#742f46;color:#fff8ed}
+.resume-studio .rsp-config .ix-chip:focus-visible{outline-color:var(--rsp-wine)}
+.resume-studio .rsp-config input[type="text"]{background:#fffdf8;color:var(--rsp-ink);border-color:#99707a}
+.resume-studio .rsp-config input[type="text"]::placeholder{color:#735a61;opacity:1}
+.resume-studio .rsp-config input[type="text"]:focus{outline-color:var(--rsp-wine);border-color:var(--rsp-wine)}
+.resume-studio .rsp-output{background:var(--rsp-cream);color:var(--rsp-ink);border-color:#d3bfa6}
+.resume-studio .rsp-output-head{background:#f0dfca;color:var(--rsp-wine);border-color:#c4a78c}
+.resume-studio .rsp-output-head .ix-chip.on{background:var(--rsp-wine);border-color:var(--rsp-wine);color:#fff8ed}
+.resume-studio .rsp-output-head .ix-chip:focus-visible{outline-color:var(--rsp-wine)}
+.resume-studio .rsp-prompt{background:#fff8ed;color:var(--rsp-ink)}
+.resume-studio .ix-chat .ix-msg.ai{background:#4a2636;color:#fff6ee;border-color:#9e7481}
+.resume-studio .ix-chat .ix-msg.user{background:#6a3849;color:#fff6ee;border-color:#d9a35e}
+.resume-studio .ix-chat .ix-msg b{color:#ffd59e}
+/* Keep the portfolio preview's own light/dark theme palette independent. */
+.resume-studio .rsp-preview .rsp-hero h4{color:var(--rp-color)}
+.resume-studio .rsp-preview .rsp-hero p{color:var(--rp-color);opacity:1}
+
+.resume-studio .rsp-steps .ix-chip[aria-pressed="true"]{background:var(--rsp-gold);color:#351b25;border-color:var(--rsp-gold)}
