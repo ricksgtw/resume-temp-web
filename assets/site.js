@@ -60,7 +60,7 @@ var I18N = {
   pr2t:`Bose 大中華區培訓戰略`, pr2d:`教材交付時間縮短 57%，支援業績目標達成 103%。`,
   pr3t:`Samsung Master Trainer｜全台通路認證制度`, pr3d:`全台通路認證制度與首個零售 E-learning。`,
   pr4t:`Fossil PGP｜零售接班人才發展`, pr4d:`建立零售管理人才選拔與接班制度。`,
-  pr5cap:`店導入進行中`, pr5t:`AIoT 驅動的能源營運與 ESG 策略`, pr5d:`12 店完成場勘與資料收集，推動 EMS 導入。`,
+  pr5cap:`店導入進行中`, pr5t:`EMS 能源管理｜從商務開發到數位營運`, pr5d:`12 店完成場勘與資料收集，推動 EMS 導入。`,
   pr6t:`GCP Helper｜AI 雲端學習助理`, pr6d:`AI 學習工具開發與程式碼商業化。`,
   skills_h:`核心職能`,
   s1t:`培訓體系與人才發展`, s1d:`從需求洞察、種子講師與認證制度，到接班梯隊與學習成效追蹤，建置可規模化的人才系統。`,
@@ -94,7 +94,7 @@ var I18N = {
   qp_sample_tag:`專案頁 · 點我進入`, qp_pending:`專案頁 · 點我進入`,
   qp_org:`傳產零售組織與人才制度重塑`, qp_apac:`Bose｜亞太區領導力發展`, qp_npl:`Bose 大中華區培訓戰略`,
   qp_sss:`Samsung Master Trainer｜全台通路認證制度`, qp_fossil:`Fossil｜智慧穿戴市場導入`, qp_pgp:`Fossil PGP｜零售接班人才發展`,
-   qp_ems:`AIoT 驅動的能源營運與 ESG 策略`, qp_gcp:`GCP Helper｜AI 雲端學習助理`,
+   qp_ems:`EMS 能源管理｜從商務開發到數位營運`, qp_gcp:`GCP Helper｜AI 雲端學習助理`,
   qp_galaxy:`Samsung｜三星學園`, qp_foundation:`Fossil Foundation｜公益與員工關係維護`, qp_resume:`Vibe Coding｜個人作品集實作教學`, qp_esp32:`ESP32-S3｜智慧控制面板產品開發`,
   pj_title:`傳產零售組織與人才制度重塑`,
   pj_lede:`當零售職級、薪資與能力缺乏連動，如何辨識並培育具管理潛力的人才？<br>我設計七級職級與能力評核制度，建立薪酬連動及接班依據。`,
@@ -224,7 +224,7 @@ var I18N = {
   pr2t:`Bose Greater China Training Strategy`, pr2d:`57% faster content delivery; supported 103% of sales target.`,
   pr3t:`Samsung Master Trainer | Nationwide Retail Certification`, pr3d:`Nationwide retail certification and first retail e-learning.`,
   pr4t:`Fossil PGP | Retail Leadership Succession`, pr4d:`Retail leadership selection and succession system.`,
-  pr5cap:`store rollout in progress`, pr5t:`AIoT-Driven Energy Operations & ESG Strategy`, pr5d:`12 stores surveyed; driving EMS adoption.`,
+  pr5cap:`store rollout in progress`, pr5t:`EMS Energy Management | From Business Development to Digital Operations`, pr5d:`12 stores surveyed; driving EMS adoption.`,
   pr6t:`GCP Helper | AI Cloud Learning Assistant`, pr6d:`AI learning tool development and code commercialization.`,
   skills_h:`Core Competencies`,
   s1t:`Training Systems & Talent Development`, s1d:`From needs insight, seed trainer and certification systems to succession pipelines and learning-impact tracking — talent systems that scale.`,
@@ -258,7 +258,7 @@ var I18N = {
   qp_sample_tag:`Project page · tap to enter`, qp_pending:`Project page · tap to enter`,
   qp_org:`Traditional Retail Organization & Talent System Redesign`, qp_apac:`Bose | APAC Leadership Development`, qp_npl:`Bose Greater China Training Strategy`,
   qp_sss:`Samsung Master Trainer | Nationwide Retail Certification`, qp_fossil:`Fossil | Wearables Market Entry`, qp_pgp:`Fossil PGP | Retail Leadership Succession`,
-   qp_ems:`AIoT-Driven Energy Operations & ESG Strategy`, qp_gcp:`GCP Helper | AI Cloud Learning Assistant`,
+   qp_ems:`EMS Energy Management | From Business Development to Digital Operations`, qp_gcp:`GCP Helper | AI Cloud Learning Assistant`,
   qp_galaxy:`Samsung Academy | Consumer Education`, qp_foundation:`Fossil Foundation | Social Impact & Employee Relations`, qp_resume:`Vibe Coding | Personal Portfolio Workshop`, qp_esp32:`ESP32-S3 | Smart Control Panel Product Development`,
   pj_title:`Traditional Retail Organization & Talent System Redesign`,
   pj_lede:`How can retailers identify and develop leadership potential when job grades, pay and skills are disconnected?<br>I designed seven job grades and a competency assessment system to support pay alignment and succession.`,
@@ -388,7 +388,7 @@ var I18N = {
   pr2t:`Bose 大中华区培训战略`, pr2d:`教材交付时间缩短 57%，支持业绩目标达成 103%。`,
   pr3t:`Samsung Master Trainer｜全台渠道认证制度`, pr3d:`全台渠道认证制度与首个零售 E-learning。`,
   pr4t:`Fossil PGP｜零售接班人才发展`, pr4d:`建立零售管理人才选拔与接班制度。`,
-  pr5cap:`店导入进行中`, pr5t:`AIoT 驱动的能源营运与 ESG 策略`, pr5d:`12 店完成现场勘查与数据收集，推动 EMS 导入。`,
+  pr5cap:`店导入进行中`, pr5t:`EMS 能源管理｜从商务开发到数字运营`, pr5d:`12 店完成现场勘查与数据收集，推动 EMS 导入。`,
   pr6t:`GCP Helper｜AI 云端学习助手`, pr6d:`AI 学习工具开发与代码商业化。`,
   skills_h:`核心职能`,
   s1t:`培训体系与人才发展`, s1d:`从需求洞察、种子讲师与认证制度，到接班梯队与学习成效追踪，建置可规模化的人才系统。`,
@@ -422,7 +422,7 @@ var I18N = {
   qp_sample_tag:`项目页 · 点我进入`, qp_pending:`專案頁 · 點我進入`,
   qp_org:`传统零售组织与人才制度重塑`, qp_apac:`Bose｜亚太区领导力发展`, qp_npl:`Bose 大中华区培训战略`,
   qp_sss:`Samsung Master Trainer｜全台渠道认证制度`, qp_fossil:`Fossil｜智能穿戴市场导入`, qp_pgp:`Fossil PGP｜零售接班人才发展`,
-   qp_ems:`AIoT 驱动的能源营运与 ESG 策略`, qp_gcp:`GCP Helper｜AI 云端学习助手`,
+   qp_ems:`EMS 能源管理｜从商务开发到数字运营`, qp_gcp:`GCP Helper｜AI 云端学习助手`,
   qp_galaxy:`Samsung｜三星学园`, qp_foundation:`Fossil Foundation｜公益与员工关系维护`, qp_resume:`Vibe Coding｜个人作品集实作教学`, qp_esp32:`ESP32-S3｜智能控制面板产品开发`,
   pj_title:`传统零售组织与人才制度重塑`,
   pj_lede:`当零售职级、薪资与能力缺乏联动，如何辨识并培养具管理潜力的人才？<br>我设计七级职级与能力评估制度，建立薪酬联动及接班依据。`,
@@ -545,6 +545,25 @@ function setLang(lang){
   navStateSet(NAV_STATE_KEYS.lang, lang);
   document.documentElement.lang = lang;
   var dict = I18N[lang] || I18N["zh-TW"];
+  // Project Hero titles are authoritative for all cards and quick navigation.
+  var titleLang = lang === "en" ? "en" : lang === "zh-CN" ? "cn" : "zh";
+  var projectTitleKeys = {
+    sss_master_trainer: ["pr3t","qp_sss"], pgp_retail: ["pr4t","qp_pgp"],
+    apac_leadership: ["c_apac_leadershipt","qp_apac"],
+    foundation: ["c_foundationt","qp_foundation"],
+    learn_with_galaxy: ["c_learn_with_galaxyt","qp_galaxy"],
+    ems_retail: ["pr5t","qp_ems"], fossil_q: ["c_fossil_qt","qp_fossil"],
+    esp32_panel: ["c_esp32_panelt","qp_esp32"],
+    gcp_learner: ["pr6t","qp_gcp"],
+    resume_creation: ["c_resume_creationt","qp_resume"]
+  };
+  if (typeof PROJECT_DATA !== "undefined") PROJECT_DATA.forEach(function(project){
+    var keys = projectTitleKeys[project.id];
+    var title = project.title && project.title[titleLang];
+    if(keys && title) keys.forEach(function(key){dict[key] = title;});
+  });
+  dict.pr1t = dict.qp_org = dict.pj_title;
+  dict.pr2t = dict.qp_npl = dict.bx_title.replace(/<br\s*\/?>/gi, lang === "en" ? " " : "");
   document.querySelectorAll("[data-i18n]").forEach(function(el){
     var key = el.getAttribute("data-i18n");
     if(dict[key] != null) el.innerHTML = dict[key];
@@ -1965,7 +1984,7 @@ function renderGeneric(p){
   document.getElementById("project-view-generic").setAttribute("data-project", p.id);
   document.getElementById("gen-tag").textContent = genLoc(p.badge) || p.category || "Project";
   document.getElementById("gen-title").textContent = genLoc(p.title);
-  document.getElementById("gen-lede").innerHTML = genEsc(genLoc(p.subtitle)).replace(/&lt;br&gt;/g, "<br>");
+  document.getElementById("gen-lede").innerHTML = String(genLoc(p.subtitle)).split(/<br\s*\/?>/gi).map(genEsc).join("<br>");
   document.getElementById("gen-overview-h").textContent =
     currentLang === "en" ? "Project Overview" : (currentLang === "zh-CN" ? "项目总览" : "專案總覽");
   document.getElementById("gen-overview").textContent = genLoc(p.overview);
