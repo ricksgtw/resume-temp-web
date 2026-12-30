@@ -1590,3 +1590,43 @@ html[lang="en"] .proj-hero h1{font-size:clamp(1.65rem,8vw,2.5rem)}
 .hero .pillar:hover{background:rgba(255,255,255,.04)}
 @media(max-width:56rem){.hero .pillar:nth-child(odd){padding-left:0}.hero .pillar:nth-child(even){border-left:1px solid rgba(255,255,255,.12)}.hero .pillar:nth-child(3){border-left:0}}
 @media(max-width:38rem){.hero .stats .stat{display:block}.hero .pillar{padding:1.3rem .1rem 1.4rem;border-top:1px solid rgba(255,255,255,.12)}.hero .pillar + .pillar{border-left:0}.hero .pillar:first-child{border-top:0}}
+
+/* Strategy & Execution (02) unify 2026-12-30: every project, editorial
+   rows with a wide title column so zh/cn headings stay on one line,
+   balanced body column; en headings wrap balanced. Layout only. */
+#project-view-generic[data-project="foundation"] #gen-sss-strategy,
+#project-view-generic[data-project="gcp_learner"] #gen-sss-strategy{display:block}
+.gen-sec:not(:has(.uflow)),
+#project-view-generic[data-project="foundation"] #gen-sss-strategy .gen-sec,
+#project-view-generic[data-project="gcp_learner"] #gen-sss-strategy .gen-sec{
+  display:grid;grid-template-columns:minmax(19rem,22rem) minmax(0,1fr);
+  column-gap:2.4rem;padding:1.7rem 0 1.85rem}
+#approach-bose .overview-copy{grid-template-columns:minmax(19rem,22rem) minmax(0,1fr);column-gap:2.4rem}
+.gen-sec h3,#approach-bose .overview-sub{font-size:1.1rem;line-height:1.5;text-wrap:balance}
+html:not([lang="en"]) .gen-sec h3,
+html:not([lang="en"]) #approach-bose .overview-sub,
+html:not([lang="en"]) #approach .step h3{white-space:nowrap}
+.gen-sec p,#approach-bose .overview-copy>p{max-width:none}
+/* Triumph 02 steps join the same editorial rows */
+#approach .steps{display:block}
+#approach .steps::before{display:none}
+#approach .step{display:grid;grid-template-columns:minmax(19rem,22rem) minmax(0,1fr);
+  grid-template-areas:"no body" "title body";column-gap:2.4rem;
+  border-top:1px solid var(--line);padding:1.7rem 0 1.85rem}
+#approach .step:first-child{border-top:2px solid var(--gold)}
+#approach .step::after{display:none}
+#approach .step .no{grid-area:no;width:2.6rem;height:2.6rem;font-size:.92rem}
+#approach .step h3{grid-area:title;font-size:1.1rem;line-height:1.5;margin:.65rem 0 0;text-wrap:balance}
+#approach .step p{grid-area:body;color:var(--ink);font-size:1rem;line-height:1.95}
+@media(max-width:46rem){
+  .gen-sec:not(:has(.uflow)),
+  #project-view-generic[data-project="foundation"] #gen-sss-strategy .gen-sec,
+  #project-view-generic[data-project="gcp_learner"] #gen-sss-strategy .gen-sec,
+  #approach-bose .overview-copy{grid-template-columns:minmax(0,1fr)}
+  html:not([lang="en"]) .gen-sec h3,
+  html:not([lang="en"]) #approach-bose .overview-sub,
+  html:not([lang="en"]) #approach .step h3{white-space:normal}
+  .gen-sec h3,#approach-bose .overview-sub,#approach .step h3{font-size:1.08rem}
+  #approach .step{grid-template-columns:minmax(0,1fr);grid-template-areas:"no" "title" "body";padding:1.5rem 0 1.6rem}
+  #approach .step p{margin-top:.6rem}
+}
