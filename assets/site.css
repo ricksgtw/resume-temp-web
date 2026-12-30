@@ -1685,3 +1685,46 @@ html:not([lang="en"]) #approach .step h3{white-space:nowrap}
 #gen-sss-strategy .sec-head + .gen-sec,
 #project-view-generic[data-project="foundation"] #gen-sss-strategy .sec-head + .gen-sec,
 #project-view-generic[data-project="gcp_learner"] #gen-sss-strategy .sec-head + .gen-sec{border-top:2px solid var(--gold)}
+
+
+/* Triumph: align the special-case page with Milk's Bose editorial template.
+   Scope every override to this one case; reuse the unified model/flow UI. */
+#project-view .proj-stats{grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}
+#project-view .proj-stats .stat{display:flex;flex-direction:column;justify-content:flex-start;padding:1.5rem 1.3rem 1.7rem;min-width:0}
+#project-view .proj-stats .stat:first-child{padding-left:0}
+#project-view .proj-stats .stat b{font-variant-numeric:tabular-nums;line-height:1.08;white-space:nowrap}
+#project-view .proj-stats .stat>span{display:block;margin-top:.5rem;line-height:1.55;text-wrap:balance;overflow-wrap:break-word}
+#project-view .facts-strip{background:transparent;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;box-shadow:none;padding:1.5rem 0 1.6rem;margin-bottom:.4rem}
+#project-view .facts-comp{border-top:1px solid var(--line)}
+#project-view #overview .triumph-editorial{grid-template-columns:minmax(10rem,13rem) minmax(0,1fr);column-gap:2.6rem}
+#project-view #approach .triumph-editorial{grid-template-columns:minmax(19rem,22rem) minmax(0,1fr);column-gap:2.4rem;counter-reset:tri-decision}
+#project-view .triumph-editorial>.overview-sub,#project-view .triumph-editorial>p{margin:0;padding:1.55rem 0 1.7rem;border-top:1px solid var(--line);min-width:0;max-width:none;overflow-wrap:break-word}
+#project-view .triumph-editorial>.overview-sub{font-family:var(--serif);font-size:1.1rem;line-height:1.5;text-wrap:balance}
+#project-view .triumph-editorial>p{color:var(--ink);font-size:1.05rem;line-height:1.95}
+#project-view .triumph-editorial>*:first-child,#project-view .triumph-editorial>*:first-child+p{border-top:2px solid var(--gold)}
+#project-view .triumph-decisions>.overview-sub{counter-increment:tri-decision}
+#project-view .triumph-decisions>.overview-sub::before{content:counter(tri-decision,decimal-leading-zero);display:block;margin-bottom:.55rem;font-family:var(--display);font-size:.82rem;letter-spacing:.2em;color:var(--amber)}
+#project-view #model-triumph .triumph-flow{--uflow-bg:var(--bg)}
+#project-view .sim{border-radius:1.4rem}
+#project-view #outcomes .triumph-outcomes{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.6rem,3.5vw,2.8rem);align-items:start}
+#project-view #outcomes .outcome{background:transparent;border:0;border-top:1px solid var(--line);box-shadow:none;border-radius:0;padding:1.35rem 0 0;min-width:0}
+#project-view #outcomes .outcome::before{top:-1px;width:3rem;height:2px}
+#project-view #outcomes .outcome h3{margin:0 0 .65rem;font-family:var(--serif);font-weight:900;font-size:1.28rem;line-height:1.45;color:var(--blue);text-wrap:balance}
+#project-view #outcomes .outcome span{margin-top:0;font-size:1rem;line-height:1.9;max-width:26rem}
+.triumph-layout .rail-card{background:transparent;border:0;box-shadow:none;border-radius:0;padding:0}
+@media(max-width:78rem){
+  #project-view #approach .triumph-editorial{grid-template-columns:minmax(12rem,18rem) minmax(0,1fr)}
+}
+@media(max-width:62rem){
+  #project-view #outcomes .triumph-outcomes{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem}
+}
+@media(max-width:46rem){
+  #project-view #overview .triumph-editorial,#project-view #approach .triumph-editorial{grid-template-columns:minmax(0,1fr)}
+  #project-view .triumph-editorial>.overview-sub{padding:1.45rem 0 .5rem}
+  #project-view .triumph-editorial>p,#project-view .triumph-editorial>*:first-child+p{border-top:0;padding:0 0 1.65rem}
+  #project-view .proj-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #project-view .proj-stats .stat{padding:1.15rem .9rem 1.3rem}
+  #project-view .proj-stats .stat:nth-child(odd){border-left:0;padding-left:0}
+  #project-view .facts-strip{padding:1.3rem 0 1.4rem}
+  #project-view #outcomes .triumph-outcomes{grid-template-columns:minmax(0,1fr);gap:1.35rem}
+}

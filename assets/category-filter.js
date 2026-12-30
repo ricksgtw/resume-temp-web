@@ -15,7 +15,8 @@
     fossil_q: ["retail", "pm"],
     gcp_learner: ["ai"],
     resume_creation: ["ai"],
-    esp32_panel: ["pm", "ai"]
+    esp32_panel: ["pm", "ai"],
+    anan: ["pm", "ai"]
   };
   var ORDER = Object.keys(CATS);
 
