@@ -1630,3 +1630,12 @@ html:not([lang="en"]) #approach .step h3{white-space:nowrap}
   #approach .step{grid-template-columns:minmax(0,1fr);grid-template-areas:"no" "title" "body";padding:1.5rem 0 1.6rem}
   #approach .step p{margin-top:.6rem}
 }
+/* Triumph 02 unify with other projects 2026-12-30: plain gold number
+   like .gen-sec .k, no burgundy/gold circle. Append to assets/site.css. */
+#approach .step .no{width:auto;height:auto;border:0;border-radius:0;
+  background:transparent;box-shadow:none;display:block;place-items:initial;
+  font-family:var(--display);font-size:.78rem;font-weight:400;
+  letter-spacing:.14em;color:var(--amber)}
+#approach .step:last-child .no{background:transparent;color:var(--amber);border:0}
+#approach .step h3{margin:.55rem 0 0}
+@media(max-width:46rem){#approach .step .no{position:static}}
