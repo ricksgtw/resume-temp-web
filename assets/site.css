@@ -1677,3 +1677,11 @@ html:not([lang="en"]) #approach .step h3{white-space:nowrap}
 .resume-studio .rsp-preview .rsp-hero p{color:var(--rp-color);opacity:1}
 
 .resume-studio .rsp-steps .ix-chip[aria-pressed="true"]{background:var(--rsp-gold);color:#351b25;border-color:var(--rsp-gold)}
+
+/* 02 Strategy gold line unified: first row gold, rest fine */
+#gen-sss-strategy .gen-sec,
+#project-view-generic[data-project="foundation"] #gen-sss-strategy .gen-sec,
+#project-view-generic[data-project="gcp_learner"] #gen-sss-strategy .gen-sec{border-top:1px solid var(--line)}
+#gen-sss-strategy .sec-head + .gen-sec,
+#project-view-generic[data-project="foundation"] #gen-sss-strategy .sec-head + .gen-sec,
+#project-view-generic[data-project="gcp_learner"] #gen-sss-strategy .sec-head + .gen-sec{border-top:2px solid var(--gold)}
